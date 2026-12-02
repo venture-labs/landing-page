@@ -57,7 +57,7 @@ coreServices:
     description: 'Wir bleiben an Bord: feste Termine, laufendes Monitoring und regelmäßige Weiterentwicklung, damit das System mit deinem Geschäft mitwächst.'
     ctaLabel: 'Betreuung besprechen'
 skillsHeading: 'Vier Disziplinen. Je nachdem, was dein Fall braucht.'
-skillsIntro: 'Die drei Schritte sind das Wie. Das hier ist das Womit – von KI-Automatisierung bis Venture Building, in jedem Schritt unterschiedlich stark eingesetzt.'
+skillsIntro: 'Von KI-Automatisierung bis Venture Building: Je nach Aufgabe kommt das Passende zum Einsatz.'
 integrationsHeading: 'Funktioniert mit den Tools, die ihr schon habt'
 integrationsIntro: 'KI-Automatisierung heißt bei uns nicht: noch ein Tool mehr. Wir docken an die Systeme an, in denen dein Team heute schon arbeitet.'
 # prüfen: Integrationen von Martin am 2026-11-24 bestätigt (Kategorien); einzelne Produktnamen nur nach Abgleich ergänzen
@@ -304,60 +304,39 @@ situations:
       - 'Wöchentlichen Bericht fürs Team erstellen'
       - 'Ohne manuelles Zusammensuchen'
 clusterStory:
-  heading: 'So entstehen deine KI-Agenten – und das passiert mit deinen Daten'
-  intro: 'Von deinem ersten Input bis zu einem Verbund aus KI-Agenten – wir nennen ihn Cluster –, der dein Unternehmen Bereich für Bereich abdeckt. Neun Schritte, die sich beim Scrollen aufbauen.'
+  heading: 'So arbeiten wir zusammen'
+  intro: 'Vom ersten Call bis zu Agenten, die mit deinem Unternehmen wachsen.'
   steps:
-    - id: input
-      navLabel: 'Input'
-      heading: 'Du erzählst uns dein Problem – da, wo du arbeitest'
-      body: 'Du hast eine Aufgabe, die zu viel Zeit frisst. Erzähl sie uns da, wo du ohnehin arbeitest. Das geht im persönlichen Videocall, über Slack, per E-Mail und über WhatsApp. Niemand bei uns funkt dazwischen – dein Input geht direkt in unseren Cluster.'
-      channels:
-        - label: 'Videocall'
-          status: live
-        - label: 'Slack'
-          status: live
-        - label: 'E-Mail'
-          status: live
-        - label: 'WhatsApp'
-          status: live
-    - id: concepts
-      navLabel: 'Konzepte'
-      heading: 'Wir schlagen ein Konzept vor, du entscheidest'
-      body: 'Aus deinem Input stößt unser Cluster sofort ein Konzept an. Das Konzept kommt zu dir zurück, und du entscheidest, ob und wie es weitergeht. Gebaut wird nur, was du freigegeben hast.'
-    - id: handover
-      navLabel: 'Übergabe'
-      heading: 'Die Umsetzung übernehmen unsere Agenten'
-      body: 'Hast du dich entschieden, geht das Konzept an unsere eigenen Agenten. Sie übernehmen die Umsetzung – du musst nichts weiter anstoßen und nichts selbst zusammenbauen.'
-    - id: build
-      navLabel: 'Aufbau'
-      heading: 'Deine KI-Agenten, gebaut für deine Prozesse'
-      body: 'Unsere Agenten bauen deinen eigenen Agenten-Cluster, zugeschnitten auf deine Prozesse und nicht auf eine Vorlage. Wir fangen meist klein an, mit einer überschaubaren Aufgabe wie der Buchhaltung. Der Cluster läuft bei dir, wir lernen daraus – und du sammelst Erfahrung damit, wo er funktioniert und wo nicht.'
-    - id: telemetry
-      navLabel: 'Datenfluss'
-      heading: 'Datenschutz: Wir sehen, ob es läuft – nicht, was drin ist'
-      body: 'Zu uns kommen nur Laufzeit, Fehler und Kosten. Daraus bauen wir Updates für deinen Cluster. Sensible Daten bleiben bei dir; nach außen geht nur, was du freigibst, und Lerndaten erst nach deiner manuellen Freigabe. Lokale KI-Modelle setzen wir ein, wo immer es möglich ist, und jeder Agent hat ein eigenes Budget mit sichtbaren Kosten.'
-    - id: loop
-      navLabel: 'Kreislauf'
-      heading: 'Monatlicher Call: Was läuft, was wir nachschärfen'
-      body: 'Einmal im Monat gehen wir mit dir in einen Call: Was hat funktioniert, was nicht? Welche Regeln schärfen wir nach, welche Modelle aktualisieren wir, welches Projekt setzen wir als Nächstes um? Neuer Input führt zu neuen Konzepten – der Kreis schließt sich.'
+    - id: call
+      navLabel: 'Call'
+      heading: 'Ein Call. Du erzählst.'
+      body: 'Du zeigst uns, was dich Zeit kostet und wie es heute läuft. Mehr brauchst du nicht vorzubereiten.'
+      items: ['Eingangsrechnungen', 'E-Mail-Postfach', 'Excel-Listen', 'Freigaben']
+    - id: concept
+      navLabel: 'Konzept'
+      heading: 'Unser Cluster baut dein Konzept'
+      body: 'Konkret und verständlich: welche Aufgabe die KI übernimmt und wo du entscheidest. Zum Beispiel so:'
+      items: ['Rechnungen aus dem Postfach holen und sortieren', 'Beträge mit der Bestellung abgleichen', 'Abweichungen zur Freigabe vorlegen', 'Fertig vorbereitet an die Buchhaltung geben']
+    - id: agents
+      navLabel: 'Agenten'
+      heading: 'Eigene Subagenten für dein System'
+      body: 'Der Cluster baut spezialisierte Agenten, die in deinen Systemen arbeiten. Deine Daten bleiben bei dir. Wir kennen nur die Prozesse und sehen, ob sie laufen: Laufzeit, Fehler, Kosten.'
+      items: ['Sortier-Agent', 'Prüf-Agent', 'Freigabe-Agent']
+      note: 'Deine Daten bleiben bei dir'
+    - id: review
+      navLabel: 'Monats-Call'
+      heading: 'Einmal im Monat schärfen wir nach'
+      body: 'Wir werten gemeinsam aus, was gut läuft und was nicht, und passen das System an.'
+      items: ['Sortierung läuft zuverlässig', 'Neue Lieferanten werden noch nicht erkannt', 'Regel ergänzt, Agent aktualisiert']
     - id: growth
       navLabel: 'Wachstum'
-      heading: 'Bereich für Bereich mehr automatisieren'
-      body: 'Mit der Zeit stellt sich der Cluster genau auf dein Unternehmen ein: Die Fehler werden weniger, die Ergebnisse präziser, und er übernimmt mehr Aufgaben. So wächst er Bereich für Bereich, etwa mit Buchhaltung und Bankdaten, einem eigenen CRM, eigenen Frontends oder Apps und lokalen Modellen, bis er dein Unternehmen abdeckt.'
-      areas:
-        - label: 'Buchhaltung & Bankdaten'
-        - label: 'Eigenes CRM'
-        - label: 'Eigene Frontends/Apps'
-        - label: 'Lokale Modelle'
-    - id: service
-      navLabel: 'Angebot'
-      heading: 'Aufbau als Projekt, Betrieb als monatliche Betreuung'
-      body: 'Der Aufbau ist ein Projekt, der laufende Betrieb danach eine monatliche Betreuung. Fertig wird ein Cluster nie, er wächst mit deinem Unternehmen. Wir bauen weiter, Schritt für Schritt und nachvollziehbar. Im kostenlosen Erstgespräch klären wir, womit dein Cluster beginnt.'
-      billingNote: 'Aufbau = ein Projekt · Betrieb = monatliche Betreuung'
-    - id: outlook
-      navLabel: 'Handy'
-      heading: 'Ausblick: weniger Bildschirm, mehr Handy'
-      body: 'Der Anruf mit deinem Agenten statt des Klicks am Bildschirm – das ist heute schon über die Claude App möglich.'
+      heading: 'Aus einer Lösung wird mehr'
+      body: 'Je besser wir deine Abläufe kennen, desto einfacher automatisieren wir weitere Bereiche. Aus einer Rechnungseingangskontrolle kann sogar dein eigenes CRM entstehen.'
+      items: ['Rechnungseingang', 'Zahlungserinnerungen', 'Angebote', 'Dein eigenes CRM']
+    - id: talk
+      navLabel: 'Erstgespräch'
+      heading: 'Fang mit einem Erstgespräch an'
+      body: 'Kostenlos. Wir klären, womit dein Cluster beginnt.'
 faqHeading: 'Häufige Fragen zu KI-Beratung und KI-Automatisierung'
 faq:
   - question: 'Was macht eine KI-Agentur wie Venture Labs?'

@@ -5,11 +5,8 @@ import { Link } from "react-router";
 import { useTranslation } from "react-i18next";
 import { useLeistungenData, useServicesData } from "@/data/content";
 import { useLocale } from "@/app/locale";
-import { STEP_ACCENTS } from "@/app/components/PulseJourney";
 import { PulseLines } from "@/app/components/ui/PulseLines";
-import type { PulseStep, Service } from "@/data/de/services";
-
-const STEP_ORDER: PulseStep[] = ["check", "build", "care"];
+import type { Service } from "@/data/de/services";
 
 const iconMap: Record<Service["icon"], React.ReactNode> = {
   code: <Code2 size={26} strokeWidth={1.5} />,
@@ -18,43 +15,12 @@ const iconMap: Record<Service["icon"], React.ReactNode> = {
   bot: <Bot size={26} strokeWidth={1.5} />,
 };
 
-function StepChip({
-  step,
-  label,
-  used,
-  emphasised,
-}: {
-  step: PulseStep;
-  label: string;
-  used: boolean;
-  emphasised: boolean;
-}) {
-  const accent = STEP_ACCENTS[step];
-  return (
-    <span
-      className="px-2.5 py-1 rounded-full font-semibold uppercase tracking-[0.1em] transition-all duration-300"
-      style={{
-        fontSize: "var(--text-small)",
-        color: used ? accent : "rgba(255,255,255,0.22)",
-        backgroundColor: used ? `${accent}${emphasised ? "33" : "1c"}` : "rgba(255,255,255,0.03)",
-        boxShadow: used && emphasised ? `inset 0 0 0 1px ${accent}66` : "none",
-      }}
-    >
-      {label}
-    </span>
-  );
-}
-
 function SkillCard({
   service,
   index,
-  filter,
-  stepLabels,
 }: {
   service: Service;
   index: number;
-  filter: PulseStep | null;
-  stepLabels: Record<PulseStep, string>;
 }) {
   const ref = useRef(null);
   const inView = useInView(ref, { once: true, margin: "-60px" });
@@ -62,14 +28,13 @@ function SkillCard({
   const { t } = useTranslation();
   const [hovered, setHovered] = useState(false);
 
-  const matches = filter === null || service.usedIn.includes(filter);
-  const accent = filter ? STEP_ACCENTS[filter] : "#8129ff";
+  const accent = "#8129ff";
 
   return (
     <motion.div
       ref={ref}
       initial={{ opacity: 0, y: 30 }}
-      animate={inView ? { opacity: matches ? 1 : 0.28, y: 0 } : {}}
+      animate={inView ? { opacity: 1, y: 0 } : {}}
       transition={{ duration: 0.5, delay: index * 0.06, ease: [0.16, 1, 0.3, 1] }}
     >
       <Link
@@ -78,7 +43,7 @@ function SkillCard({
         onMouseLeave={() => setHovered(false)}
         className="group relative flex flex-col gap-5 h-full rounded-2xl p-7 bg-white/[0.02] transition-transform duration-300"
         style={{
-          boxShadow: `inset 0 0 0 1px ${matches && hovered ? `${accent}59` : "rgba(255,255,255,0.07)"}`,
+          boxShadow: `inset 0 0 0 1px ${hovered ? `${accent}59` : "rgba(255,255,255,0.07)"}`,
           transform: hovered ? "translateY(-4px)" : "none",
         }}
       >
@@ -110,20 +75,8 @@ function SkillCard({
           </p>
         </div>
 
-        <div className="relative flex flex-wrap gap-2 mt-auto pt-2">
-          {STEP_ORDER.map((step) => (
-            <StepChip
-              key={step}
-              step={step}
-              label={stepLabels[step]}
-              used={service.usedIn.includes(step)}
-              emphasised={filter === step || hovered}
-            />
-          ))}
-        </div>
-
         <p
-          className="relative text-white/40 font-light italic leading-snug"
+          className="relative mt-auto pt-2 text-white/40 font-light italic leading-snug"
           style={{ fontSize: "var(--text-small)" }}
         >
           {service.proof}
@@ -137,16 +90,14 @@ function SkillCard({
 
 export function SkillMatrix() {
   const services = useServicesData();
-  const { skillsHeading, skillsIntro, skillStepLabels } = useLeistungenData();
-  const { t } = useTranslation();
-  const [filter, setFilter] = useState<PulseStep | null>(null);
+  const { skillsHeading, skillsIntro } = useLeistungenData();
   const ref = useRef(null);
   const inView = useInView(ref, { once: true, margin: "-80px" });
 
   return (
     <section className="bg-[#0e0d13] py-24 relative overflow-hidden" ref={ref} id="skills">
       <PulseLines
-        accent={filter ? STEP_ACCENTS[filter] : "#8129ff"}
+        accent="#8129ff"
         intensity={0.6}
         className="absolute top-0 left-0 w-full h-[380px] pointer-events-none transition-all duration-700"
       />
@@ -171,51 +122,9 @@ export function SkillMatrix() {
           </p>
         </motion.div>
 
-        <div className="flex flex-wrap gap-2">
-          <button
-            type="button"
-            onClick={() => setFilter(null)}
-            aria-pressed={filter === null}
-            className="px-4 py-2 rounded-full font-semibold transition-colors"
-            style={{
-              fontSize: "var(--text-small)",
-              color: filter === null ? "#0e0d13" : "rgba(255,255,255,0.6)",
-              backgroundColor: filter === null ? "#ffffff" : "rgba(255,255,255,0.04)",
-            }}
-          >
-            {t("leistungen.allSteps")}
-          </button>
-          {STEP_ORDER.map((step) => {
-            const accent = STEP_ACCENTS[step];
-            const active = filter === step;
-            return (
-              <button
-                key={step}
-                type="button"
-                onClick={() => setFilter(active ? null : step)}
-                aria-pressed={active}
-                className="px-4 py-2 rounded-full font-semibold transition-colors"
-                style={{
-                  fontSize: "var(--text-small)",
-                  color: active ? "#0e0d13" : accent,
-                  backgroundColor: active ? accent : `${accent}1c`,
-                }}
-              >
-                {skillStepLabels[step]}
-              </button>
-            );
-          })}
-        </div>
-
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
           {services.map((service, i) => (
-            <SkillCard
-              key={service.slug}
-              service={service}
-              index={i}
-              filter={filter}
-              stepLabels={skillStepLabels}
-            />
+            <SkillCard key={service.slug} service={service} index={i} />
           ))}
         </div>
       </div>

@@ -526,32 +526,13 @@ export interface Situation {
   capabilities: string[];
 }
 
-export interface ClusterStoryChannel {
-  label: string;
-  status: "live";
-}
-
-export interface ClusterStoryArea {
-  label: string;
-}
-
 export interface ClusterStoryStep {
-  id:
-    | "input"
-    | "concepts"
-    | "handover"
-    | "build"
-    | "telemetry"
-    | "loop"
-    | "growth"
-    | "service"
-    | "outlook";
+  id: "call" | "concept" | "agents" | "review" | "growth" | "talk";
   navLabel: string;
   heading: string;
   body: string;
-  channels?: ClusterStoryChannel[];
-  areas?: ClusterStoryArea[];
-  billingNote?: string;
+  items?: string[];
+  note?: string;
 }
 
 export interface ClusterStoryData {

@@ -57,7 +57,7 @@ coreServices:
     description: 'We stay on board: fixed meetings, ongoing monitoring and regular development, so the system grows with your business.'
     ctaLabel: 'Discuss ongoing care'
 skillsHeading: 'Four disciplines. Depending on what your case needs.'
-skillsIntro: 'The three steps are the how. This is the with-what — from AI automation to venture building, brought to bear differently in every step.'
+skillsIntro: 'From AI automation to venture building: whatever your task calls for.'
 integrationsHeading: 'Works with the tools you already have'
 integrationsIntro: 'For us, AI automation does not mean one more tool. We connect to the systems your team already works in today.'
 # prüfen: integrations confirmed by Martin on 2026-11-24 (categories); add product names only after checking
@@ -304,60 +304,39 @@ situations:
       - 'Write a weekly report for the team'
       - 'No manual digging around'
 clusterStory:
-  heading: 'How your AI agents take shape – and what happens to your data'
-  intro: 'From your first input to a network of AI agents – we call it a cluster – that covers your company area by area. Nine steps that build up as you scroll.'
+  heading: 'How we work together'
+  intro: 'From the first call to agents that grow with your company.'
   steps:
-    - id: input
-      navLabel: 'Input'
-      heading: 'You tell us your problem – where you already work'
-      body: 'You have a task that eats up too much time. Tell us about it where you already work. That works in a personal video call, via Slack, by e-mail and via WhatsApp. Nobody at Venture Labs relays it – your input goes straight into our cluster.'
-      channels:
-        - label: 'Video call'
-          status: live
-        - label: 'Slack'
-          status: live
-        - label: 'E-mail'
-          status: live
-        - label: 'WhatsApp'
-          status: live
-    - id: concepts
-      navLabel: 'Concepts'
-      heading: 'We propose a concept, you decide'
-      body: 'From your input, our cluster kicks off a concept right away. The concept comes back to you, and you decide whether and how it goes on. Only what you have approved gets built.'
-    - id: handover
-      navLabel: 'Handover'
-      heading: 'Our agents take over the build'
-      body: 'Once you have decided, the concept goes to our own agents. They take over the implementation – you do not have to trigger anything further or assemble anything yourself.'
-    - id: build
-      navLabel: 'Build'
-      heading: 'Your AI agents, built for your processes'
-      body: 'Our agents build your own agent cluster, shaped around your processes and not around a template. We usually start small, with a manageable task such as bookkeeping. The cluster runs at your site, we learn from it – and you gain experience of where it works and where it does not.'
-    - id: telemetry
-      navLabel: 'Data flow'
-      heading: 'Data protection: we see whether it runs – not what is inside'
-      body: 'Only runtime, errors and costs come back to us. From that we build updates for your cluster. Sensitive data stays with you; outward only what you release, and learning data only after you release it by hand. We use local AI models wherever possible, and every agent has its own budget with visible spend.'
-    - id: loop
-      navLabel: 'Loop'
-      heading: 'Monthly call: what works, what we sharpen'
-      body: 'Once a month we have a call with you: what worked, what did not? Which rules do we sharpen, which models do we update, which project do we take on next? New input leads to new concepts – the loop closes.'
+    - id: call
+      navLabel: 'Call'
+      heading: 'One call. You talk.'
+      body: 'You show us what eats your time and how it works today. Nothing else to prepare.'
+      items: ['Incoming invoices', 'Email inbox', 'Excel lists', 'Approvals']
+    - id: concept
+      navLabel: 'Concept'
+      heading: 'Our cluster drafts your concept'
+      body: 'Concrete and plain: which task the AI takes on and where you decide. For example:'
+      items: ['Collect and sort invoices from the inbox', 'Match amounts against the order', 'Put mismatches up for approval', 'Hand over to accounting, ready to book']
+    - id: agents
+      navLabel: 'Agents'
+      heading: 'Your own sub-agents for your system'
+      body: 'The cluster builds specialised agents that work inside your systems. Your data stays with you. We only know the processes and see whether they run: runtime, errors, costs.'
+      items: ['Sorting agent', 'Checking agent', 'Approval agent']
+      note: 'Your data stays with you'
+    - id: review
+      navLabel: 'Monthly call'
+      heading: 'Once a month we sharpen it'
+      body: 'Together we review what works well and what does not, and adjust the system.'
+      items: ['Sorting runs reliably', 'New suppliers are not recognised yet', 'Rule added, agent updated']
     - id: growth
       navLabel: 'Growth'
-      heading: 'Automating more, area by area'
-      body: 'Over time the cluster tunes itself to your business: errors become fewer, results more precise, and it takes on more tasks. It grows area by area, for example with bookkeeping and bank data, your own CRM, your own frontends or apps and local models, until it covers your business.'
-      areas:
-        - label: 'Bookkeeping & bank data'
-        - label: 'Your own CRM'
-        - label: 'Your own frontends/apps'
-        - label: 'Local models'
-    - id: service
-      navLabel: 'Offer'
-      heading: 'Setup as a project, operation as monthly support'
-      body: 'The build is one project, the ongoing operation after that a monthly retainer. A cluster is never finished, it grows with your company. We keep building, step by step and traceably. In the free intro call we clarify what your cluster starts with.'
-      billingNote: 'Build = one project · Operation = monthly retainer'
-    - id: outlook
-      navLabel: 'Phone'
-      heading: 'Outlook: less screen, more phone'
-      body: 'A phone call with your agent instead of a click on the screen – this is already possible today via the Claude app.'
+      heading: 'One solution turns into more'
+      body: 'The better we know how you work, the easier it is to automate further areas. An incoming-invoice check can even grow into your own CRM.'
+      items: ['Incoming invoices', 'Payment reminders', 'Quotes', 'Your own CRM']
+    - id: talk
+      navLabel: 'First call'
+      heading: 'Start with a first call'
+      body: 'Free. We work out where your cluster begins.'
 faqHeading: 'Frequently asked questions about AI consulting and AI automation'
 faq:
   - question: 'What does an AI agency like Venture Labs do?'
