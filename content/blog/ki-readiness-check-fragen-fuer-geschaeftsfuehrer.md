@@ -15,7 +15,7 @@ author: "VentureLabs Team"
 draft: true
 kind: "blog"
 plannedUrl: "/de/blog/ki-readiness-check-fragen-fuer-geschaeftsfuehrer/"
-week: "Woche 5 · 14.12."
+week: "Runde 1"
 keyword: "ki readiness check"
 # video: Der Plan nennt für diesen Artikel kein Video; die Idee «Warum jeder Agent mit leerem Kopf startet» (04.11., #12, Talking-Head) ist die Quelle der Datenbasis-Fragen und noch nicht gedreht
 content:
@@ -69,8 +69,8 @@ content:
     text: "KI-Potenzialanalyse und Readiness-Check für den Mittelstand"
     href: "/leistungen/ki-potenzialanalyse"
   - type: "link"
-    text: "KI-Reifegrad-Test mit Pulse Score"
-    href: "/leistungen/ki-reifegrad-test"  # prüfen: Seite /leistungen/ki-reifegrad-test ist geplant und existiert noch nicht; Link erst nach Fertigstellung der Seite live schalten
+    text: "Weiterlesen: KI-Beratung für den Mittelstand"
+    href: "/blog/ki-beratung-mittelstand"
   - type: "link"
     text: "Wissen: Begriffe rund um KI im Mittelstand"
     href: "/wissen"

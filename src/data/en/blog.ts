@@ -1210,7 +1210,7 @@ export const blogPosts: BlogPost[] = [
     "draft": true,
     "kind": "blog",
     "plannedUrl": "/en/blog/ki-readiness-check-fragen-fuer-geschaeftsfuehrer/",
-    "week": "Woche 5 · 14.12.",
+    "week": "Runde 1",
     "keyword": "ki readiness check",
     "content": [
       {
@@ -1312,8 +1312,8 @@ export const blogPosts: BlogPost[] = [
       },
       {
         "type": "link",
-        "text": "AI maturity test with Pulse Score",
-        "href": "/leistungen/ki-reifegrad-test"
+        "text": "Read on: AI consulting for mid-sized companies",
+        "href": "/blog/ki-beratung-mittelstand"
       },
       {
         "type": "link",
@@ -3000,6 +3000,212 @@ export const blogPosts: BlogPost[] = [
         "type": "link",
         "text": "Use the Pulse Check to clarify where permissions and approvals matter in the company",
         "href": "/leistungen/ki-potenzialanalyse"
+      }
+    ]
+  },
+  {
+    "slug": "ki-beratung-mittelstand",
+    "title": "AI consulting for mid-sized companies: when it pays off and what should come out of it",
+    "seoTitle": "AI consulting for mid-sized companies – Venture Labs",
+    "seoDescription": "AI consulting for mid-sized companies: when it pays off, what you should have at the end and which questions to ask a provider before you start.",
+    "excerpt": "When AI consulting makes sense, what should be on the table at the end and which questions to ask a provider first.",
+    "topicSlug": "ai-automation",
+    "topic": "AI Automation",
+    "readTime": "5 min read",
+    "featured": false,
+    "publishedDate": "December 14, 2026",
+    "author": "VentureLabs Team",
+    "draft": true,
+    "kind": "blog",
+    "plannedUrl": "/en/blog/ki-beratung-mittelstand/",
+    "week": "Runde 1",
+    "keyword": "ai consulting for smes",
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "AI consulting pays off for a mid-sized company when tasks regularly cost time but it is unclear which of them AI can sensibly handle. Good consulting does not end with slides but with a choice: what gets built first, what waits and what is better left alone."
+      },
+      {
+        "type": "heading",
+        "text": "When consulting makes sense"
+      },
+      {
+        "type": "paragraph",
+        "text": "Three situations often come together. There are many ideas but no order. Individual tools are tried out without ever becoming a fixed workflow. Or nobody in the company has the time to look at data, systems and rules together."
+      },
+      {
+        "type": "paragraph",
+        "text": "Consulting makes less sense when the task is small and clear and standard software already covers it. Then the software is the better answer."
+      },
+      {
+        "type": "heading",
+        "text": "What you should have at the end"
+      },
+      {
+        "type": "paragraph",
+        "text": "A short list of concrete use cases, sorted by benefit and effort. An assessment of whether data, workflows, tools and responsibilities are sufficient. And for each case a reasoned recommendation: build, wait or drop."
+      },
+      {
+        "type": "heading",
+        "text": "Five questions for a provider"
+      },
+      {
+        "type": "paragraph",
+        "text": "1. Will you look at how work is actually done here, or only at what the process description says?"
+      },
+      {
+        "type": "paragraph",
+        "text": "2. What do we hold in our hands at the end, and can we continue with it without you?"
+      },
+      {
+        "type": "paragraph",
+        "text": "3. Do you build what you recommend and look after it in operation?"
+      },
+      {
+        "type": "paragraph",
+        "text": "4. Where is our data, and what of it leaves the company?"
+      },
+      {
+        "type": "paragraph",
+        "text": "5. How are running costs capped, and who approves before anything goes outside?"
+      },
+      {
+        "type": "heading",
+        "text": "How we work"
+      },
+      {
+        "type": "paragraph",
+        "text": "At Venture Labs it starts with the Pulse Check. It takes 1 to 2 days: we look at processes, data, tools and team and deliver a prioritised roadmap with 3 to 5 use cases. Then you decide whether to continue. Pulse Build implements, Pulse Care looks after operations. No step commits you to the next."
+      },
+      {
+        "type": "link",
+        "text": "AI potential analysis and readiness check",
+        "href": "/leistungen/ki-potenzialanalyse"
+      },
+      {
+        "type": "link",
+        "text": "All services at a glance",
+        "href": "/leistungen"
+      },
+      {
+        "type": "link",
+        "text": "Read on: AI readiness check in twelve questions",
+        "href": "/blog/ki-readiness-check-fragen-fuer-geschaeftsfuehrer"
+      },
+      {
+        "type": "heading",
+        "text": "Frequently asked questions"
+      },
+      {
+        "type": "paragraph",
+        "text": "Do we need our own IT department? No. To get started it is enough that someone can explain the workflows and arrange access."
+      },
+      {
+        "type": "paragraph",
+        "text": "What does AI consulting cost? That depends on the scope. We put a concrete, non-binding figure on the Pulse Check in the first call."
+      }
+    ]
+  },
+  {
+    "slug": "angebotserstellung-automatisieren",
+    "title": "Automating quote creation: from enquiry to reviewed draft",
+    "seoTitle": "Automate quote creation with AI agents – Venture Labs",
+    "seoDescription": "Automate quote creation: how an enquiry becomes a draft quote, what AI takes over, what stays with people and where to start in a mid-sized company.",
+    "excerpt": "How an enquiry by email becomes a draft quote, what runs automatically and where a person decides.",
+    "topicSlug": "ai-automation",
+    "topic": "AI Automation",
+    "readTime": "5 min read",
+    "featured": false,
+    "publishedDate": "December 14, 2026",
+    "author": "VentureLabs Team",
+    "draft": true,
+    "kind": "blog",
+    "plannedUrl": "/en/blog/angebotserstellung-automatisieren/",
+    "week": "Runde 1",
+    "keyword": "automate quote creation",
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "Quote creation can be automated where it consists of recurring steps: reading the enquiry, recognising product and quantity, looking up prices, assembling the document. The decision whether the quote goes out like that stays with a person."
+      },
+      {
+        "type": "heading",
+        "text": "Where the time goes today"
+      },
+      {
+        "type": "paragraph",
+        "text": "Rarely into the writing itself. What costs time is gathering: what was asked for, which items fit, which price applies to this customer, where the latest template is. If the enquiry arrives incomplete, a follow-up question comes first."
+      },
+      {
+        "type": "heading",
+        "text": "The workflow in four steps"
+      },
+      {
+        "type": "paragraph",
+        "text": "1. The enquiry is read. Product, quantity and date are extracted, missing details are flagged."
+      },
+      {
+        "type": "paragraph",
+        "text": "2. The line items are matched against your master data and price lists."
+      },
+      {
+        "type": "paragraph",
+        "text": "3. The draft is created in your CRM or your template."
+      },
+      {
+        "type": "paragraph",
+        "text": "4. You check, change and approve. Only then does the quote go out."
+      },
+      {
+        "type": "heading",
+        "text": "What stays with people"
+      },
+      {
+        "type": "paragraph",
+        "text": "Discounts, special requests, delivery commitments and the question whether you want the job at all. An agent can point things out, but it should not decide."
+      },
+      {
+        "type": "heading",
+        "text": "Prerequisites"
+      },
+      {
+        "type": "paragraph",
+        "text": "Prices and items need to be up to date in one place. You need a template that is actually used and access to the mailbox or system where enquiries arrive. Contradictory price lists should be cleaned up first."
+      },
+      {
+        "type": "heading",
+        "text": "Where to start"
+      },
+      {
+        "type": "paragraph",
+        "text": "With a type of quote that occurs often and has few special cases. Once the draft works reliably there, add the next. A simple measure is how much of a draft still gets changed before approval."
+      },
+      {
+        "type": "link",
+        "text": "What AI automation can take over",
+        "href": "/leistungen"
+      },
+      {
+        "type": "link",
+        "text": "AI potential analysis: find the right first case",
+        "href": "/leistungen/ki-potenzialanalyse"
+      },
+      {
+        "type": "link",
+        "text": "Read on: AI consulting for mid-sized companies",
+        "href": "/blog/ki-beratung-mittelstand"
+      },
+      {
+        "type": "heading",
+        "text": "Frequently asked questions"
+      },
+      {
+        "type": "paragraph",
+        "text": "Do we need new quoting software? Not necessarily. The draft can be created in the system you already use, provided it can be connected."
+      },
+      {
+        "type": "paragraph",
+        "text": "Are quotes sent automatically? Not in the workflow described here. A person approves every draft."
       }
     ]
   }

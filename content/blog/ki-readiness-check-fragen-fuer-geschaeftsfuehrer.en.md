@@ -15,7 +15,7 @@ author: "VentureLabs Team"
 draft: true
 kind: "blog"
 plannedUrl: "/en/blog/ki-readiness-check-fragen-fuer-geschaeftsfuehrer/"
-week: "Woche 5 · 14.12."
+week: "Runde 1"
 keyword: "ki readiness check"
 # video: the plan names no video for this article; the idea "Why every agent starts with an empty head" (04.11., #12, talking head) is the source of the data questions and not shot yet
 content:
@@ -69,8 +69,8 @@ content:
     text: "AI potential analysis and readiness check for mid-sized companies"
     href: "/leistungen/ki-potenzialanalyse"
   - type: "link"
-    text: "AI maturity test with Pulse Score"
-    href: "/leistungen/ki-reifegrad-test"  # prüfen: page /leistungen/ki-reifegrad-test is planned and does not exist yet; switch the link on only once the page is finished
+    text: "Read on: AI consulting for mid-sized companies"
+    href: "/blog/ki-beratung-mittelstand"
   - type: "link"
     text: "Knowledge hub: terms around AI in mid-sized companies"
     href: "/wissen"

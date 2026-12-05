@@ -1220,7 +1220,7 @@ export const blogPosts: BlogPost[] = [
     "draft": true,
     "kind": "blog",
     "plannedUrl": "/de/blog/ki-readiness-check-fragen-fuer-geschaeftsfuehrer/",
-    "week": "Woche 5 · 14.12.",
+    "week": "Runde 1",
     "keyword": "ki readiness check",
     "content": [
       {
@@ -1322,8 +1322,8 @@ export const blogPosts: BlogPost[] = [
       },
       {
         "type": "link",
-        "text": "KI-Reifegrad-Test mit Pulse Score",
-        "href": "/leistungen/ki-reifegrad-test"
+        "text": "Weiterlesen: KI-Beratung für den Mittelstand",
+        "href": "/blog/ki-beratung-mittelstand"
       },
       {
         "type": "link",
@@ -3010,6 +3010,212 @@ export const blogPosts: BlogPost[] = [
         "type": "link",
         "text": "Mit dem Pulse Check klären, wo im eigenen Unternehmen Rechte und Freigaben wichtig sind",
         "href": "/leistungen/ki-potenzialanalyse"
+      }
+    ]
+  },
+  {
+    "slug": "ki-beratung-mittelstand",
+    "title": "KI-Beratung für den Mittelstand: Wann sie sich lohnt und was dabei herauskommen sollte",
+    "seoTitle": "KI-Beratung im Mittelstand: wann lohnt sie? – Venture Labs",
+    "seoDescription": "KI-Beratung für den Mittelstand: wann sie sich lohnt, was am Ende vorliegen sollte und mit welchen Fragen sich ein Anbieter vor dem Start prüfen lässt.",
+    "excerpt": "Wann KI-Beratung im Mittelstand sinnvoll ist, was am Ende auf dem Tisch liegen sollte und welche Fragen man einem Anbieter vorher stellt.",
+    "topicSlug": "ai-automation",
+    "topic": "AI Automation",
+    "readTime": "5 Min. Lesezeit",
+    "featured": false,
+    "publishedDate": "14. Dezember 2026",
+    "author": "VentureLabs Team",
+    "draft": true,
+    "kind": "blog",
+    "plannedUrl": "/de/blog/ki-beratung-mittelstand/",
+    "week": "Runde 1",
+    "keyword": "ki beratung mittelstand",
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "KI-Beratung lohnt sich für den Mittelstand dann, wenn es Aufgaben gibt, die regelmäßig Zeit kosten, aber unklar ist, welche davon sich mit KI sinnvoll erledigen lassen. Gute Beratung endet nicht bei Folien, sondern bei einer Auswahl: Was wird zuerst umgesetzt, was wartet, und was lässt man besser."
+      },
+      {
+        "type": "heading",
+        "text": "Wann Beratung sinnvoll ist"
+      },
+      {
+        "type": "paragraph",
+        "text": "Drei Lagen kommen häufig zusammen. Es gibt viele Ideen, aber keine Reihenfolge. Einzelne Werkzeuge werden ausprobiert, ohne dass daraus ein fester Ablauf wird. Oder niemand im Haus hat die Zeit, Daten, Systeme und Regeln zusammen anzusehen."
+      },
+      {
+        "type": "paragraph",
+        "text": "Weniger sinnvoll ist Beratung, wenn die Aufgabe klein und klar ist und eine Standardsoftware sie bereits abdeckt. Dann ist die Software die bessere Antwort."
+      },
+      {
+        "type": "heading",
+        "text": "Was am Ende vorliegen sollte"
+      },
+      {
+        "type": "paragraph",
+        "text": "Eine kurze Liste konkreter Anwendungsfälle, nach Nutzen und Aufwand sortiert. Dazu eine Einschätzung, ob Daten, Abläufe, Werkzeuge und Zuständigkeiten dafür ausreichen. Und zu jedem Fall eine begründete Empfehlung: umsetzen, warten oder lassen."
+      },
+      {
+        "type": "heading",
+        "text": "Fünf Fragen an einen Anbieter"
+      },
+      {
+        "type": "paragraph",
+        "text": "1. Schaut ihr euch an, wie bei uns tatsächlich gearbeitet wird, oder nur, was in der Prozessbeschreibung steht?"
+      },
+      {
+        "type": "paragraph",
+        "text": "2. Was halten wir am Ende in der Hand, und können wir damit auch ohne euch weitermachen?"
+      },
+      {
+        "type": "paragraph",
+        "text": "3. Setzt ihr das, was ihr empfehlt, auch selbst um und betreut es im Betrieb?"
+      },
+      {
+        "type": "paragraph",
+        "text": "4. Wo liegen unsere Daten, und was davon verlässt das Unternehmen?"
+      },
+      {
+        "type": "paragraph",
+        "text": "5. Wie werden die laufenden Kosten begrenzt, und wer gibt frei, bevor etwas nach außen geht?"
+      },
+      {
+        "type": "heading",
+        "text": "So gehen wir vor"
+      },
+      {
+        "type": "paragraph",
+        "text": "Bei Venture Labs beginnt es mit dem Pulse Check. Er dauert 1 bis 2 Tage: Wir sehen uns Prozesse, Daten, Werkzeuge und Team an und liefern eine priorisierte Roadmap mit 3 bis 5 Anwendungsfällen. Danach entscheidest du, ob es weitergeht. Pulse Build setzt um, Pulse Care betreut den Betrieb. Keiner der Schritte verpflichtet zum nächsten."
+      },
+      {
+        "type": "link",
+        "text": "KI-Potenzialanalyse und Readiness-Check",
+        "href": "/leistungen/ki-potenzialanalyse"
+      },
+      {
+        "type": "link",
+        "text": "Alle Leistungen im Überblick",
+        "href": "/leistungen"
+      },
+      {
+        "type": "link",
+        "text": "Weiterlesen: KI-Readiness-Check mit zwölf Fragen",
+        "href": "/blog/ki-readiness-check-fragen-fuer-geschaeftsfuehrer"
+      },
+      {
+        "type": "heading",
+        "text": "Häufige Fragen"
+      },
+      {
+        "type": "paragraph",
+        "text": "Brauchen wir eine eigene IT-Abteilung? Nein. Für den Einstieg reicht, dass jemand die Abläufe erklären und Zugänge organisieren kann."
+      },
+      {
+        "type": "paragraph",
+        "text": "Was kostet KI-Beratung? Das hängt vom Umfang ab. Bei uns wird der Pulse Check im Erstgespräch konkret und unverbindlich beziffert."
+      }
+    ]
+  },
+  {
+    "slug": "angebotserstellung-automatisieren",
+    "title": "Angebotserstellung automatisieren: Von der Anfrage zum geprüften Entwurf",
+    "seoTitle": "Angebotserstellung mit KI automatisieren – Venture Labs",
+    "seoDescription": "Angebotserstellung automatisieren: Wie aus einer Anfrage ein Angebotsentwurf wird, was KI übernimmt, was bei Menschen bleibt und womit man anfängt.",
+    "excerpt": "Wie aus einer Anfrage per Mail ein Angebotsentwurf wird, was dabei automatisch läuft und wo ein Mensch entscheidet.",
+    "topicSlug": "ai-automation",
+    "topic": "AI Automation",
+    "readTime": "5 Min. Lesezeit",
+    "featured": false,
+    "publishedDate": "14. Dezember 2026",
+    "author": "VentureLabs Team",
+    "draft": true,
+    "kind": "blog",
+    "plannedUrl": "/de/blog/angebotserstellung-automatisieren/",
+    "week": "Runde 1",
+    "keyword": "angebotserstellung",
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "Angebotserstellung lässt sich dort automatisieren, wo sie aus wiederkehrenden Schritten besteht: Anfrage lesen, Produkt und Menge erkennen, Preise nachschlagen, Dokument zusammensetzen. Die Entscheidung, ob das Angebot so rausgeht, bleibt bei einem Menschen."
+      },
+      {
+        "type": "heading",
+        "text": "Wo die Zeit heute bleibt"
+      },
+      {
+        "type": "paragraph",
+        "text": "Selten beim Schreiben selbst. Zeit kostet das Zusammensuchen: Was wurde angefragt, welche Artikel passen, welcher Preis gilt für diesen Kunden, wo liegt die letzte Vorlage. Kommt die Anfrage unvollständig an, folgt erst eine Rückfrage."
+      },
+      {
+        "type": "heading",
+        "text": "Der Ablauf in vier Schritten"
+      },
+      {
+        "type": "paragraph",
+        "text": "1. Die Anfrage wird gelesen. Produkt, Menge und Termin werden herausgezogen, fehlende Angaben werden markiert."
+      },
+      {
+        "type": "paragraph",
+        "text": "2. Die Positionen werden mit deinen Stammdaten und Preislisten abgeglichen."
+      },
+      {
+        "type": "paragraph",
+        "text": "3. Der Entwurf entsteht in deinem CRM oder in deiner Vorlage."
+      },
+      {
+        "type": "paragraph",
+        "text": "4. Du prüfst, änderst und gibst frei. Erst dann geht das Angebot raus."
+      },
+      {
+        "type": "heading",
+        "text": "Was bei Menschen bleibt"
+      },
+      {
+        "type": "paragraph",
+        "text": "Rabatte, Sonderwünsche, Lieferzusagen und die Frage, ob man den Auftrag überhaupt will. Ein Agent kann dafür Hinweise geben, entscheiden sollte er nicht."
+      },
+      {
+        "type": "heading",
+        "text": "Voraussetzungen"
+      },
+      {
+        "type": "paragraph",
+        "text": "Preise und Artikel müssen an einer Stelle aktuell vorliegen. Es braucht eine Vorlage, die tatsächlich verwendet wird, und einen Zugang zum Postfach oder System, in dem Anfragen ankommen. Widersprüchliche Preislisten sollte man vorher aufräumen."
+      },
+      {
+        "type": "heading",
+        "text": "Womit anfangen"
+      },
+      {
+        "type": "paragraph",
+        "text": "Mit einer Angebotsart, die oft vorkommt und wenig Sonderfälle hat. Läuft der Entwurf dort zuverlässig, kommt die nächste dazu. Eine einfache Messgröße ist, wie viel an einem Entwurf vor der Freigabe noch geändert wird."
+      },
+      {
+        "type": "link",
+        "text": "Was KI-Automatisierung übernehmen kann",
+        "href": "/leistungen"
+      },
+      {
+        "type": "link",
+        "text": "KI-Potenzialanalyse: den passenden ersten Fall finden",
+        "href": "/leistungen/ki-potenzialanalyse"
+      },
+      {
+        "type": "link",
+        "text": "Weiterlesen: KI-Beratung für den Mittelstand",
+        "href": "/blog/ki-beratung-mittelstand"
+      },
+      {
+        "type": "heading",
+        "text": "Häufige Fragen"
+      },
+      {
+        "type": "paragraph",
+        "text": "Brauchen wir dafür eine neue Angebotssoftware? Nicht unbedingt. Der Entwurf kann in dem System entstehen, das du schon nutzt, sofern es sich anbinden lässt."
+      },
+      {
+        "type": "paragraph",
+        "text": "Werden Angebote automatisch versendet? In dem hier beschriebenen Ablauf nicht. Jeder Entwurf wird von einem Menschen freigegeben."
       }
     ]
   }
