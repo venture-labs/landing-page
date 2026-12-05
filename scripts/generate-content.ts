@@ -401,8 +401,13 @@ export function getCaseDetail(slug: string): CaseDetail | undefined {
     resolve(outDir, "blog.ts"),
     `${banner()}
 export interface BlogContentBlock {
-  type: "heading" | "paragraph" | "link";
+  /** "step": one card of a workflow (text = title). "faq": a collapsible question (text = question). */
+  type: "heading" | "paragraph" | "link" | "step" | "faq";
   text: string;
+  /** Only for type "step". */
+  body?: string;
+  /** Only for type "faq". */
+  answer?: string;
   /** Only for type "link": a path inside the site, without the locale prefix (e.g. "/playbook"). */
   href?: string;
 }
@@ -419,6 +424,9 @@ export interface BlogPost {
   featured: boolean;
   publishedDate: string;
   author: string;
+  /** Cover photo (path under public/); shown desaturated with a purple tint. Empty: topic icon placeholder. */
+  image: string;
+  imageAlt: string;
   /** Draft: kept out of the blog list, the sitemap and search engines (noindex) until the owner approves it. */
   draft: boolean;
   /** Draft review metadata (shown only on the hidden review page): article kind, planned final URL, plan week, search keyword. */
@@ -442,6 +450,8 @@ export const blogPosts: BlogPost[] = ${JSON.stringify(
         featured: !!p.featured,
         publishedDate: p.publishedDate,
         author: p.author,
+        image: p.image ?? "",
+        imageAlt: p.imageAlt ?? "",
         draft: !!p.draft,
         kind: p.kind ?? "",
         plannedUrl: p.plannedUrl ?? "",
@@ -451,6 +461,8 @@ export const blogPosts: BlogPost[] = ${JSON.stringify(
           type: b!.type,
           text: b!.text,
           ...(b!.type === "link" ? { href: String(b!.href ?? "") } : {}),
+          ...(b!.type === "step" ? { body: String(b!.body ?? "") } : {}),
+          ...(b!.type === "faq" ? { answer: String(b!.answer ?? "") } : {}),
         })),
       })),
       null,

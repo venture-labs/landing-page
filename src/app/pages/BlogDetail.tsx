@@ -1,12 +1,13 @@
 import { useEffect, useRef } from "react";
 import { useParams, Link, Navigate } from "react-router";
 import { motion } from "motion/react";
-import { ArrowLeft, ArrowRight, Code2, Building2, Palette, Bot } from "lucide-react";
+import { ArrowLeft, ArrowRight, ChevronDown, Code2, Building2, Palette, Bot } from "lucide-react";
 import { useTranslation } from "react-i18next";
 import { Navbar } from "@/app/components/Navbar";
 import { Footer } from "@/app/components/Footer";
 import { useLocale } from "@/app/locale";
 import { useBlogDetail, isWissenPost } from "@/data/content";
+import type { BlogContentBlock } from "@/data/de/blog";
 import { CTAS, EVENTS, PLACEMENTS, trackEvent } from "@/app/analytics";
 
 const topicAccent: Record<string, string> = {
@@ -29,6 +30,17 @@ function slugify(text: string) {
     .replace(/[äöüß]/g, (c) => ({ ä: "ae", ö: "oe", ü: "ue", ß: "ss" })[c] ?? c)
     .replace(/[^a-z0-9]+/g, "-")
     .replace(/(^-|-$)/g, "");
+}
+
+/** Consecutive "step" blocks form one group, so the cards can be numbered as one list. */
+function groupBlocks(blocks: BlogContentBlock[]) {
+  const groups: BlogContentBlock[][] = [];
+  for (const block of blocks) {
+    const last = groups[groups.length - 1];
+    if (last && last[0].type === block.type && (block.type === "step" || block.type === "faq")) last.push(block);
+    else groups.push([block]);
+  }
+  return groups;
 }
 
 /** One article page for both sections: /blog/:slug (blog posts) and /wissen/:slug (hub articles). */
@@ -163,7 +175,7 @@ export function BlogDetail({ section = "blog" }: { section?: "blog" | "wissen" }
               </div>
 
               {headings.length > 0 && (
-                <div className="flex flex-col gap-3 border-t border-white/10 pt-6">
+                <div className="hidden lg:flex flex-col gap-3 border-t border-white/10 pt-6">
                   <p className="text-white/40 font-light text-xs uppercase tracking-wide mb-1">
                     {t("blog.tableOfContents")}
                   </p>
@@ -185,21 +197,76 @@ export function BlogDetail({ section = "blog" }: { section?: "blog" | "wissen" }
 
             {/* ─── content ─────────────────────────────────────────── */}
             <div className="flex flex-col gap-8 min-w-0">
-              <div
-                className="w-full h-[280px] lg:h-[360px] flex items-center justify-center"
-                style={{ background: `linear-gradient(146deg, ${accent}33 0%, ${accent}08 100%)` }}
-              >
-                <div
-                  className="w-20 h-20 rounded-xl flex items-center justify-center"
-                  style={{ backgroundColor: `${accent}22`, border: `1px solid ${accent}44` }}
-                >
-                  {topicIcon[post.topicSlug]}
+              {post.image ? (
+                <div className="relative isolate w-full h-[280px] lg:h-[360px] overflow-hidden rounded-2xl">
+                  <img src={post.image} alt={post.imageAlt} width={1600} height={900} className="h-full w-full object-cover grayscale brightness-90" />
+                  {/* very light purple tint over the desaturated photo */}
+                  <div className="absolute inset-0 bg-[#8129ff] opacity-[0.14] mix-blend-color" aria-hidden />
+                  <div className="absolute inset-0 bg-[#8129ff]/[0.04]" aria-hidden />
                 </div>
-              </div>
+              ) : (
+                <div
+                  className="w-full h-[280px] lg:h-[360px] flex items-center justify-center"
+                  style={{ background: `linear-gradient(146deg, ${accent}33 0%, ${accent}08 100%)` }}
+                >
+                  <div
+                    className="w-20 h-20 rounded-xl flex items-center justify-center"
+                    style={{ backgroundColor: `${accent}22`, border: `1px solid ${accent}44` }}
+                  >
+                    {topicIcon[post.topicSlug]}
+                  </div>
+                </div>
+              )}
 
               <div className="flex flex-col gap-6 max-w-3xl">
-                {post.content.map((block, i) =>
-                  block.type === "heading" ? (
+                {groupBlocks(post.content).map((group, i) => {
+                  const block = group[0];
+                  if (block.type === "step") {
+                    return (
+                      <ol key={i} className="flex flex-col gap-3">
+                        {group.map((step, n) => (
+                          <li key={step.text} className="flex gap-4 rounded-xl border border-white/10 bg-white/[0.03] p-5">
+                            <span
+                              className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full font-semibold"
+                              style={{ color: accent, backgroundColor: `${accent}1a`, fontSize: "var(--text-small)" }}
+                              aria-hidden
+                            >
+                              {n + 1}
+                            </span>
+                            <div className="min-w-0">
+                              <h3 className="font-semibold text-white leading-snug" style={{ fontSize: "var(--text-body)" }}>
+                                {step.text}
+                              </h3>
+                              <p className="mt-2 text-white/70 font-light leading-relaxed" style={{ fontSize: "var(--text-body)" }}>
+                                {step.body}
+                              </p>
+                            </div>
+                          </li>
+                        ))}
+                      </ol>
+                    );
+                  }
+                  if (block.type === "faq") {
+                    return (
+                      <div key={i} className="flex flex-col">
+                        {group.map((f) => (
+                          <details key={f.text} className="group border-t border-white/10 last:border-b py-5">
+                            <summary
+                              className="flex cursor-pointer list-none items-start justify-between gap-4 font-semibold text-white [&::-webkit-details-marker]:hidden"
+                              style={{ fontSize: "var(--text-body)" }}
+                            >
+                              <span>{f.text}</span>
+                              <ChevronDown size={20} className="mt-1 shrink-0 text-white/50 transition-transform group-open:rotate-180" aria-hidden />
+                            </summary>
+                            <p className="mt-4 text-white/70 font-light leading-relaxed" style={{ fontSize: "var(--text-body)" }}>
+                              {f.answer}
+                            </p>
+                          </details>
+                        ))}
+                      </div>
+                    );
+                  }
+                  return block.type === "heading" ? (
                     <h2
                       key={i}
                       id={slugify(block.text)}
@@ -225,8 +292,8 @@ export function BlogDetail({ section = "blog" }: { section?: "blog" | "wissen" }
                     >
                       {block.text}
                     </p>
-                  ),
-                )}
+                  );
+                })}
               </div>
 
               <div className="flex flex-col gap-4 border-t border-white/10 pt-8 mt-4 max-w-3xl">

@@ -12,10 +12,12 @@ readTime: "7 min read"
 featured: false
 publishedDate: "December 14, 2026"  # prüfen: publication date is set by Christian at go-live; follows the SEO plan's weekly schedule
 author: "VentureLabs Team"
+image: "/uploads/blog/ki-readiness-check.jpg"  # Foto: Vitaly Gariev, Unsplash License
+imageAlt: "Two colleagues looking at figures on a laptop"
 draft: true
 kind: "blog"
 plannedUrl: "/en/blog/ki-readiness-check-fragen-fuer-geschaeftsfuehrer/"
-week: "Woche 5 · 14.12."
+week: "Runde 1"
 keyword: "ki readiness check"
 # video: the plan names no video for this article; the idea "Why every agent starts with an empty head" (04.11., #12, talking head) is the source of the data questions and not shot yet
 content:
@@ -69,8 +71,8 @@ content:
     text: "AI potential analysis and readiness check for mid-sized companies"
     href: "/leistungen/ki-potenzialanalyse"
   - type: "link"
-    text: "AI maturity test with Pulse Score"
-    href: "/leistungen/ki-reifegrad-test"  # prüfen: page /leistungen/ki-reifegrad-test is planned and does not exist yet; switch the link on only once the page is finished
+    text: "Read on: AI consulting for mid-sized companies"
+    href: "/blog/ki-beratung-mittelstand"
   - type: "link"
     text: "Knowledge hub: terms around AI in mid-sized companies"
     href: "/wissen"
@@ -79,10 +81,22 @@ content:
     href: "/blog/warum-ki-projekte-im-mittelstand-scheitern"
   - type: "heading"
     text: "Frequently asked questions"
-  - type: "paragraph"
-    text: "What is an AI readiness check? A structured review of the prerequisites for AI in a company: data basis, processes, tools, responsibilities and rules. It complements the potential analysis, which looks for suitable use cases."
-  - type: "paragraph"
-    text: "Who should answer the questions? Ideally management together with the teams that do the task today, and with IT. Different answers to the same question show where clarification is needed."
-  - type: "paragraph"
-    text: "Are twelve questions enough for a decision? They are enough for a status check and a list of open points. Investments should only be decided once the processes and data of a concrete use case have been looked at."
+  - type: "faq"
+    text: "What is an AI readiness check?"
+    answer: "A structured review of the prerequisites for AI in a company: data basis, processes, tools, responsibilities and rules. It complements the potential analysis, which looks for suitable use cases."
+  - type: "faq"
+    text: "Who should answer the questions?"
+    answer: "Ideally management together with the teams that do the task today, and with IT. Different answers to the same question show where clarification is needed."
+  - type: "faq"
+    text: "Are twelve questions enough for a decision?"
+    answer: "They are enough for a status check and a list of open points. Investments should only be decided once the processes and data of a concrete use case have been looked at."
+  - type: "faq"
+    text: "How much time should we plan?"
+    answer: "That depends on how many people are involved. It makes sense to answer the questions individually first and then discuss the differences together."
+  - type: "faq"
+    text: "What if many questions stay open?"
+    answer: "Then that is the actual insight. It is enough to close the gaps for a single task instead of preparing the whole company."
+  - type: "faq"
+    text: "How often should we repeat the questions?"
+    answer: "Whenever a new use case comes up or systems, data or responsibilities change considerably."
 ---
