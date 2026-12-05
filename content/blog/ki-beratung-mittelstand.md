@@ -12,6 +12,8 @@ readTime: "5 Min. Lesezeit"
 featured: false
 publishedDate: "14. Dezember 2026"  # prüfen: Veröffentlichungsdatum beim Go-live setzen
 author: "VentureLabs Team"
+image: "/uploads/blog/ki-beratung.jpg"  # Foto: Vitaly Gariev, Unsplash License
+imageAlt: "Zwei Personen besprechen eine Auswertung am Laptop"
 draft: true
 kind: "blog"
 plannedUrl: "/de/blog/ki-beratung-mittelstand/"

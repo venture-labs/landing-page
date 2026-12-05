@@ -12,6 +12,8 @@ readTime: "5 Min. Lesezeit"
 featured: false
 publishedDate: "14. Dezember 2026"  # prüfen: Veröffentlichungsdatum beim Go-live setzen
 author: "VentureLabs Team"
+image: "/uploads/blog/angebotserstellung.jpg"  # Foto: Vitaly Gariev, Unsplash License
+imageAlt: "Mann macht Notizen neben seinem Laptop"
 draft: true
 kind: "blog"
 plannedUrl: "/de/blog/angebotserstellung-automatisieren/"

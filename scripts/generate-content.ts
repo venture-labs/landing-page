@@ -424,6 +424,9 @@ export interface BlogPost {
   featured: boolean;
   publishedDate: string;
   author: string;
+  /** Cover photo (path under public/); shown desaturated with a purple tint. Empty: topic icon placeholder. */
+  image: string;
+  imageAlt: string;
   /** Draft: kept out of the blog list, the sitemap and search engines (noindex) until the owner approves it. */
   draft: boolean;
   /** Draft review metadata (shown only on the hidden review page): article kind, planned final URL, plan week, search keyword. */
@@ -447,6 +450,8 @@ export const blogPosts: BlogPost[] = ${JSON.stringify(
         featured: !!p.featured,
         publishedDate: p.publishedDate,
         author: p.author,
+        image: p.image ?? "",
+        imageAlt: p.imageAlt ?? "",
         draft: !!p.draft,
         kind: p.kind ?? "",
         plannedUrl: p.plannedUrl ?? "",

@@ -12,6 +12,8 @@ readTime: "7 min read"
 featured: false
 publishedDate: "December 14, 2026"  # prüfen: publication date is set by Christian at go-live; follows the SEO plan's weekly schedule
 author: "VentureLabs Team"
+image: "/uploads/blog/ki-readiness-check.jpg"  # Foto: Vitaly Gariev, Unsplash License
+imageAlt: "Two colleagues looking at figures on a laptop"
 draft: true
 kind: "blog"
 plannedUrl: "/en/blog/ki-readiness-check-fragen-fuer-geschaeftsfuehrer/"

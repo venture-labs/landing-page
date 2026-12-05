@@ -12,6 +12,8 @@ readTime: "7 Min. Lesezeit"
 featured: false
 publishedDate: "14. Dezember 2026"  # prüfen: Veröffentlichungsdatum setzt Christian beim Go-live; so steht der Wochenplan des SEO-Plans
 author: "VentureLabs Team"
+image: "/uploads/blog/ki-readiness-check.jpg"  # Foto: Vitaly Gariev, Unsplash License
+imageAlt: "Zwei Kollegen sehen sich Kennzahlen am Laptop an"
 draft: true
 kind: "blog"
 plannedUrl: "/de/blog/ki-readiness-check-fragen-fuer-geschaeftsfuehrer/"

@@ -197,17 +197,25 @@ export function BlogDetail({ section = "blog" }: { section?: "blog" | "wissen" }
 
             {/* ─── content ─────────────────────────────────────────── */}
             <div className="flex flex-col gap-8 min-w-0">
-              <div
-                className="w-full h-[280px] lg:h-[360px] flex items-center justify-center"
-                style={{ background: `linear-gradient(146deg, ${accent}33 0%, ${accent}08 100%)` }}
-              >
-                <div
-                  className="w-20 h-20 rounded-xl flex items-center justify-center"
-                  style={{ backgroundColor: `${accent}22`, border: `1px solid ${accent}44` }}
-                >
-                  {topicIcon[post.topicSlug]}
+              {post.image ? (
+                <div className="relative isolate w-full h-[280px] lg:h-[360px] overflow-hidden rounded-2xl">
+                  <img src={post.image} alt={post.imageAlt} width={1600} height={900} className="h-full w-full object-cover grayscale brightness-90" />
+                  {/* very light purple tint over the desaturated photo */}
+                  <div className="absolute inset-0 bg-[#8129ff] opacity-[0.06] mix-blend-color" aria-hidden />
                 </div>
-              </div>
+              ) : (
+                <div
+                  className="w-full h-[280px] lg:h-[360px] flex items-center justify-center"
+                  style={{ background: `linear-gradient(146deg, ${accent}33 0%, ${accent}08 100%)` }}
+                >
+                  <div
+                    className="w-20 h-20 rounded-xl flex items-center justify-center"
+                    style={{ backgroundColor: `${accent}22`, border: `1px solid ${accent}44` }}
+                  >
+                    {topicIcon[post.topicSlug]}
+                  </div>
+                </div>
+              )}
 
               <div className="flex flex-col gap-6 max-w-3xl">
                 {groupBlocks(post.content).map((group, i) => {
