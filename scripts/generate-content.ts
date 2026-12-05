@@ -401,8 +401,13 @@ export function getCaseDetail(slug: string): CaseDetail | undefined {
     resolve(outDir, "blog.ts"),
     `${banner()}
 export interface BlogContentBlock {
-  type: "heading" | "paragraph" | "link";
+  /** "step": one card of a workflow (text = title). "faq": a collapsible question (text = question). */
+  type: "heading" | "paragraph" | "link" | "step" | "faq";
   text: string;
+  /** Only for type "step". */
+  body?: string;
+  /** Only for type "faq". */
+  answer?: string;
   /** Only for type "link": a path inside the site, without the locale prefix (e.g. "/playbook"). */
   href?: string;
 }
@@ -451,6 +456,8 @@ export const blogPosts: BlogPost[] = ${JSON.stringify(
           type: b!.type,
           text: b!.text,
           ...(b!.type === "link" ? { href: String(b!.href ?? "") } : {}),
+          ...(b!.type === "step" ? { body: String(b!.body ?? "") } : {}),
+          ...(b!.type === "faq" ? { answer: String(b!.answer ?? "") } : {}),
         })),
       })),
       null,

@@ -44,8 +44,15 @@ content:
     text: "5. How are running costs capped, and who approves before anything goes outside?"
   - type: "heading"
     text: "How we work"
-  - type: "paragraph"
-    text: "At Venture Labs it starts with the Pulse Check. It takes 1 to 2 days: we look at processes, data, tools and team and deliver a prioritised roadmap with 3 to 5 use cases. Then you decide whether to continue. Pulse Build implements, Pulse Care looks after operations. No step commits you to the next."  # prüfen: duration, roadmap size and steps as on the landing page ki-potenzialanalyse
+  - type: "step"
+    text: "Pulse Check (1 to 2 days)"
+    body: "We look at processes, data, tools and team. You get a prioritised roadmap with 3 to 5 use cases."  # prüfen: steps, duration and scope as on the landing page ki-potenzialanalyse
+  - type: "step"
+    text: "Pulse Build"
+    body: "We implement the most important use cases, usually from 4 weeks."  # prüfen: steps, duration and scope as on the landing page ki-potenzialanalyse
+  - type: "step"
+    text: "Pulse Care"
+    body: "Fixed appointments, monitoring and regular development keep the system running. After each step you decide whether to continue."  # prüfen: steps, duration and scope as on the landing page ki-potenzialanalyse
   - type: "link"
     text: "AI potential analysis and readiness check"
     href: "/leistungen/ki-potenzialanalyse"
@@ -57,8 +64,19 @@ content:
     href: "/blog/ki-readiness-check-fragen-fuer-geschaeftsfuehrer"
   - type: "heading"
     text: "Frequently asked questions"
-  - type: "paragraph"
-    text: "Do we need our own IT department? No. To get started it is enough that someone can explain the workflows and arrange access."  # prüfen: IT department statement as on the services page; Christian confirms
-  - type: "paragraph"
-    text: "What does AI consulting cost? That depends on the scope. We put a concrete, non-binding figure on the Pulse Check in the first call."  # prüfen: deliberately no price
+  - type: "faq"
+    text: "Do we need our own IT department?"
+    answer: "No. To get started it is enough that someone can explain the workflows and arrange access."  # prüfen: IT department statement as on the services page; Christian confirms
+  - type: "faq"
+    text: "What does AI consulting cost?"
+    answer: "That depends on the scope. We put a concrete, non-binding figure on the Pulse Check in the first call."  # prüfen: deliberately no price
+  - type: "faq"
+    text: "How long does getting started take?"
+    answer: "The Pulse Check takes 1 to 2 days. Implementation follows only if you decide for it."  # prüfen: steps, duration and scope as on the landing page ki-potenzialanalyse
+  - type: "faq"
+    text: "What do we need to prepare?"
+    answer: "Nothing elaborate. A list of tasks that regularly cost time helps, plus someone who can explain them."
+  - type: "faq"
+    text: "What if AI does not pay off for us?"
+    answer: "Then the recommendation is to wait or drop it, with reasons."  # prüfen: as on the landing page ki-potenzialanalyse
 ---

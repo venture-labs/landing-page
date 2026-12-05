@@ -431,6 +431,9 @@ function buildPagesForLocale(lang: Locale): PageMeta[] {
       crumbs: [crumb(wissen ? footer.wissen : footer.blog, `/${section}`), crumb(p.title, `/${section}/${p.slug}`)],
       sourceFile: contentFile(lang, `blog/${p.slug}`),
       ...(p.draft ? { noindex: true, draft: true } : {}),
+      ...(p.content.some((b) => b.type === "faq")
+        ? { faq: p.content.filter((b) => b.type === "faq").map((b) => ({ question: b.text, answer: b.answer ?? "" })) }
+        : {}),
     });
   }
 

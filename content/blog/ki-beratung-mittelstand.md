@@ -44,8 +44,15 @@ content:
     text: "5. Wie werden die laufenden Kosten begrenzt, und wer gibt frei, bevor etwas nach außen geht?"
   - type: "heading"
     text: "So gehen wir vor"
-  - type: "paragraph"
-    text: "Bei Venture Labs beginnt es mit dem Pulse Check. Er dauert 1 bis 2 Tage: Wir sehen uns Prozesse, Daten, Werkzeuge und Team an und liefern eine priorisierte Roadmap mit 3 bis 5 Anwendungsfällen. Danach entscheidest du, ob es weitergeht. Pulse Build setzt um, Pulse Care betreut den Betrieb. Keiner der Schritte verpflichtet zum nächsten."  # prüfen: Dauer, Umfang der Roadmap und Schritte laut Landing Page ki-potenzialanalyse
+  - type: "step"
+    text: "Pulse Check (1 bis 2 Tage)"
+    body: "Wir sehen uns Prozesse, Daten, Werkzeuge und Team an. Du bekommst eine priorisierte Roadmap mit 3 bis 5 Anwendungsfällen."  # prüfen: Schritte, Dauer und Umfang laut Landing Page ki-potenzialanalyse
+  - type: "step"
+    text: "Pulse Build"
+    body: "Wir setzen die wichtigsten Anwendungsfälle um, in der Regel ab 4 Wochen."  # prüfen: Schritte, Dauer und Umfang laut Landing Page ki-potenzialanalyse
+  - type: "step"
+    text: "Pulse Care"
+    body: "Feste Termine, Monitoring und regelmäßige Weiterentwicklung halten das System im Betrieb. Nach jedem Schritt entscheidest du, ob es weitergeht."  # prüfen: Schritte, Dauer und Umfang laut Landing Page ki-potenzialanalyse
   - type: "link"
     text: "KI-Potenzialanalyse und Readiness-Check"
     href: "/leistungen/ki-potenzialanalyse"
@@ -57,8 +64,19 @@ content:
     href: "/blog/ki-readiness-check-fragen-fuer-geschaeftsfuehrer"
   - type: "heading"
     text: "Häufige Fragen"
-  - type: "paragraph"
-    text: "Brauchen wir eine eigene IT-Abteilung? Nein. Für den Einstieg reicht, dass jemand die Abläufe erklären und Zugänge organisieren kann."  # prüfen: Aussage zur IT-Abteilung wie auf der Leistungsseite; Christian bestätigt
-  - type: "paragraph"
-    text: "Was kostet KI-Beratung? Das hängt vom Umfang ab. Bei uns wird der Pulse Check im Erstgespräch konkret und unverbindlich beziffert."  # prüfen: bewusst ohne Preisangabe
+  - type: "faq"
+    text: "Brauchen wir eine eigene IT-Abteilung?"
+    answer: "Nein. Für den Einstieg reicht, dass jemand die Abläufe erklären und Zugänge organisieren kann."  # prüfen: Aussage zur IT-Abteilung wie auf der Leistungsseite; Christian bestätigt
+  - type: "faq"
+    text: "Was kostet KI-Beratung?"
+    answer: "Das hängt vom Umfang ab. Bei uns wird der Pulse Check im Erstgespräch konkret und unverbindlich beziffert."  # prüfen: bewusst ohne Preisangabe
+  - type: "faq"
+    text: "Wie lange dauert der Einstieg?"
+    answer: "Der Pulse Check dauert 1 bis 2 Tage. Die Umsetzung folgt nur, wenn du dich dafür entscheidest."  # prüfen: Schritte, Dauer und Umfang laut Landing Page ki-potenzialanalyse
+  - type: "faq"
+    text: "Was müssen wir vorbereiten?"
+    answer: "Nichts Aufwendiges. Hilfreich ist eine Liste der Aufgaben, die regelmäßig Zeit kosten, und jemand, der sie erklären kann."
+  - type: "faq"
+    text: "Was, wenn sich KI bei uns nicht lohnt?"
+    answer: "Dann lautet die Empfehlung warten oder lassen, mit Begründung."  # prüfen: wie Landing Page ki-potenzialanalyse
 ---
