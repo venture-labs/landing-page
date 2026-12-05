@@ -175,7 +175,7 @@ export function BlogDetail({ section = "blog" }: { section?: "blog" | "wissen" }
               </div>
 
               {headings.length > 0 && (
-                <div className="flex flex-col gap-3 border-t border-white/10 pt-6">
+                <div className="hidden lg:flex flex-col gap-3 border-t border-white/10 pt-6">
                   <p className="text-white/40 font-light text-xs uppercase tracking-wide mb-1">
                     {t("blog.tableOfContents")}
                   </p>
