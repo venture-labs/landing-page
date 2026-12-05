@@ -86,6 +86,8 @@ The homepage includes a mouse-follow glow effect managed via CSS variables (`--g
 
 **Data-Driven Content:** All editorial content lives as YAML frontmatter in `content/` (services, cases, blog, about, site, leistungen). `scripts/generate-content.ts` compiles it into `src/data/{de,en}/*.ts` at build time; components read it through the locale-aware hooks in `src/data/content.ts`. Never hand-edit `src/data/{de,en}/` — those files are generated. UI chrome strings (buttons, labels) live separately in `src/locales/{de,en}.json` via i18next.
 
+**SEO strategy:** Keyword clusters, priorities and content plan are in `docs/seo-strategie.md`. Check it before changing titles, headings or articles.
+
 ## Common Development Tasks
 
 **Add a new service:** Add a markdown file to `content/services/` (one per locale, e.g. `foo.md` + `foo.en.md`) with a `slug`, `language`, and `order`, then confirm the detail page resolves that slug.
