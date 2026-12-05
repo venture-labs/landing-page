@@ -82,7 +82,17 @@ Das Keyword ist ein Vorschlag. „–“ heißt: keine Zahl abgefragt oder gelie
 | Wissensdatenbank | wissensdatenbank (720) | ki-quellen-rag (teilweise) |
 | Lead-Qualifizierung | lead qualifizierung (110) | – |
 
-## Weitere Artikel: KI-Strategie (Positionspapier)
-Zusätzlich sollen Artikel passend zum neuen Positionspapier zur KI-Strategie entstehen.
-Das Papier lag am 05.12.2026 weder im Repo noch in den durchsuchten Ordnern, Drive oder Slack.
-Themen erst festlegen, wenn es vorliegt.
+## Weitere Artikel passend zu dieser Strategie
+Zusätzlich zu den Karten-Artikeln. „Positionspapier“ meint dieses Dokument. Vorschlag, Reihenfolge noch offen.
+
+| Thema | Cluster | Stand |
+| --- | --- | --- |
+| KI-Beratung für den Mittelstand: wann sie sich lohnt | KI Beratung (1.900) | neu |
+| KI-Automatisierung: welche Abläufe sich zuerst eignen | KI Automatisierung (880), ki anwendungsfälle finden | Entwurf `ki-anwendungsfaelle-finden` |
+| KI für Unternehmen: wie man klein anfängt | KI für Unternehmen (390) | neu |
+| KI-Readiness-Check: zwölf Fragen | KI-Potenzialanalyse | Entwurf `ki-readiness-check-fragen-fuer-geschaeftsfuehrer` |
+| Was kostet ein KI-Agent? | Kosten & Förderung | Entwurf `was-kostet-ein-ki-agent` |
+| KI-Förderung für KMU | Kosten & Förderung | Entwurf `ki-foerderung-fuer-kmu` |
+| Dürfen KI-Agenten selbst Mails senden? | Risiko & Recht | Entwurf `ki-agenten-freigabe-regeln` |
+| KI und DSGVO im Mittelstand | Risiko & Recht | neu, nur mit geprüften Rechtsquellen |
+| EU AI Act: was KMU tun müssen | Risiko & Recht | neu, nur mit geprüften Rechtsquellen |
