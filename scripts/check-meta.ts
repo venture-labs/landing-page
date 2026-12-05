@@ -752,7 +752,7 @@ export function runChecks(distDir: string, env: NodeJS.ProcessEnv = process.env)
     }
   });
 
-  check("11 _redirects: the two /ai-pulse 301s, /privacy, the 302 unprefixed-path rules and the /404.html catch-all", (fail) => {
+  check("11 _redirects: the two /ai-pulse 301s, /privacy, the legacy-site 301s, the 302 unprefixed-path rules and the /404.html catch-all", (fail) => {
     if (!exists("_redirects")) return fail("/_redirects", "file", "missing in dist/");
     const rules = read("_redirects")
       .split(/\r?\n/)
@@ -783,7 +783,17 @@ export function runChecks(distDir: string, env: NodeJS.ProcessEnv = process.env)
       if (mine.length !== 2 || !en || en[1] !== wantEn || en[2] !== "302") fail("/_redirects", slug, `expected "${slug} ${wantEn} 302 Language=en", got ${JSON.stringify(en)}`);
       if (!de || de[1] !== wantDe || de[2] !== "302" || rules.indexOf(de) < rules.indexOf(en ?? de)) fail("/_redirects", slug, `expected the fallback "${slug} ${wantDe} 302" after the Language=en rule, got ${JSON.stringify(de)}`);
     }
-    if (rules.length !== 4 + 2 * slugs.size) fail("/_redirects", "rules", `expected ${4 + 2 * slugs.size} rules, got ${rules.length}`);
+    // Addresses of the previous website: server-side 301s onto prerendered routes.
+    const legacy = rules.filter((x) => x[2] === "301" && x[0] !== "/privacy" && !x[0].endsWith("/ai-pulse"));
+    for (const [from, to] of legacy) {
+      if (!shellPaths.includes(to)) fail("/_redirects", from, `target ${to} is not a prerendered route`);
+      if (slugs.has(from) || shellPaths.includes(from)) fail("/_redirects", from, "shadows a current route");
+    }
+    for (const from of ["/about", "/jobs", "/services", "/contact", "/imprint"]) {
+      if (!legacy.some((x) => x[0] === from)) fail("/_redirects", from, "legacy 301 missing");
+    }
+    const expected = 4 + legacy.length + 2 * slugs.size;
+    if (rules.length !== expected) fail("/_redirects", "rules", `expected ${expected} rules, got ${rules.length}`);
   });
 
   // ---- (h) carried over from the retired check-seo.ts -------------------------

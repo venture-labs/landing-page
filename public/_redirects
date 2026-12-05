@@ -11,6 +11,33 @@
 /de/ai-pulse  /de/leistungen  301
 /en/ai-pulse  /en/leistungen  301
 
+# Addresses of the previous website that Google still shows (Search Console, 12/2026).
+/about                                   /de/ueber-uns  301
+/career                                  /de/ueber-uns  301
+/jobs                                    /de/ueber-uns  301
+/jobs/*                                  /de/ueber-uns  301
+/partner-network                         /de/ueber-uns  301
+/services                                /de/leistungen  301
+/labs                                    /de/leistungen  301
+/development-lab                         /de/leistungen  301
+/design-lab                              /de/leistungen  301
+/marketing-lab                           /de/leistungen  301
+/teamcare-lab                            /de/leistungen  301
+/iot-lab                                 /de/leistungen  301
+/contact                                 /de/kontakt  301
+/imprint                                 /de/impressum  301
+/cases/grossmarkt-leipzig                /de/cases  301
+/cases/honeyanalysis                     /de/cases  301
+/cases/onehive                           /de/cases  301
+/de/leistungen/ai-consulting             /de/leistungen  301
+/de/leistungen/company-building          /de/leistungen/venture-building  301
+/de/leistungen/development               /de/leistungen/ai-products  301
+/de/leistungen/ui-ux                     /de/leistungen/ai-experience  301
+/en/leistungen/ai-consulting             /en/leistungen  301
+/en/leistungen/company-building          /en/leistungen/venture-building  301
+/en/leistungen/development               /en/leistungen/ai-products  301
+/en/leistungen/ui-ux                     /en/leistungen/ai-experience  301
+
 # Unmatched path: serve dist/404.html (scripts/prerender.ts writes it: noindex,
 # no canonical, empty #root) with a real 404 status. The client renders the
 # NotFound page. "/" is dist/index.html, a real file, so it stays a 200.
