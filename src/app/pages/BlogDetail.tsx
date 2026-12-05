@@ -201,7 +201,8 @@ export function BlogDetail({ section = "blog" }: { section?: "blog" | "wissen" }
                 <div className="relative isolate w-full h-[280px] lg:h-[360px] overflow-hidden rounded-2xl">
                   <img src={post.image} alt={post.imageAlt} width={1600} height={900} className="h-full w-full object-cover grayscale brightness-90" />
                   {/* very light purple tint over the desaturated photo */}
-                  <div className="absolute inset-0 bg-[#8129ff] opacity-[0.06] mix-blend-color" aria-hidden />
+                  <div className="absolute inset-0 bg-[#8129ff] opacity-[0.14] mix-blend-color" aria-hidden />
+                  <div className="absolute inset-0 bg-[#8129ff]/[0.04]" aria-hidden />
                 </div>
               ) : (
                 <div
