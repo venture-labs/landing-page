@@ -251,6 +251,8 @@ export interface PageMeta {
     uploadDate: string;
     duration: string;
   };
+  /** Present on the about page: one schema.org Person per visible team member. */
+  people?: { name: string; jobTitle: string }[];
   /** Present on the landing pages: the visible FAQ, emitted as one schema.org FAQPage. */
   faq?: { question: string; answer: string }[];
   sourceFile?: string; // markdown file backing the page, for <lastmod>
@@ -460,6 +462,8 @@ function buildPagesForLocale(lang: Locale): PageMeta[] {
     description: authored(about.seoDescription, about.heroSubheading),
     crumbs: [crumb(footer.aboutTitle, "/ueber-uns")],
     sourceFile: contentFile(lang, "about/about"),
+    faq: about.faq,
+    people: about.team.map((p) => ({ name: p.name, jobTitle: p.role })),
   });
 
   pages.push({
@@ -585,6 +589,21 @@ function jsonLdFor(page: PageMeta): Record<string, unknown> {
         item: absoluteUrl(c.path),
       })),
     });
+  }
+
+  if (page.people) {
+    for (const person of page.people) {
+      graph.push({
+        "@type": "Person",
+        name: person.name,
+        jobTitle: person.jobTitle,
+        worksFor: {
+          "@type": "Organization",
+          "@id": `${SITE_ORIGIN}/#organization`,
+          name: ORGANIZATION_NAME,
+        },
+      });
+    }
   }
 
   if (page.service) {

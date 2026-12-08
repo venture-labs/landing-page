@@ -95,66 +95,49 @@ export const siteData = {
   );
 
   /* ── about.ts ────────────────────────────────────────────────────────── */
+  const { language: _aboutLanguage, ...aboutFields } = about;
   writeFileSync(
     resolve(outDir, "about.ts"),
     `${banner()}
-export interface ValueItem {
+export interface AboutText {
   title: string;
-  description: string;
-}
-
-export interface ProcessStep {
-  number: string;
-  title: string;
-  description: string;
+  text: string;
 }
 
 export interface AboutData {
   seoTitle: string;
   seoDescription: string;
+  heroEyebrow: string;
   heroTitle: string;
   heroSubheading: string;
   missionTitle: string;
   missionText: string;
+  founder: {
+    title: string;
+    paragraphs: string[];
+    stats: { value: string; label: string }[];
+    milestones: { year: string; text: string }[];
+    linkedin: string;
+    website: string;
+  };
   valuesTitle: string;
-  valuesItems: ValueItem[];
+  valuesItems: AboutText[];
+  servicesLabel: string;
+  team: { name: string; role: string; text: string; initials: string; photo: string; url: string }[];
+  practiceTitle: string;
+  practiceIntro: string;
+  practiceItems: AboutText[];
+  proofTitle: string;
+  principlesTitle: string;
+  principles: AboutText[];
   processTitle: string;
-  processSteps: ProcessStep[];
-  teamTitle: string;
-  teamDescription: string;
+  processSteps: { number: string; title: string; description: string; href: string; linkLabel: string }[];
+  faqTitle: string;
+  faq: { question: string; answer: string }[];
   cta: string;
 }
 
-export const aboutData: AboutData = {
-  seoTitle: ${strLit(about.seoTitle)},
-  seoDescription: ${strLit(about.seoDescription)},
-  heroTitle: ${strLit(about.heroTitle)},
-  heroSubheading: ${strLit(about.heroSubheading)},
-  missionTitle: ${strLit(about.missionTitle)},
-  missionText: ${strLit(about.missionText)},
-  valuesTitle: ${strLit(about.valuesTitle)},
-  valuesItems: ${JSON.stringify(
-    (about.valuesItems ?? []).map((v) => ({
-      title: v!.title,
-      description: v!.description,
-    })),
-    null,
-    2
-  )},
-  processTitle: ${strLit(about.processTitle)},
-  processSteps: ${JSON.stringify(
-    (about.processSteps ?? []).map((p) => ({
-      number: p!.number,
-      title: p!.title,
-      description: p!.description,
-    })),
-    null,
-    2
-  )},
-  teamTitle: ${strLit(about.teamTitle)},
-  teamDescription: ${strLit(about.teamDescription)},
-  cta: ${strLit(about.cta)},
-};
+export const aboutData: AboutData = ${JSON.stringify(aboutFields, null, 2)};
 `
   );
 
