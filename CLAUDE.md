@@ -2,106 +2,84 @@
 
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
 
-## Quick Start
+Bilingual (de/en) marketing site for venturelabs.team: React 18 + React Router 7 + Vite 6 + Tailwind 4, prerendered to static HTML and hosted on Netlify. Originally generated from Figma Make.
 
-**Prerequisites:** Node.js and pnpm must be installed. Check with:
+## Commands
+
+Needs Node and pnpm (`brew install node && npm install -g pnpm`). No credentials or external services are needed.
+
 ```bash
-node -v && pnpm -v
+pnpm install     # native build scripts are pre-approved in pnpm-workspace.yaml
+pnpm dev         # generate content, then Vite on http://localhost:5173
+pnpm build       # generate content, client + SSR build, prerender, check-meta, i18n parity
 ```
-If either command is not found:
+
+`pnpm dev` regenerates content only at startup, so restart it after editing `content/`. Drafts (`draft: true`) are shown with `SHOW_DRAFTS=1 pnpm dev` (and automatically on Netlify previews and branch deploys).
+
+There is no linter, no typecheck (no tsconfig) and no `test` script. Verification is the build plus the following.
+
+**Tests** (`node:test`; each file's header gives its run command):
 ```bash
-brew install node
-npm install -g pnpm
+node --test tests/links/no-anchor-ctas.test.mjs           # a single plain test file
+pnpm exec tsx --test tests/build/check-meta.test.mjs      # files that import TS
 ```
-(Corepack is no longer bundled with recent Node versions, so `pnpm` must be installed via npm.)
+Some `tests/build/` files read `dist/`, so build first.
 
-**Install dependencies:**
+**Guard scripts:**
 ```bash
-pnpm install
+pnpm check:meta          # needs dist/
+pnpm check:i18n          # needs dist/
+pnpm check:analytics     # needs dist/
+pnpm check:naming
+pnpm check:area-pages
+pnpm check:unprefixed    # runs against the live site by default
 ```
-Some dependencies (`@tailwindcss/oxide`, `core-js`, `esbuild`) run native install scripts. These are pre-approved via `allowBuilds` in `pnpm-workspace.yaml`, so `pnpm install` should run them without prompting. If pnpm ever asks interactively to approve builds, run `pnpm approve-builds`, or set the relevant package(s) to `true` under `allowBuilds` in `pnpm-workspace.yaml`.
 
-**Development server:**
+**E2E:** Playwright is deliberately not a dependency. Run `pnpm build`, then `pnpm exec vite preview --port 4173`, then:
 ```bash
-pnpm dev
+pnpm dlx --package @playwright/test playwright test --config tests/e2e/playwright.config.ts [spec-name]
 ```
-Runs on http://localhost:5173 by default. `pnpm dev` regenerates `src/data/{de,en}/` from the markdown in `content/` before starting Vite, so edits to content show up on restart. No credentials or external services are needed.
 
-**Build for production:**
-```bash
-pnpm build
-```
-This runs `scripts/generate-content.ts` (markdown → `src/data/{de,en}/*.ts`), `vite build`, a server-side build of `src/entry-server.tsx`, `scripts/prerender.ts` (one HTML shell per route with its full head set, plus the root shell, `dist/404.html` and the sitemap) and finally `scripts/check-meta.ts`, which fails the build when a route's share/SEO meta data, an image, an icon or the JSON-LD is missing or wrong (`pnpm check:meta` runs it alone on an existing `dist/`). No credentials or external services are involved.
-
-## Project Overview
-
-VentureLabs-Website is a React + Vite single-page application showcasing services and projects. Originally generated from a Figma Make file, it maintains Figma asset integration via a custom Vite plugin.
-
-**Tech Stack:**
-- React 18.3 with TypeScript
-- Vite 6.3.5 (build tool)
-- Tailwind CSS 4 (styling)
-- React Router 7 (client-side routing)
-- Radix UI (unstyled component primitives)
-- Material UI (icons and components)
-
-**Package Manager:** pnpm (workspace enabled via pnpm-workspace.yaml)
+Don't add dependencies just to get testing or tooling; the guard scripts exist for that reason.
 
 ## Architecture
 
-### Routing Structure
-All routes are locale-prefixed (`/:lang`, `de` or `en`); `/` redirects to the default locale.
-- `/:lang` — Homepage (`src/app/pages/StartNeu.tsx`: scroll intro, tool wall, benefits, Check/Build/Care, cases, Pulse Score); `/:lang/start-neu` redirects here
-- `/:lang/leistungen`, `/:lang/leistungen/:slug` — Services listing and detail
-- `/:lang/cases`, `/:lang/cases/:slug` — Case studies listing and detail
-- `/:lang/blog`, `/:lang/blog/:slug` — Blog listing and post
-- `/:lang/kontakt` — Contact
-- `/:lang/ueber-uns` — About
+### Content pipeline
+`content/**/*.md` (all data in YAML frontmatter, no markdown bodies) → `scripts/generate-content.ts` → `src/data/{de,en}/*.ts` → locale-aware hooks in `src/data/content.ts`.
 
-### Key Directories
-- **src/app/** — Main application container and pages
-  - `components/` — Reusable React components (Navbar, Hero, Services, Footer, etc.)
-  - `pages/` — Full page components (Leistungen, LeistungenDetail, CasesOverview, CaseDetail, Blog, BlogDetail, Kontakt, UeberUns)
-- **src/data/** — Locale-aware content accessors (`content.ts`) plus the generated `de/` and `en/` data — see Data-Driven Content below
-- **src/styles/** — Global stylesheets
-- **src/imports/** — Figma-exported components and assets
-- **src/assets/** — Images and static files (referenced via Figma asset resolver)
+- `src/data/{de,en}/` is generated **and committed**: never hand-edit it, and commit the regenerated files together with the content change.
+- A new frontmatter field must be passed through `generate-content.ts`, or it never reaches the app.
+- Every content file needs its counterpart (`x.md` + `x.en.md`), each with the matching `language`.
+- Files that back a route carry `seoTitle` (50–60 chars) and `seoDescription` (120–160 chars), used verbatim as the head tags.
+- UI chrome strings are separate: `src/locales/{de,en}.json` (i18next), with identical key sets.
 
-### Component Patterns
-Components are exported from `src/app/components/` and imported into pages or the main App. The app includes Radix UI primitives (accordion, dialog, select, etc.) with Tailwind styling applied via `class-variance-authority` for variant management.
+### Rendering and routing
+- `AppRoutes` in `src/app/App.tsx` is the single route tree, shared by the browser and `src/entry-server.tsx` (build-time SSR). All pages live under `/:lang` inside `LangGuard`.
+- `scripts/prerender.ts` keeps its **own route list** to write per-route HTML, head tags, JSON-LD, sitemap and redirects. A new page or content type needs both a `<Route>` and an entry there.
+- Prerendered pages are hydrated, so the first client render must match the server render: no `window`-, time- or random-dependent output during render (see `src/main.tsx` for how locale is handled).
+- `/:lang/leistungen/:slug` resolves to an SEO landing page (`content/landing/`) if one has that slug, otherwise to a service detail page.
+- Blog posts and knowledge-hub articles (`/wissen`) both live in `content/blog/`; `src/data/postKind.ts` tells them apart.
+- The homepage is `src/app/pages/StartNeu.tsx`.
 
-### Figma Integration
-A custom Vite plugin (`figmaAssetResolver` in vite.config.ts) resolves imports with the `figma:asset/` prefix to files in `src/assets/`. This enables seamless asset handling from Figma exports.
+### Hosting
+Redirects and the real 404 come from `public/_redirects` (it has a marker that `prerender.ts` fills with the unprefixed-URL redirects); headers are in `netlify.toml`. Retired routes are redirected in `App.tsx`.
 
-### Visual Effects
-The homepage includes a mouse-follow glow effect managed via CSS variables (`--gx`, `--gy`) updated on mouse movement. The effect is applied as an overlay with a radial gradient and is toggled on/off based on mouse position.
+Forms are Netlify Forms: React components POST to `/` with `fetch()`, and each form and field must also be declared in the hidden forms in `index.html`.
 
-## Important Notes
+### Analytics
+Cookieless Plausible, injected by a plugin in `vite.config.ts` into production builds only. Every booking, contact, mail, phone or quiz CTA must call `trackEvent()` with constants from `src/app/analytics.ts` (`EVENTS`, `PLACEMENTS`, `CTAS`); **the build fails** on an untracked one. Add new placement ids to `docs/analytics-events.md`.
 
-**Tailwind CSS:** Tailwind 4 is configured as a Vite plugin (`@tailwindcss/vite`). Both React and Tailwind plugins in vite.config.ts are required for Figma Make compatibility—do not remove them.
+## SEO
+Keyword clusters, priorities and content plan are in `docs/seo-strategie.md`. Check it before changing titles, headings or articles.
 
-**Asset Inclusion:** The Vite config explicitly allows `.svg` and `.csv` files as raw imports. Do not add `.css`, `.tsx`, or `.ts` files to `assetsInclude`.
+## Conventions the checks enforce
+- The booking URL exists only in `src/app/links.ts` (`BOOKING_URL`).
+- No CTA targets the `#kontakt` or `#projekte` anchors.
+- No prices on the site. "Pulse Score" is the free quiz and "Pulse Check" the paid service; don't mix them up (`pnpm check:naming`).
+- English pages must not contain German running text. German pages may use English brand claims.
 
-**Path Alias:** `@` resolves to `src/` for clean imports (e.g., `import { Button } from '@/components/ui/button'`).
-
-**Data-Driven Content:** All editorial content lives as YAML frontmatter in `content/` (services, cases, blog, about, site, leistungen). `scripts/generate-content.ts` compiles it into `src/data/{de,en}/*.ts` at build time; components read it through the locale-aware hooks in `src/data/content.ts`. Never hand-edit `src/data/{de,en}/` — those files are generated. UI chrome strings (buttons, labels) live separately in `src/locales/{de,en}.json` via i18next.
-
-**SEO strategy:** Keyword clusters, priorities and content plan are in `docs/seo-strategie.md`. Check it before changing titles, headings or articles.
-
-## Common Development Tasks
-
-**Add a new service:** Add a markdown file to `content/services/` (one per locale, e.g. `foo.md` + `foo.en.md`) with a `slug`, `language`, and `order`, then confirm the detail page resolves that slug.
-
-**Style adjustments:** Modify Tailwind classes directly in components. Use `clsx` or `tailwind-merge` for conditional/merged class logic.
-
-**Add a new page:** Create a file in `src/app/pages/`, then add a `<Route>` in `src/app/App.tsx`.
-
-**Update Figma assets:** Export from Figma, place in `src/assets/`, and reference via `figma:asset/filename` or standard imports.
-
-## Dependency Notes
-
-- **Motion**: Animation library (currently v12.23.24)
-- **Recharts**: Charting library (if needed for data visualization)
-- **React Hook Form** + **Sonner** (toasts): For forms and notifications
-- **React DnD**: Drag-and-drop support (if interactive features are added)
-- Large collection of **Radix UI** primitives for building accessible components
+## Build config constraints
+- Keep both the React and Tailwind plugins in `vite.config.ts` (required by Figma Make).
+- Never add `.css`, `.ts` or `.tsx` to `assetsInclude`.
+- `figma:asset/<file>` imports resolve to `src/assets/`; `@` resolves to `src/`.
+- Keep the `current` entries under `supportedArchitectures` in `pnpm-workspace.yaml`.
