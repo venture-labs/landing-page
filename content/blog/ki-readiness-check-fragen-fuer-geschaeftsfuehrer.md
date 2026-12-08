@@ -12,10 +12,12 @@ readTime: "7 Min. Lesezeit"
 featured: false
 publishedDate: "14. Dezember 2026"  # prüfen: Veröffentlichungsdatum setzt Christian beim Go-live; so steht der Wochenplan des SEO-Plans
 author: "VentureLabs Team"
+image: "/uploads/blog/ki-readiness-check.jpg"  # Foto: Vitaly Gariev, Unsplash License
+imageAlt: "Zwei Kollegen sehen sich Kennzahlen am Laptop an"
 draft: true
 kind: "blog"
 plannedUrl: "/de/blog/ki-readiness-check-fragen-fuer-geschaeftsfuehrer/"
-week: "Woche 5 · 14.12."
+week: "Runde 1"
 keyword: "ki readiness check"
 # video: Der Plan nennt für diesen Artikel kein Video; die Idee «Warum jeder Agent mit leerem Kopf startet» (04.11., #12, Talking-Head) ist die Quelle der Datenbasis-Fragen und noch nicht gedreht
 content:
@@ -69,8 +71,8 @@ content:
     text: "KI-Potenzialanalyse und Readiness-Check für den Mittelstand"
     href: "/leistungen/ki-potenzialanalyse"
   - type: "link"
-    text: "KI-Reifegrad-Test mit Pulse Score"
-    href: "/leistungen/ki-reifegrad-test"  # prüfen: Seite /leistungen/ki-reifegrad-test ist geplant und existiert noch nicht; Link erst nach Fertigstellung der Seite live schalten
+    text: "Weiterlesen: KI-Beratung für den Mittelstand"
+    href: "/blog/ki-beratung-mittelstand"
   - type: "link"
     text: "Wissen: Begriffe rund um KI im Mittelstand"
     href: "/wissen"
@@ -79,10 +81,22 @@ content:
     href: "/blog/warum-ki-projekte-im-mittelstand-scheitern"
   - type: "heading"
     text: "Häufige Fragen"
-  - type: "paragraph"
-    text: "Was ist ein KI-Readiness-Check? Eine strukturierte Prüfung der Voraussetzungen für KI im Unternehmen: Datenbasis, Abläufe, Werkzeuge, Zuständigkeiten und Regeln. Er ergänzt die Potenzialanalyse, die nach passenden Anwendungsfällen sucht."
-  - type: "paragraph"
-    text: "Wer sollte die Fragen beantworten? Am besten die Geschäftsführung gemeinsam mit den Teams, die die Aufgabe heute erledigen, und mit der IT. Unterschiedliche Antworten auf dieselbe Frage zeigen, wo Klärung nötig ist."
-  - type: "paragraph"
-    text: "Reichen zwölf Fragen für eine Entscheidung? Für eine Standortbestimmung und eine Liste offener Punkte reichen sie. Über Investitionen sollte erst entschieden werden, wenn Abläufe und Daten eines konkreten Anwendungsfalls angesehen wurden."
+  - type: "faq"
+    text: "Was ist ein KI-Readiness-Check?"
+    answer: "Eine strukturierte Prüfung der Voraussetzungen für KI im Unternehmen: Datenbasis, Abläufe, Werkzeuge, Zuständigkeiten und Regeln. Er ergänzt die Potenzialanalyse, die nach passenden Anwendungsfällen sucht."
+  - type: "faq"
+    text: "Wer sollte die Fragen beantworten?"
+    answer: "Am besten die Geschäftsführung gemeinsam mit den Teams, die die Aufgabe heute erledigen, und mit der IT. Unterschiedliche Antworten auf dieselbe Frage zeigen, wo Klärung nötig ist."
+  - type: "faq"
+    text: "Reichen zwölf Fragen für eine Entscheidung?"
+    answer: "Für eine Standortbestimmung und eine Liste offener Punkte reichen sie. Über Investitionen sollte erst entschieden werden, wenn Abläufe und Daten eines konkreten Anwendungsfalls angesehen wurden."
+  - type: "faq"
+    text: "Wie viel Zeit sollte man dafür einplanen?"
+    answer: "Das hängt davon ab, wie viele Beteiligte mitreden. Sinnvoll ist, die Fragen erst einzeln zu beantworten und die Abweichungen dann gemeinsam zu besprechen."
+  - type: "faq"
+    text: "Was, wenn viele Fragen offen bleiben?"
+    answer: "Dann ist das die eigentliche Erkenntnis. Es genügt, für eine einzelne Aufgabe die Lücken zu schließen, statt das ganze Unternehmen vorzubereiten."
+  - type: "faq"
+    text: "Wie oft sollte man die Fragen wiederholen?"
+    answer: "Immer dann, wenn ein neuer Anwendungsfall ansteht oder sich Systeme, Daten oder Zuständigkeiten deutlich ändern."
 ---

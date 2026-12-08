@@ -401,8 +401,13 @@ export function getCaseDetail(slug: string): CaseDetail | undefined {
     resolve(outDir, "blog.ts"),
     `${banner()}
 export interface BlogContentBlock {
-  type: "heading" | "paragraph" | "link";
+  /** "step": one card of a workflow (text = title). "faq": a collapsible question (text = question). */
+  type: "heading" | "paragraph" | "link" | "step" | "faq";
   text: string;
+  /** Only for type "step". */
+  body?: string;
+  /** Only for type "faq". */
+  answer?: string;
   /** Only for type "link": a path inside the site, without the locale prefix (e.g. "/playbook"). */
   href?: string;
 }
@@ -419,6 +424,9 @@ export interface BlogPost {
   featured: boolean;
   publishedDate: string;
   author: string;
+  /** Cover photo (path under public/); shown desaturated with a purple tint. Empty: topic icon placeholder. */
+  image: string;
+  imageAlt: string;
   /** Draft: kept out of the blog list, the sitemap and search engines (noindex) until the owner approves it. */
   draft: boolean;
   /** Draft review metadata (shown only on the hidden review page): article kind, planned final URL, plan week, search keyword. */
@@ -442,6 +450,8 @@ export const blogPosts: BlogPost[] = ${JSON.stringify(
         featured: !!p.featured,
         publishedDate: p.publishedDate,
         author: p.author,
+        image: p.image ?? "",
+        imageAlt: p.imageAlt ?? "",
         draft: !!p.draft,
         kind: p.kind ?? "",
         plannedUrl: p.plannedUrl ?? "",
@@ -451,6 +461,8 @@ export const blogPosts: BlogPost[] = ${JSON.stringify(
           type: b!.type,
           text: b!.text,
           ...(b!.type === "link" ? { href: String(b!.href ?? "") } : {}),
+          ...(b!.type === "step" ? { body: String(b!.body ?? "") } : {}),
+          ...(b!.type === "faq" ? { answer: String(b!.answer ?? "") } : {}),
         })),
       })),
       null,
@@ -477,45 +489,62 @@ export interface CoreService {
   tagline: string;
   meta: string;
   description: string;
-  input: string;
-  output: string;
-  bullets: string[];
   ctaLabel: string;
+  /**
+   * Optional deep link next to the CTA, a path without the locale prefix. The
+   * #ablauf module shows the check step's CTA and link under every step.
+   */
+  linkLabel?: string;
+  linkHref?: string;
+}
+
+export interface ProofStat {
+  value: string;
+  label: string;
+  source: string;
+  /** A path inside the site, without the locale prefix. */
+  href: string;
+}
+
+export interface UseCaseArea {
+  id: string;
+  label: string;
+}
+
+export interface Integration {
+  id: string;
+  label: string;
+  body: string;
+}
+
+export interface FaqItem {
+  question: string;
+  answer: string;
+}
+
+export interface ResourceLink {
+  label: string;
+  description: string;
+  /** A path inside the site, without the locale prefix. */
+  href: string;
 }
 
 export interface Situation {
   id: string;
+  /** A UseCaseArea id; the cards are grouped and filtered by it. */
+  area: string;
   text: string;
   agentName: string;
   capabilities: string[];
 }
 
-export interface ClusterStoryChannel {
-  label: string;
-  status: "live";
-}
-
-export interface ClusterStoryArea {
-  label: string;
-}
-
 export interface ClusterStoryStep {
-  id:
-    | "input"
-    | "concepts"
-    | "handover"
-    | "build"
-    | "telemetry"
-    | "loop"
-    | "growth"
-    | "service"
-    | "outlook";
+  id: "call" | "concept" | "agents" | "review" | "growth" | "talk";
   navLabel: string;
   heading: string;
   body: string;
-  channels?: ClusterStoryChannel[];
-  areas?: ClusterStoryArea[];
-  billingNote?: string;
+  items?: string[];
+  note?: string;
 }
 
 export interface ClusterStoryData {
@@ -528,15 +557,23 @@ export interface LeistungenData {
   seoTitle: string;
   seoDescription: string;
   heroEyebrow: string;
+  heroKeyline: string;
   heroTitlePrefix: string;
   heroTitleHighlight: string;
   heroSubheading: string;
+  proofHeading: string;
+  proofStats: ProofStat[];
+  coreEyebrow: string;
   coreHeading: string;
   coreIntro: string;
   coreServices: CoreService[];
   skillsHeading: string;
   skillsIntro: string;
   skillStepLabels: Record<"check" | "build" | "care", string>;
+  integrationsHeading: string;
+  integrationsIntro: string;
+  integrations: Integration[];
+  integrationsNote: string;
   ctaHeading: string;
   ctaBody: string;
   contactCallout: string;
@@ -546,23 +583,37 @@ export interface LeistungenData {
   useCasesHeading: string;
   useCasesLeadLine: string;
   useCasesCtaLabel: string;
+  useCaseAreas: UseCaseArea[];
   situations: Situation[];
   clusterStory: ClusterStoryData;
+  faqHeading: string;
+  faq: FaqItem[];
+  resourcesHeading: string;
+  resourcesIntro: string;
+  resources: ResourceLink[];
 }
 
 export const leistungenData: LeistungenData = {
   seoTitle: ${strLit(leistungen.seoTitle)},
   seoDescription: ${strLit(leistungen.seoDescription)},
   heroEyebrow: ${strLit(leistungen.heroEyebrow)},
+  heroKeyline: ${strLit(leistungen.heroKeyline)},
   heroTitlePrefix: ${strLit(leistungen.heroTitlePrefix)},
   heroTitleHighlight: ${strLit(leistungen.heroTitleHighlight)},
   heroSubheading: ${strLit(leistungen.heroSubheading)},
+  proofHeading: ${strLit(leistungen.proofHeading)},
+  proofStats: ${JSON.stringify(leistungen.proofStats ?? [], null, 2)},
+  coreEyebrow: ${strLit(leistungen.coreEyebrow)},
   coreHeading: ${strLit(leistungen.coreHeading)},
   coreIntro: ${strLit(leistungen.coreIntro)},
   coreServices: ${JSON.stringify(leistungen.coreServices ?? [], null, 2)},
   skillsHeading: ${strLit(leistungen.skillsHeading)},
   skillsIntro: ${strLit(leistungen.skillsIntro)},
   skillStepLabels: ${JSON.stringify(leistungen.skillStepLabels ?? {}, null, 2)},
+  integrationsHeading: ${strLit(leistungen.integrationsHeading)},
+  integrationsIntro: ${strLit(leistungen.integrationsIntro)},
+  integrations: ${JSON.stringify(leistungen.integrations ?? [], null, 2)},
+  integrationsNote: ${strLit(leistungen.integrationsNote)},
   ctaHeading: ${strLit(leistungen.ctaHeading)},
   ctaBody: ${strLit(leistungen.ctaBody)},
   contactCallout: ${strLit(leistungen.contactCallout)},
@@ -580,12 +631,18 @@ export const leistungenData: LeistungenData = {
   useCasesHeading: ${strLit(leistungen.useCasesHeading)},
   useCasesLeadLine: ${strLit(leistungen.useCasesLeadLine)},
   useCasesCtaLabel: ${strLit(leistungen.useCasesCtaLabel)},
+  useCaseAreas: ${JSON.stringify(leistungen.useCaseAreas ?? [], null, 2)},
   situations: ${JSON.stringify(leistungen.situations ?? [], null, 2)},
   clusterStory: ${JSON.stringify(
     leistungen.clusterStory ?? { heading: "", intro: "", steps: [] },
     null,
     2
   )},
+  faqHeading: ${strLit(leistungen.faqHeading)},
+  faq: ${JSON.stringify(leistungen.faq ?? [], null, 2)},
+  resourcesHeading: ${strLit(leistungen.resourcesHeading)},
+  resourcesIntro: ${strLit(leistungen.resourcesIntro)},
+  resources: ${JSON.stringify(leistungen.resources ?? [], null, 2)},
 };
 `
   );

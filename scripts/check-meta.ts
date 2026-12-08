@@ -46,8 +46,8 @@ const SHARE_IMAGE: Record<Locale, { path: string; alt: string }> = {
 };
 const MAX_IMAGE_BYTES = 300 * 1024;
 const HOME_TITLE: Record<Locale, string> = {
-  de: "Venture Labs – Digitale Produkte, die wirklich funktionieren",
-  en: "Venture Labs – Digital products that actually work, with AI",
+  de: "Individuelle KI-Tools für den Mittelstand – Venture Labs",
+  en: "Custom AI tools for mid-sized companies – Venture Labs",
 };
 /** The two legal pages carry the brand inside their title sentence, not as the " – Venture Labs" suffix. */
 const BRAND_INSIDE_TITLE = new Set(["/de/impressum", "/en/impressum", "/de/datenschutz", "/en/datenschutz"]);
@@ -55,7 +55,7 @@ const BRAND_INSIDE_TITLE = new Set(["/de/impressum", "/en/impressum", "/de/daten
 export const TITLE_LENGTH = { min: 50, max: 60 };
 export const DESCRIPTION_LENGTH = { min: 120, max: 160 };
 const ROBOTS = "index,follow,max-image-preview:large";
-/** Draft articles (frontmatter `draft: true`), the hidden review page and the /start-neu homepage draft: noindex and no sitemap entry. */
+/** Draft articles (frontmatter `draft: true`), the hidden review page: noindex and no sitemap entry. */
 const ROBOTS_DRAFT = "noindex,nofollow";
 const DRAFT_SLUGS = new Set<string>(
   readdirSync(join(process.cwd(), "content/blog"))
@@ -65,7 +65,7 @@ const DRAFT_SLUGS = new Set<string>(
 );
 function isDraftRoute(path: string): boolean {
   const parts = path.split("/").filter(Boolean);
-  if (parts[1] === "entwurf-review" || parts[1] === "start-neu") return true;
+  if (parts[1] === "entwurf-review") return true;
   return (parts[1] === "blog" || parts[1] === "wissen") && parts.length === 3 && DRAFT_SLUGS.has(parts[2]);
 }
 /** Preview builds (Netlify branch deploy / deploy preview, or SHOW_DRAFTS=1) list the draft articles in the sitemap; production never does. */
@@ -79,7 +79,6 @@ const FOOTER_KEY_BY_SECTION: Record<string, string> = {
   blog: "blog",
   wissen: "wissen",
   "entwurf-review": "blog",
-  "start-neu": "servicesTitle",
   "ueber-uns": "aboutTitle",
   kontakt: "contactTitle",
   impressum: "imprint",
@@ -753,7 +752,7 @@ export function runChecks(distDir: string, env: NodeJS.ProcessEnv = process.env)
     }
   });
 
-  check("11 _redirects: the two /ai-pulse 301s, /privacy, the 302 unprefixed-path rules and the /404.html catch-all", (fail) => {
+  check("11 _redirects: the two /ai-pulse 301s, /privacy, the legacy-site 301s, the 302 unprefixed-path rules and the /404.html catch-all", (fail) => {
     if (!exists("_redirects")) return fail("/_redirects", "file", "missing in dist/");
     const rules = read("_redirects")
       .split(/\r?\n/)
@@ -784,7 +783,17 @@ export function runChecks(distDir: string, env: NodeJS.ProcessEnv = process.env)
       if (mine.length !== 2 || !en || en[1] !== wantEn || en[2] !== "302") fail("/_redirects", slug, `expected "${slug} ${wantEn} 302 Language=en", got ${JSON.stringify(en)}`);
       if (!de || de[1] !== wantDe || de[2] !== "302" || rules.indexOf(de) < rules.indexOf(en ?? de)) fail("/_redirects", slug, `expected the fallback "${slug} ${wantDe} 302" after the Language=en rule, got ${JSON.stringify(de)}`);
     }
-    if (rules.length !== 4 + 2 * slugs.size) fail("/_redirects", "rules", `expected ${4 + 2 * slugs.size} rules, got ${rules.length}`);
+    // Addresses of the previous website: server-side 301s onto prerendered routes.
+    const legacy = rules.filter((x) => x[2] === "301" && x[0] !== "/privacy" && !x[0].endsWith("/ai-pulse"));
+    for (const [from, to] of legacy) {
+      if (!shellPaths.includes(to)) fail("/_redirects", from, `target ${to} is not a prerendered route`);
+      if (slugs.has(from) || shellPaths.includes(from)) fail("/_redirects", from, "shadows a current route");
+    }
+    for (const from of ["/about", "/jobs", "/services", "/contact", "/imprint"]) {
+      if (!legacy.some((x) => x[0] === from)) fail("/_redirects", from, "legacy 301 missing");
+    }
+    const expected = 4 + legacy.length + 2 * slugs.size;
+    if (rules.length !== expected) fail("/_redirects", "rules", `expected ${expected} rules, got ${rules.length}`);
   });
 
   // ---- (h) carried over from the retired check-seo.ts -------------------------
@@ -820,7 +829,7 @@ export function runChecks(distDir: string, env: NodeJS.ProcessEnv = process.env)
     if (!root[1].includes('xmlns:xhtml="http://www.w3.org/1999/xhtml"')) fail("/sitemap.xml", "<urlset>", "no xhtml namespace");
     if (/&(?!amp;|lt;|gt;|quot;|apos;|#\d+;)/.test(sitemapXml)) fail("/sitemap.xml", "escaping", "a raw & in the sitemap");
 
-    const expected = shellPaths.filter((p) => !isDraftRoute(p) || (PREVIEW_DRAFTS && !p.includes("/entwurf-review") && !p.includes("/start-neu"))).map(canonicalOf).sort();
+    const expected = shellPaths.filter((p) => !isDraftRoute(p) || (PREVIEW_DRAFTS && !p.includes("/entwurf-review"))).map(canonicalOf).sort();
     const actual = sitemap.map((u) => u.loc).sort();
     for (const u of expected) if (!actual.includes(u)) fail("/sitemap.xml", "<loc>", `no entry for the shell ${u}`);
     for (const u of actual) if (!expected.includes(u)) fail("/sitemap.xml", "<loc>", `${u} has no shell`);

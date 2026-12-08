@@ -51,7 +51,7 @@ VentureLabs-Website is a React + Vite single-page application showcasing service
 
 ### Routing Structure
 All routes are locale-prefixed (`/:lang`, `de` or `en`); `/` redirects to the default locale.
-- `/:lang` — Homepage (hero, profile, services, featured projects)
+- `/:lang` — Homepage (`src/app/pages/StartNeu.tsx`: scroll intro, tool wall, benefits, Check/Build/Care, cases, Pulse Score); `/:lang/start-neu` redirects here
 - `/:lang/leistungen`, `/:lang/leistungen/:slug` — Services listing and detail
 - `/:lang/cases`, `/:lang/cases/:slug` — Case studies listing and detail
 - `/:lang/blog`, `/:lang/blog/:slug` — Blog listing and post
@@ -85,6 +85,8 @@ The homepage includes a mouse-follow glow effect managed via CSS variables (`--g
 **Path Alias:** `@` resolves to `src/` for clean imports (e.g., `import { Button } from '@/components/ui/button'`).
 
 **Data-Driven Content:** All editorial content lives as YAML frontmatter in `content/` (services, cases, blog, about, site, leistungen). `scripts/generate-content.ts` compiles it into `src/data/{de,en}/*.ts` at build time; components read it through the locale-aware hooks in `src/data/content.ts`. Never hand-edit `src/data/{de,en}/` — those files are generated. UI chrome strings (buttons, labels) live separately in `src/locales/{de,en}.json` via i18next.
+
+**SEO strategy:** Keyword clusters, priorities and content plan are in `docs/seo-strategie.md`. Check it before changing titles, headings or articles.
 
 ## Common Development Tasks
 
