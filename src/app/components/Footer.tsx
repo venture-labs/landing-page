@@ -70,7 +70,6 @@ export function Footer() {
     {
       title: t("footer.aboutTitle"),
       links: [
-        { label: t("footer.team"), href: localizedPath("/ueber-uns") },
         {
           label: t("footer.jobs"),
           href: "mailto:contact@venturelabs.team",
