@@ -55,7 +55,7 @@ content:
   - type: "paragraph"
     text: "Three or four emails become one round. Important contacts always go to a person."
   - type: "paragraph"
-    text: "A typical scenario, not a client project: A consultancy has so far arranged first meetings by email ping-pong. After the change every request gets a proposal within minutes, and the team only approves."  # prüfen: Beispielszenario, kein Kundenprojekt
+    text: "A typical scenario, not a client project: A consultancy has so far arranged first meetings by email ping-pong. After the change every request gets a prepared proposal, and the team only approves."  # prüfen: Beispielszenario, kein Kundenprojekt
   - type: "heading"
     text: "What stays with people"
   - type: "paragraph"

@@ -26,7 +26,7 @@ content:
   - type: "paragraph"
     text: "Zeit kostet selten das Schreiben selbst, sondern das Zusammensuchen: Was wurde angefragt, welche Artikel passen, welcher Preis gilt für diesen Kunden, wo liegt die letzte Vorlage. Kommt die Anfrage unvollständig an, folgt erst eine Rückfrage."
   - type: "paragraph"
-    text: "Ein Angebot, das früher drei Tage brauchte, steht so in Minuten als Entwurf bereit."
+    text: "Statt bei null anzufangen, startet jede Anfrage mit einem fertigen Entwurf."
   - type: "heading"
     text: "Das kann eine KI übernehmen"
   - type: "paragraph"
