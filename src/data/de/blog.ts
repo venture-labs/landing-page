@@ -2545,7 +2545,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         "type": "paragraph",
-        "text": "Ein Angebot, das früher drei Tage brauchte, steht so in Minuten als Entwurf bereit."
+        "text": "Statt bei null anzufangen, startet jede Anfrage mit einem fertigen Entwurf."
       },
       {
         "type": "heading",
@@ -2584,7 +2584,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         "type": "paragraph",
-        "text": "Das System ist auf deine Firma zugeschnitten und arbeitet mit den Daten deiner Firma. Wir greifen sie nicht ab, wir liefern dir das System. Und wir zeigen deinem Team, wie es Preise, Vorlagen und Regeln selbst pflegt, ohne uns für jede Änderung zu brauchen."
+        "text": "Das System ist auf deine Firma zugeschnitten und arbeitet mit den Daten deiner Firma. Wir greifen sie nicht ab, wir liefern dir das System. Und wir zeigen deinem Team, wie es Preise, Vorlagen und Regeln selbst pflegt, ohne uns für jede Änderung zu brauchen. Über uns laufen nur Wartung und Ausbau des Systems."
       },
       {
         "type": "heading",
@@ -2746,7 +2746,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         "type": "paragraph",
-        "text": "Die Belege und Regeln gehören deiner Firma. Wir sammeln keine Daten für uns, wir liefern dir das System, das damit arbeitet. Deine Buchhaltung lernt, wie sie neue Belegarten aufnimmt und Zuordnungen korrigiert, sodass das System mit jedem Monat besser zu euch passt."
+        "text": "Die Belege und Regeln gehören deiner Firma. Wir sammeln keine Daten für uns, wir liefern dir das System, das damit arbeitet. Deine Buchhaltung lernt, wie sie neue Belegarten aufnimmt und Zuordnungen korrigiert, sodass das System mit jedem Monat besser zu euch passt. Über uns laufen nur Wartung und Ausbau des Systems."
       },
       {
         "type": "heading",
@@ -2907,7 +2907,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         "type": "paragraph",
-        "text": "Rechnungen, Bestellungen und Lieferantendaten bleiben bei deiner Firma. Wir greifen sie nicht ab, wir liefern dir das System. Deine Buchhaltung lernt, Toleranzen und Freigabegrenzen selbst zu setzen und neue Lieferanten aufzunehmen, ohne dafür jedes Mal uns zu brauchen."
+        "text": "Rechnungen, Bestellungen und Lieferantendaten bleiben bei deiner Firma. Wir greifen sie nicht ab, wir liefern dir das System. Deine Buchhaltung lernt, Toleranzen und Freigabegrenzen selbst zu setzen und neue Lieferanten aufzunehmen, ohne dafür jedes Mal uns zu brauchen. Über uns laufen nur Wartung und Ausbau des Systems."
       },
       {
         "type": "heading",
@@ -3068,7 +3068,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         "type": "paragraph",
-        "text": "Die Stunden deiner Leute bleiben bei deiner Firma. Wir greifen sie nicht ab, wir liefern dir das System. Deine Büroleitung lernt, Projekte anzulegen und Regeln für Pausen und Fahrzeiten selbst anzupassen, wenn sich im Betrieb etwas ändert."
+        "text": "Die Stunden deiner Leute bleiben bei deiner Firma. Wir greifen sie nicht ab, wir liefern dir das System. Deine Büroleitung lernt, Projekte anzulegen und Regeln für Pausen und Fahrzeiten selbst anzupassen, wenn sich im Betrieb etwas ändert. Über uns laufen nur Wartung und Ausbau des Systems."
       },
       {
         "type": "heading",
@@ -3229,7 +3229,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         "type": "paragraph",
-        "text": "Abwesenheiten und Urlaubskonten bleiben bei deiner Firma. Wir greifen sie nicht ab, wir liefern dir das System. Deine Personalverantwortlichen lernen, Sperrzeiten, Vertretungen und Regeln selbst zu ändern, etwa wenn ein neues Team dazukommt."
+        "text": "Abwesenheiten und Urlaubskonten bleiben bei deiner Firma. Wir greifen sie nicht ab, wir liefern dir das System. Deine Personalverantwortlichen lernen, Sperrzeiten, Vertretungen und Regeln selbst zu ändern, etwa wenn ein neues Team dazukommt. Über uns laufen nur Wartung und Ausbau des Systems."
       },
       {
         "type": "heading",
@@ -3395,7 +3395,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         "type": "paragraph",
-        "text": "Kundenanfragen und Antworten bleiben bei deiner Firma. Wir greifen sie nicht ab, wir liefern dir das System. Dein Team lernt, Vorlagen, Ton und die Liste der Tabu-Fälle selbst anzupassen."
+        "text": "Kundenanfragen und Antworten bleiben bei deiner Firma. Wir greifen sie nicht ab, wir liefern dir das System. Dein Team lernt, Vorlagen, Ton und die Liste der Tabu-Fälle selbst anzupassen. Über uns laufen nur Wartung und Ausbau des Systems."
       },
       {
         "type": "heading",
@@ -3558,7 +3558,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         "type": "paragraph",
-        "text": "Rechnungen, Zahlungen und Kundendaten bleiben bei deiner Firma. Wir greifen sie nicht ab, wir liefern dir das System. Deine Buchhaltung lernt, Stufen, Fristen und den Ton je Kundengruppe selbst zu pflegen."
+        "text": "Rechnungen, Zahlungen und Kundendaten bleiben bei deiner Firma. Wir greifen sie nicht ab, wir liefern dir das System. Deine Buchhaltung lernt, Stufen, Fristen und den Ton je Kundengruppe selbst zu pflegen. Über uns laufen nur Wartung und Ausbau des Systems."
       },
       {
         "type": "heading",
@@ -3724,7 +3724,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         "type": "paragraph",
-        "text": "Deine Mails bleiben bei deiner Firma. Wir greifen sie nicht ab, wir liefern dir das System. Dein Team lernt, Zuständigkeiten selbst zu ändern, etwa bei Urlaub oder wenn jemand die Stelle wechselt."
+        "text": "Deine Mails bleiben bei deiner Firma. Wir greifen sie nicht ab, wir liefern dir das System. Dein Team lernt, Zuständigkeiten selbst zu ändern, etwa bei Urlaub oder wenn jemand die Stelle wechselt. Über uns laufen nur Wartung und Ausbau des Systems."
       },
       {
         "type": "heading",
@@ -3890,7 +3890,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         "type": "paragraph",
-        "text": "Kalender und Mails bleiben bei deiner Firma. Wir greifen sie nicht ab, wir liefern dir das System. Dein Team lernt, Terminarten, Puffer und mögliche Zeiten selbst anzupassen."
+        "text": "Kalender und Mails bleiben bei deiner Firma. Wir greifen sie nicht ab, wir liefern dir das System. Dein Team lernt, Terminarten, Puffer und mögliche Zeiten selbst anzupassen. Über uns laufen nur Wartung und Ausbau des Systems."
       },
       {
         "type": "heading",
@@ -3906,7 +3906,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         "type": "paragraph",
-        "text": "Ein typisches Szenario, kein Kundenprojekt: Ein Beratungsbetrieb vergibt Erstgespräche bisher per Mail-Pingpong. Nach der Umstellung bekommt jede Anfrage binnen Minuten einen Vorschlag, und das Team gibt nur noch frei."
+        "text": "Ein typisches Szenario, kein Kundenprojekt: Ein Beratungsbetrieb vergibt Erstgespräche bisher per Mail-Pingpong. Nach der Umstellung bekommt jede Anfrage einen vorbereiteten Vorschlag, und das Team gibt nur noch frei."
       },
       {
         "type": "heading",
@@ -4048,7 +4048,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         "type": "paragraph",
-        "text": "Unterlagen und Personaldaten bleiben bei deiner Firma. Wir greifen sie nicht ab, wir liefern dir das System. Deine Personalverantwortlichen lernen, Checklisten und Rollen selbst zu ergänzen und veraltete Unterlagen zu ersetzen."
+        "text": "Unterlagen und Personaldaten bleiben bei deiner Firma. Wir greifen sie nicht ab, wir liefern dir das System. Deine Personalverantwortlichen lernen, Checklisten und Rollen selbst zu ergänzen und veraltete Unterlagen zu ersetzen. Über uns laufen nur Wartung und Ausbau des Systems."
       },
       {
         "type": "heading",
@@ -4211,7 +4211,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         "type": "paragraph",
-        "text": "Deine Unterlagen bleiben bei deiner Firma. Wir greifen sie nicht ab, wir liefern dir das System. Dein Team lernt, neue Quellen aufzunehmen, Rechte zu vergeben und veraltete Dokumente auszusortieren."
+        "text": "Deine Unterlagen bleiben bei deiner Firma. Wir greifen sie nicht ab, wir liefern dir das System. Dein Team lernt, neue Quellen aufzunehmen, Rechte zu vergeben und veraltete Dokumente auszusortieren. Über uns laufen nur Wartung und Ausbau des Systems."
       },
       {
         "type": "heading",
@@ -4374,7 +4374,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         "type": "paragraph",
-        "text": "Kontakte und Kriterien bleiben bei deiner Firma. Wir greifen sie nicht ab, wir liefern dir das System. Dein Vertrieb lernt, die Kriterien selbst zu ändern und neue Quellen anzubinden."
+        "text": "Kontakte und Kriterien bleiben bei deiner Firma. Wir greifen sie nicht ab, wir liefern dir das System. Dein Vertrieb lernt, die Kriterien selbst zu ändern und neue Quellen anzubinden. Über uns laufen nur Wartung und Ausbau des Systems."
       },
       {
         "type": "heading",

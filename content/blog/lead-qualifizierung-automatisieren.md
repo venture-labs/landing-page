@@ -47,7 +47,7 @@ content:
   - type: "heading"
     text: "Dein System, deine Daten"
   - type: "paragraph"
-    text: "Kontakte und Kriterien bleiben bei deiner Firma. Wir greifen sie nicht ab, wir liefern dir das System. Dein Vertrieb lernt, die Kriterien selbst zu ändern und neue Quellen anzubinden."  # prüfen: Datenhaltung und Verarbeitungsort je Projekt festlegen; Aussage «Daten bleiben bei dir» vor Go-live bestätigen
+    text: "Kontakte und Kriterien bleiben bei deiner Firma. Wir greifen sie nicht ab, wir liefern dir das System. Dein Vertrieb lernt, die Kriterien selbst zu ändern und neue Quellen anzubinden. Über uns laufen nur Wartung und Ausbau des Systems."  # prüfen: Datenhaltung und Verarbeitungsort je Projekt festlegen; Aussage «Daten bleiben bei dir» vor Go-live bestätigen
   - type: "heading"
     text: "So sieht deine Lösung danach aus"
   - type: "paragraph"

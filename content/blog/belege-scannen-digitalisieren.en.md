@@ -49,7 +49,7 @@ content:
   - type: "heading"
     text: "Your system, your data"
   - type: "paragraph"
-    text: "The receipts and rules belong to your company. We do not collect data for ourselves, we deliver the system that works with it. Your accounting team learns how to add new receipt types and correct assignments, so the system fits you better every month."  # prüfen: Datenhaltung und Verarbeitungsort je Projekt festlegen; Aussage «Daten bleiben bei dir» vor Go-live bestätigen
+    text: "The receipts and rules belong to your company. We do not collect data for ourselves, we deliver the system that works with it. Your accounting team learns how to add new receipt types and correct assignments, so the system fits you better every month. Only the maintenance and extension of the system run through us."  # prüfen: Datenhaltung und Verarbeitungsort je Projekt festlegen; Aussage «Daten bleiben bei dir» vor Go-live bestätigen
   - type: "heading"
     text: "What your solution looks like afterwards"
   - type: "paragraph"

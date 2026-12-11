@@ -1,5 +1,4 @@
 import { ArrowRight } from "lucide-react";
-import { Link } from "react-router";
 import { useTranslation } from "react-i18next";
 import { ExplainerVideo } from "@/app/components/ExplainerVideo";
 import { useLocale } from "@/app/locale";
@@ -13,7 +12,7 @@ import { PLACEMENTS } from "@/app/analytics";
  */
 export function ArticleExpertSection({ onQuizOpen }: { onQuizOpen: (placement: string) => void }) {
   const { t } = useTranslation();
-  const { localizedPath, lang } = useLocale();
+  const { lang } = useLocale();
   const steps = ["check", "build", "care"] as const;
 
   return (
@@ -30,22 +29,31 @@ export function ArticleExpertSection({ onQuizOpen }: { onQuizOpen: (placement: s
             <p className="text-white/70 font-light leading-relaxed" style={{ fontSize: "var(--text-body)" }}>
               {t("blog.expert.body")}
             </p>
-            <ul className="flex flex-col gap-3">
-              {steps.map((s) => (
-                <li key={s} className="text-white/80 font-light leading-relaxed" style={{ fontSize: "var(--text-body)" }}>
-                  <strong className="font-semibold text-white">{t(`blog.expert.steps.${s}.title`)}</strong>
-                  {": "}
-                  {t(`blog.expert.steps.${s}.text`)}
+            <ol
+              className="grid grid-cols-1 overflow-hidden rounded-2xl border border-white/10 bg-white/[0.03] md:grid-cols-3"
+              aria-label={t("blog.expert.heading")}
+            >
+              {steps.map((step, n) => (
+                <li
+                  key={step}
+                  className="flex flex-col gap-3 border-t border-white/10 p-5 first:border-t-0 md:border-l md:border-t-0 md:first:border-l-0"
+                >
+                  <span
+                    className="flex h-8 w-8 items-center justify-center rounded-full bg-[#8129ff]/35 font-semibold text-white"
+                    style={{ fontSize: "var(--text-small)" }}
+                    aria-hidden
+                  >
+                    {n + 1}
+                  </span>
+                  <strong className="font-semibold text-white leading-snug" style={{ fontSize: "1rem" }}>
+                    {t(`blog.expert.steps.${step}.title`)}
+                  </strong>
+                  <p className="text-white/70 font-light leading-relaxed" style={{ fontSize: "0.875rem" }}>
+                    {t(`blog.expert.steps.${step}.text`)}
+                  </p>
                 </li>
               ))}
-            </ul>
-            <Link
-              to={localizedPath("/leistungen/ai-automation")}
-              className="inline-flex items-center gap-2 w-fit font-semibold text-[#a26bff] underline underline-offset-4 transition-opacity hover:opacity-80"
-              style={{ fontSize: "var(--text-body)" }}
-            >
-              {t("blog.expert.link")} <ArrowRight size={16} />
-            </Link>
+            </ol>
           </div>
           {lang === "de" && <ExplainerVideo placement={PLACEMENTS.blogDetailVideo} onQuizOpen={() => onQuizOpen(PLACEMENTS.videoEndQuiz)} />}
         </div>

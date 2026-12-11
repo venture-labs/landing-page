@@ -13,7 +13,10 @@ import { PulseLines } from "@/app/components/ui/PulseLines";
 import { ArticleExpertSection } from "@/app/components/ArticleExpertSection";
 import { PulseCheckModal } from "@/app/components/PulseCheckModal";
 import type { BlogContentBlock } from "@/data/de/blog";
-import { CTAS, EVENTS, PLACEMENTS, trackEvent } from "@/app/analytics";
+import { PLACEMENTS } from "@/app/analytics";
+import { ArticleDataSection } from "@/app/components/ArticleDataSection";
+import { ArticleCtaBox } from "@/app/components/ArticleCtaBox";
+import { ArticleFlowGraphic } from "@/app/components/ArticleFlowGraphic";
 
 const topicIcon: Record<string, React.ReactNode> = {
   "ai-automation": <Bot size={40} strokeWidth={1.5} className="text-white/80" />,
@@ -39,6 +42,37 @@ function groupBlocks(blocks: BlogContentBlock[]) {
     else groups.push([block]);
   }
   return groups;
+}
+
+const DATA_HEADINGS = ["Dein System, deine Daten", "Your system, your data"];
+const AFTER_HEADINGS = ["So sieht deine Lösung danach aus", "What your solution looks like afterwards"];
+const CTA_HEADINGS = ["Du willst das für deine Firma?", "Want this for your company?"];
+
+/**
+ * Two closing sections get their own layout: "your data" (graphic + text) and the
+ * call-to-action box. Their paragraph is consumed by the section; the loose link
+ * list after the call-to-action is dropped in favour of the box's buttons.
+ */
+function planBlocks(groups: BlogContentBlock[][]) {
+  const skip = new Set<number>();
+  const special = new Map<number, { kind: "data" | "cta" | "flow"; heading: string; body?: string }>();
+  groups.forEach((g, i) => {
+    const b = g[0];
+    if (b.type !== "heading") return;
+    const next = groups[i + 1]?.[0];
+    const body = next && next.type === "paragraph" ? next.text : undefined;
+    if (DATA_HEADINGS.includes(b.text) && body) {
+      special.set(i, { kind: "data", heading: b.text, body });
+      skip.add(i + 1);
+    } else if (AFTER_HEADINGS.includes(b.text)) {
+      special.set(i, { kind: "flow", heading: b.text });
+    } else if (CTA_HEADINGS.includes(b.text)) {
+      special.set(i, { kind: "cta", heading: b.text, body });
+      if (body) skip.add(i + 1);
+      for (let j = i + (body ? 2 : 1); groups[j]?.[0].type === "link"; j++) skip.add(j);
+    }
+  });
+  return { skip, special };
 }
 
 /** One article page for both sections: /blog/:slug (blog posts) and /wissen/:slug (hub articles). */
@@ -248,7 +282,27 @@ export function BlogDetail({ section = "blog" }: { section?: "blog" | "wissen" }
 
 
               <div className="flex flex-col gap-6 max-w-3xl">
-                {groupBlocks(post.content).map((group, i) => {
+                {(() => {
+                  const groups = groupBlocks(post.content);
+                  const plan = planBlocks(groups);
+                  return groups.map((group, i) => {
+                  if (plan.skip.has(i)) return null;
+                  const sp = plan.special.get(i);
+                  if (sp?.kind === "data") return <ArticleDataSection key={i} id={slugify(sp.heading)} heading={sp.heading} body={sp.body ?? ""} />;
+                  if (sp?.kind === "flow")
+                    return (
+                      <Fragment key={i}>
+                        <h2
+                          id={slugify(sp.heading)}
+                          className="font-semibold text-white leading-tight mt-6 -mb-3 scroll-mt-32"
+                          style={{ fontSize: "clamp(1.5rem, 1.2rem + 0.9vw, 1.875rem)" }}
+                        >
+                          {sp.heading}
+                        </h2>
+                        <ArticleFlowGraphic slug={slug ?? ""} />
+                      </Fragment>
+                    );
+                  if (sp?.kind === "cta") return <ArticleCtaBox key={i} id={slugify(sp.heading)} heading={sp.heading} body={sp.body} />;
                   const block = group[0];
                   if (block.type === "step") {
                     return (
@@ -299,8 +353,8 @@ export function BlogDetail({ section = "blog" }: { section?: "blog" | "wissen" }
                     <h2
                       key={i}
                       id={slugify(block.text)}
-                      className="font-semibold text-white leading-tight mt-4 scroll-mt-32"
-                      style={{ fontSize: "var(--text-h2)" }}
+                      className="font-semibold text-white leading-tight mt-6 -mb-3 scroll-mt-32"
+                      style={{ fontSize: "clamp(1.5rem, 1.2rem + 0.9vw, 1.875rem)" }}
                     >
                       {block.text}
                     </h2>
@@ -316,14 +370,14 @@ export function BlogDetail({ section = "blog" }: { section?: "blog" | "wissen" }
                   ) : (
                     <Fragment key={i}>
                       <p
-                        className="text-white/70 font-light leading-relaxed"
-                        style={{ fontSize: "var(--text-body)" }}
+                        className={i === 0 ? "text-white/85 font-light leading-[1.55] my-6" : "text-white/70 font-light leading-relaxed"}
+                        style={{ fontSize: i === 0 ? "24px" : "var(--text-body)" }}
                       >
                         {block.text}
                       </p>
                       {/* "Wer wir sind" sits after the intro paragraph, not before it */}
                       {i === 0 && (
-                        <aside className="flex max-w-3xl flex-col gap-3 rounded-xl border border-white/10 bg-white/[0.03] p-6" aria-label={t("blog.intro.label")}>
+                        <aside className="flex max-w-3xl flex-col gap-3 rounded-xl border border-white/10 bg-white/[0.03] p-8" aria-label={t("blog.intro.label")}>
                           <span className="font-bold uppercase tracking-[0.18em] text-[#a26bff]" style={{ fontSize: "var(--text-small)" }}>
                             {t("blog.intro.label")}
                           </span>
@@ -342,24 +396,8 @@ export function BlogDetail({ section = "blog" }: { section?: "blog" | "wissen" }
                       )}
                     </Fragment>
                   );
-                })}
-              </div>
-
-              <div className="flex flex-col gap-4 border-t border-white/10 pt-8 mt-4 max-w-3xl">
-                <p
-                  className="text-white/60 font-light"
-                  style={{ fontSize: "var(--text-body)" }}
-                >
-                  {t("blog.ctaText")}
-                </p>
-                <Link
-                  to={localizedPath("/kontakt")}
-                  onClick={() => trackEvent(EVENTS.contactSent, PLACEMENTS.blogDetailCta, CTAS.contact)}
-                  className="inline-flex items-center gap-2 w-fit font-semibold px-5 py-3 rounded-full transition-colors"
-                  style={{ backgroundColor: accent, color: "#fff" }}
-                >
-                  {t("blog.ctaButton")} <ArrowRight size={16} />
-                </Link>
+                  });
+                })()}
               </div>
             </div>
           </div>
@@ -375,6 +413,15 @@ export function BlogDetail({ section = "blog" }: { section?: "blog" | "wissen" }
             {related.map((p, i) => (
               <NormalPostCard key={p.slug} post={p} index={i} />
             ))}
+          </div>
+          <div className="mt-12 flex justify-center">
+            <Link
+              to={localizedPath("/blog")}
+              className="inline-flex items-center gap-2 rounded-lg bg-[#8129ff] px-6 py-3 font-semibold text-white transition-colors hover:bg-[#9447ff]"
+              style={{ fontSize: "var(--text-btn)" }}
+            >
+              {t("blog.allPosts")} <ArrowRight size={16} />
+            </Link>
           </div>
         </section>
       )}

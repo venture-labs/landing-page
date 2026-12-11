@@ -163,12 +163,240 @@
     "featuredLabel": "Empfohlen",
     "readArticle": "Weiterlesen",
     "moreArticles": "Weitere Blogartikel",
+    "allPosts": "Alle Blogartikel",
     "backToOverview": "Zurück zur Übersicht",
     "notFound": "Beitrag nicht gefunden.",
     "publishedLabel": "Veröffentlicht",
     "byLabel": "Von",
     "readTimeLabel": "Lesezeit",
     "tableOfContents": "Inhaltsverzeichnis",
+    "flow": {
+      "labels": {
+        "in": "Eingang",
+        "system": "Das System",
+        "out": "Ergebnis",
+        "human": "Wenn es unklar ist"
+      },
+      "belege-scannen-digitalisieren": {
+        "name": "Belegverarbeitung",
+        "in": {
+          "t": "Beleg",
+          "s": "Foto, Mail oder Upload"
+        },
+        "steps": [
+          "Lesen: Lieferant, Betrag, Steuersatz",
+          "Zuordnen: Kostenstelle nach deinen Regeln",
+          "Prüfen und ablegen"
+        ],
+        "out": {
+          "t": "Geordnete Ablage",
+          "s": "Nur Unklares liegt bei der Buchhaltung"
+        },
+        "human": "Ein unklarer Beleg geht mit Begründung an eine Person."
+      },
+      "eingangsrechnungen-pruefen-bestellung-abgleich": {
+        "name": "Rechnungsprüfung",
+        "in": {
+          "t": "Rechnung",
+          "s": "Per Mail"
+        },
+        "steps": [
+          "Lesen: Positionen, Beträge, Bankverbindung",
+          "Abgleichen mit Bestellung und Lieferschein",
+          "Abweichungen markieren"
+        ],
+        "out": {
+          "t": "Freigabe-Vorschlag",
+          "s": "Du siehst genau, was abweicht"
+        },
+        "human": "Abweichungen, neue Bankverbindungen und ungewöhnliche Beträge prüft immer eine Person."
+      },
+      "zeiterfassung-handwerk-per-chat": {
+        "name": "Zeiterfassung per Chat",
+        "in": {
+          "t": "Meldung",
+          "s": "Ein Satz per Chat oder Sprachnachricht"
+        },
+        "steps": [
+          "Verstehen: Person, Datum, Projekt",
+          "Nachfragen, wenn etwas unklar ist",
+          "Stunden dem Projekt zuordnen"
+        ],
+        "out": {
+          "t": "Aktueller Stand",
+          "s": "Für Lohn, Rechnung und Nachkalkulation"
+        },
+        "human": "Passt eine Meldung nicht zum Einsatzplan, fragt das System nach und die Büroleitung sieht es."
+      },
+      "urlaubsantrag-digitalisieren": {
+        "name": "Urlaubsantrag",
+        "in": {
+          "t": "Antrag",
+          "s": "Als Nachricht im Teamkanal"
+        },
+        "steps": [
+          "Prüfen: Fristen, Resturlaub, Sperrzeiten",
+          "Vertretung und Überschneidungen zeigen",
+          "Eintragen und bestätigen"
+        ],
+        "out": {
+          "t": "Genehmigter Urlaub",
+          "s": "Im Kalender, Resturlaub angepasst"
+        },
+        "human": "Die Freigabe bleibt bei der Führungskraft, mit einem Klick."
+      },
+      "ki-im-kundenservice-mittelstand": {
+        "name": "Kundenservice-Assistent",
+        "in": {
+          "t": "Kundenanfrage",
+          "s": "Per Mail oder Formular"
+        },
+        "steps": [
+          "Einordnen: Thema und Dringlichkeit",
+          "Nachschlagen: Auftragsstatus, frühere Mails",
+          "Entwurf in deinem Ton schreiben"
+        ],
+        "out": {
+          "t": "Antwort-Entwurf",
+          "s": "Du liest, änderst und sendest"
+        },
+        "human": "Beschwerden und Sonderfälle gehen ohne Entwurf direkt an eine Person."
+      },
+      "angebotserstellung-automatisieren": {
+        "name": "Angebotserstellung",
+        "in": {
+          "t": "Anfrage",
+          "s": "Per Mail"
+        },
+        "steps": [
+          "Lesen: Produkt, Menge, Termin",
+          "Abgleichen mit Stammdaten und Preislisten",
+          "Entwurf in CRM oder Vorlage"
+        ],
+        "out": {
+          "t": "Angebotsentwurf",
+          "s": "Du entscheidest, ob er rausgeht"
+        },
+        "human": "Bei Rabatt, Sonderwunsch oder Lieferzusage gibt das System einen Hinweis, du entscheidest."
+      },
+      "mahnwesen-automatisieren": {
+        "name": "Mahnwesen",
+        "in": {
+          "t": "Offene Posten",
+          "s": "Rechnungen und Zahlungseingänge"
+        },
+        "steps": [
+          "Abgleichen: Was ist überfällig?",
+          "Stufe bestimmen nach Alter und Verlauf",
+          "Erinnerung vorbereiten"
+        ],
+        "out": {
+          "t": "Tägliche Liste",
+          "s": "Dein Team bestätigt oder überspringt"
+        },
+        "human": "Bestrittene Rechnungen und Teilzahlungen gehen an eine Person."
+      },
+      "gemeinsames-postfach-sortieren": {
+        "name": "Postfach-Sortierung",
+        "in": {
+          "t": "Eingehende Mail",
+          "s": "Gemeinsames Postfach"
+        },
+        "steps": [
+          "Erkennen: Thema, Absender, Dringlichkeit",
+          "Zuordnen nach Zuständigkeitsliste",
+          "Erinnern, wenn eine Mail liegt"
+        ],
+        "out": {
+          "t": "Mail bei der richtigen Person",
+          "s": "Mit Zusammenfassung, Übernahme sichtbar"
+        },
+        "human": "Bleibt eine Mail liegen, meldet sich das System bei der Vertretung."
+      },
+      "terminvereinbarung-per-mail-automatisieren": {
+        "name": "Terminvereinbarung",
+        "in": {
+          "t": "Terminwunsch",
+          "s": "Per Mail"
+        },
+        "steps": [
+          "Verstehen: Anlass, Dauer, Zeitraum",
+          "Kalender und Regeln prüfen",
+          "Zwei oder drei Zeiten vorschlagen"
+        ],
+        "out": {
+          "t": "Termin im Kalender",
+          "s": "Nach Bestätigung eingetragen"
+        },
+        "human": "Der Vorschlag geht erst nach Freigabe durch dein Team raus."
+      },
+      "digitales-onboarding-neue-mitarbeitende": {
+        "name": "Digitales Onboarding",
+        "in": {
+          "t": "Zusage",
+          "s": "Eine neue Person startet"
+        },
+        "steps": [
+          "Checkliste für die Rolle erstellen",
+          "Erinnern: neue Person und Zuständige",
+          "Fragen aus euren Unterlagen beantworten"
+        ],
+        "out": {
+          "t": "Erster Tag ohne Suchen",
+          "s": "Stand und Rückmeldungen im Blick"
+        },
+        "human": "Findet das System keine Antwort, geht die Frage an eine Person."
+      },
+      "wissensdatenbank-aufbauen": {
+        "name": "Wissensdatenbank",
+        "in": {
+          "t": "Frage",
+          "s": "In normaler Sprache"
+        },
+        "steps": [
+          "Eure Unterlagen durchsuchen",
+          "Antwort mit Quelle geben",
+          "Lücken sichtbar machen"
+        ],
+        "out": {
+          "t": "Antwort mit Dokument und Stelle",
+          "s": "Die Quelle lässt sich prüfen"
+        },
+        "human": "Gibt es keine Antwort, sagt das System es und notiert die Lücke."
+      },
+      "lead-qualifizierung-automatisieren": {
+        "name": "Lead-Qualifizierung",
+        "in": {
+          "t": "Neuer Kontakt",
+          "s": "Formular, Mail, Messe oder Telefon"
+        },
+        "steps": [
+          "Zusammenführen, Doppelte erkennen",
+          "Anliegen zusammenfassen",
+          "Nach deinen Kriterien einordnen"
+        ],
+        "out": {
+          "t": "Sortierte Liste",
+          "s": "Passende Kontakte zuerst"
+        },
+        "human": "Bei „passt wohl nicht“ steht die Begründung dabei, du entscheidest."
+      }
+    },
+    "dataGraphic": {
+      "alt": "Grafik: Deine Daten bleiben in deiner Firma. Venture Labs liefert nur das System und nimmt keine Daten mit.",
+      "company": "Deine Firma",
+      "data": "Deine Daten",
+      "system": "Das System",
+      "vendor": "Venture Labs",
+      "delivers": "liefert das System",
+      "noData": "keine Daten",
+      "maintain1": "Wartung &",
+      "maintain2": "Ausbau"
+    },
+    "cta": {
+      "book": "Gespräch buchen",
+      "phone": "Direkt anrufen"
+    },
     "ctaText": "Fragen zum Thema? Wir sprechen gerne direkt.",
     "ctaButton": "Kontakt aufnehmen",
     "expert": {

@@ -47,7 +47,7 @@ content:
   - type: "heading"
     text: "Dein System, deine Daten"
   - type: "paragraph"
-    text: "Deine Mails bleiben bei deiner Firma. Wir greifen sie nicht ab, wir liefern dir das System. Dein Team lernt, Zuständigkeiten selbst zu ändern, etwa bei Urlaub oder wenn jemand die Stelle wechselt."  # prüfen: Datenhaltung und Verarbeitungsort je Projekt festlegen; Aussage «Daten bleiben bei dir» vor Go-live bestätigen
+    text: "Deine Mails bleiben bei deiner Firma. Wir greifen sie nicht ab, wir liefern dir das System. Dein Team lernt, Zuständigkeiten selbst zu ändern, etwa bei Urlaub oder wenn jemand die Stelle wechselt. Über uns laufen nur Wartung und Ausbau des Systems."  # prüfen: Datenhaltung und Verarbeitungsort je Projekt festlegen; Aussage «Daten bleiben bei dir» vor Go-live bestätigen
   - type: "heading"
     text: "So sieht deine Lösung danach aus"
   - type: "paragraph"

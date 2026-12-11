@@ -47,7 +47,7 @@ content:
   - type: "heading"
     text: "Dein System, deine Daten"
   - type: "paragraph"
-    text: "Kalender und Mails bleiben bei deiner Firma. Wir greifen sie nicht ab, wir liefern dir das System. Dein Team lernt, Terminarten, Puffer und mögliche Zeiten selbst anzupassen."  # prüfen: Datenhaltung und Verarbeitungsort je Projekt festlegen; Aussage «Daten bleiben bei dir» vor Go-live bestätigen
+    text: "Kalender und Mails bleiben bei deiner Firma. Wir greifen sie nicht ab, wir liefern dir das System. Dein Team lernt, Terminarten, Puffer und mögliche Zeiten selbst anzupassen. Über uns laufen nur Wartung und Ausbau des Systems."  # prüfen: Datenhaltung und Verarbeitungsort je Projekt festlegen; Aussage «Daten bleiben bei dir» vor Go-live bestätigen
   - type: "heading"
     text: "So sieht deine Lösung danach aus"
   - type: "paragraph"

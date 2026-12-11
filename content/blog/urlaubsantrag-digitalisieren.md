@@ -47,7 +47,7 @@ content:
   - type: "heading"
     text: "Dein System, deine Daten"
   - type: "paragraph"
-    text: "Abwesenheiten und Urlaubskonten bleiben bei deiner Firma. Wir greifen sie nicht ab, wir liefern dir das System. Deine Personalverantwortlichen lernen, Sperrzeiten, Vertretungen und Regeln selbst zu ändern, etwa wenn ein neues Team dazukommt."  # prüfen: Datenhaltung und Verarbeitungsort je Projekt festlegen; Aussage «Daten bleiben bei dir» vor Go-live bestätigen
+    text: "Abwesenheiten und Urlaubskonten bleiben bei deiner Firma. Wir greifen sie nicht ab, wir liefern dir das System. Deine Personalverantwortlichen lernen, Sperrzeiten, Vertretungen und Regeln selbst zu ändern, etwa wenn ein neues Team dazukommt. Über uns laufen nur Wartung und Ausbau des Systems."  # prüfen: Datenhaltung und Verarbeitungsort je Projekt festlegen; Aussage «Daten bleiben bei dir» vor Go-live bestätigen
   - type: "heading"
     text: "So sieht deine Lösung danach aus"
   - type: "paragraph"

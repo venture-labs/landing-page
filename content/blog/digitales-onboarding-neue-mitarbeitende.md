@@ -47,7 +47,7 @@ content:
   - type: "heading"
     text: "Dein System, deine Daten"
   - type: "paragraph"
-    text: "Unterlagen und Personaldaten bleiben bei deiner Firma. Wir greifen sie nicht ab, wir liefern dir das System. Deine Personalverantwortlichen lernen, Checklisten und Rollen selbst zu ergänzen und veraltete Unterlagen zu ersetzen."  # prüfen: Datenhaltung und Verarbeitungsort je Projekt festlegen; Aussage «Daten bleiben bei dir» vor Go-live bestätigen
+    text: "Unterlagen und Personaldaten bleiben bei deiner Firma. Wir greifen sie nicht ab, wir liefern dir das System. Deine Personalverantwortlichen lernen, Checklisten und Rollen selbst zu ergänzen und veraltete Unterlagen zu ersetzen. Über uns laufen nur Wartung und Ausbau des Systems."  # prüfen: Datenhaltung und Verarbeitungsort je Projekt festlegen; Aussage «Daten bleiben bei dir» vor Go-live bestätigen
   - type: "heading"
     text: "So sieht deine Lösung danach aus"
   - type: "paragraph"
