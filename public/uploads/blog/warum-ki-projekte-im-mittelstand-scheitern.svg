@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" role="img">
+<defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#14183a"/><stop offset="1" stop-color="#1d1236"/></linearGradient><radialGradient id="l" cx="1300" cy="160" r="760" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#2b95f6" stop-opacity="0.34"/><stop offset="1" stop-color="#2b95f6" stop-opacity="0"/></radialGradient><pattern id="d" width="44" height="44" patternUnits="userSpaceOnUse"><circle cx="22" cy="22" r="1.6" fill="#fff" fill-opacity="0.07"/></pattern></defs>
+<rect width="1600" height="900" fill="url(#b)"/>
+<rect width="1600" height="900" fill="url(#l)"/>
+<rect width="1600" height="900" fill="url(#d)"/>
+<g fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M380 650L560 560L700 590L780 500"/>
+<path d="M880 440L1010 380L1220 250" stroke-dasharray="4 18"/>
+<circle cx="830" cy="470" r="36" />
+<line x1="814" y1="454" x2="846" y2="486" />
+<line x1="846" y1="454" x2="814" y2="486" />
+<circle cx="1220" cy="250" r="14" />
+</g>
+</svg>

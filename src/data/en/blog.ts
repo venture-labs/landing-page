@@ -39,719 +39,6 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
-    "slug": "warum-ki-projekte-im-mittelstand-scheitern",
-    "title": "Why AI projects in mid-sized companies fail, and how a check prevents it",
-    "seoTitle": "Why AI projects in mid-sized companies fail – Venture Labs",
-    "seoDescription": "Most AI projects fail not because of technology but because of selection, data and handover. Five reasons and how a check makes them visible beforehand.",
-    "excerpt": "Most AI projects fail not because of technology but because of selection, data and handover. Five reasons and how a check makes them visible beforehand.",
-    "topicSlug": "ai-automation",
-    "topic": "AI Automation",
-    "readTime": "6 min read",
-    "featured": false,
-    "publishedDate": "November 16, 2026",
-    "author": "VentureLabs Team",
-    "image": "",
-    "imageAlt": "",
-    "draft": false,
-    "kind": "",
-    "plannedUrl": "",
-    "week": "",
-    "keyword": "",
-    "content": [
-      {
-        "type": "paragraph",
-        "text": "An AI project in a mid-sized company usually starts with enthusiasm and ends quietly: the prototype worked in the demo, nobody uses it in daily work, and at some point nobody asks about it any more. This rarely comes down to technology. In our work we keep seeing the same five reasons."
-      },
-      {
-        "type": "heading",
-        "text": "1. They started with the tool, not the problem"
-      },
-      {
-        "type": "paragraph",
-        "text": "«We need something with AI» is an assignment, but not a use case. Whoever starts with the tool looks for a problem that fits it afterwards. The reverse order works better: first write down which work step eats time or causes errors today, then check whether AI is the right means. Sometimes it isn't, and that is a good result too."
-      },
-      {
-        "type": "heading",
-        "text": "2. The first use case was too big"
-      },
-      {
-        "type": "paragraph",
-        "text": "A project that is meant to change the whole sales or administration department right away takes months before anyone sees anything. If visible benefit stays away, the mood tips. A well-defined process with clear inputs and outputs and manageable risk delivers a result within weeks, and the trust for the next step."
-      },
-      {
-        "type": "heading",
-        "text": "3. The data foundation wasn't checked"
-      },
-      {
-        "type": "paragraph",
-        "text": "An agent that is supposed to answer from scattered, outdated or non-digital documents can only be as good as those documents. Whoever notices this only during the project has spent budget on something that stands on shaky ground. That is why the question «Where is the data, and in what state?» belongs at the very beginning."
-      },
-      {
-        "type": "heading",
-        "text": "4. Nobody is responsible for operations"
-      },
-      {
-        "type": "paragraph",
-        "text": "We had a good concept. Nobody implemented it: we hear this sentence often. A living system has to be maintained: spot errors, adjust rules, make usage visible. If it isn't clear who does that, the solution quietly goes stale."
-      },
-      {
-        "type": "heading",
-        "text": "5. The team wasn't brought along"
-      },
-      {
-        "type": "paragraph",
-        "text": "A solution that isn't used in daily work is worthless, however well it is built. Whoever knows the workflow the solution changes should have a say from the start. That costs a little time at the beginning and saves introducing it against resistance at the end."
-      },
-      {
-        "type": "heading",
-        "text": "What a check makes visible beforehand"
-      },
-      {
-        "type": "paragraph",
-        "text": "This is exactly where the AI Pulse Check comes in. In 1 to 2 days we look at how work really gets done in the company: processes, data, tools and team. At the end there is no presentation but a sorted list of the use cases that pay off first, and an honest recommendation: implement, wait or leave it."
-      },
-      {
-        "type": "paragraph",
-        "text": "That turns «We should do something with AI» into a decision that can be justified before money flows."
-      },
-      {
-        "type": "link",
-        "text": "More on AI potential analysis and the readiness check",
-        "href": "/leistungen/ki-potenzialanalyse"
-      }
-    ]
-  },
-  {
-    "slug": "warum-mvps-floppen",
-    "title": "Why most MVPs fail – and how to do better",
-    "seoTitle": "Why most MVPs fail – and how to do better – Venture Labs",
-    "seoDescription": "An MVP isn't a half-finished product – it's a test. Here are the mistakes teams make most often, and how to learn more with less effort.",
-    "excerpt": "An MVP isn't a half-finished product – it's a test. Here are the mistakes teams make most often, and how to learn more with less effort.",
-    "topicSlug": "ai-products",
-    "topic": "AI Products",
-    "readTime": "6 min read",
-    "featured": true,
-    "publishedDate": "March 12, 2026",
-    "author": "VentureLabs Team",
-    "image": "",
-    "imageAlt": "",
-    "draft": false,
-    "kind": "",
-    "plannedUrl": "",
-    "week": "",
-    "keyword": "",
-    "content": [
-      {
-        "type": "paragraph",
-        "text": "An MVP is supposed to test an assumption, not ship a half-finished product. Yet we see the same pattern in almost every project: too many features, too little focus, and a launch that surprises no one — because no one asked beforehand."
-      },
-      {
-        "type": "heading",
-        "text": "The misunderstanding: MVP as a smaller product"
-      },
-      {
-        "type": "paragraph",
-        "text": "Most teams treat an MVP as version 1.0 with fewer features. That's the first mistake. An MVP isn't a scaled-down product — it's an experiment with a clear hypothesis. The question isn't \"what can we ship by launch,\" it's \"what do we need to know before we keep building.\""
-      },
-      {
-        "type": "heading",
-        "text": "What an MVP is actually supposed to test"
-      },
-      {
-        "type": "paragraph",
-        "text": "A good MVP tests exactly one risky assumption — usually whether anyone would pay for a solution to the problem at all. Anything that doesn't directly answer that question is dead weight, including polish, onboarding flows, and admin dashboards, tempting as they are."
-      },
-      {
-        "type": "heading",
-        "text": "The three most common mistakes"
-      },
-      {
-        "type": "paragraph",
-        "text": "First: building too broad, out of fear of forgetting something. Second: building too long, because \"finished\" feels more important than \"learned.\" Third: building without users and only gathering real feedback after launch — by which point changes get expensive."
-      },
-      {
-        "type": "heading",
-        "text": "How we approach it at VentureLabs"
-      },
-      {
-        "type": "paragraph",
-        "text": "We start with one sentence: \"We believe X, because Y. We'll know when Z happens.\" From that we derive the smallest feature set that can make Z visible at all. That's usually far less than founders originally think they need — and that gap is the difference between an MVP that learns something and one that's just small."
-      }
-    ]
-  },
-  {
-    "slug": "ki-agenten-use-cases",
-    "title": "AI agents in everyday business: 5 use cases that actually work",
-    "seoTitle": "AI agents in everyday business: 5 use cases – Venture Labs",
-    "seoDescription": "From automated support workflows to internal knowledge assistants: five AI applications delivering real value today – no hype attached.",
-    "excerpt": "From automated support workflows to internal knowledge assistants: five AI applications delivering real value today – no hype attached.",
-    "topicSlug": "ai-automation",
-    "topic": "AI Automation",
-    "readTime": "8 min read",
-    "featured": true,
-    "publishedDate": "April 28, 2026",
-    "author": "VentureLabs Team",
-    "image": "",
-    "imageAlt": "",
-    "draft": false,
-    "kind": "",
-    "plannedUrl": "",
-    "week": "",
-    "keyword": "",
-    "content": [
-      {
-        "type": "paragraph",
-        "text": "AI agents are long past being chatbots with better marketing. Used well, they take over entire steps of a workflow — not just individual answers. Here are five applications already running reliably inside companies today."
-      },
-      {
-        "type": "heading",
-        "text": "Why the hype asks the wrong questions"
-      },
-      {
-        "type": "paragraph",
-        "text": "Most AI discourse focuses on models, not processes. The real question is which step in a workflow can be automated reliably enough that a mistake doesn't get expensive. That's exactly where sensible use splits from novelty."
-      },
-      {
-        "type": "heading",
-        "text": "Five use cases with real payoff"
-      },
-      {
-        "type": "paragraph",
-        "text": "Support agents that pre-qualify tickets and only escalate the genuinely hard cases. Internal knowledge assistants that pull answers out of scattered documents instantly. Agents that extract quotes and invoices from emails and write them into the ERP. Research agents that summarize competitive data in a structured way. And code-review agents that catch recurring mistakes before they reach production."
-      },
-      {
-        "type": "heading",
-        "text": "What these use cases have in common"
-      },
-      {
-        "type": "paragraph",
-        "text": "All five have a narrowly scoped task, a verifiable output, and a human who steps in when things get uncertain. None of them replaces an entire role — they remove routine work and free up time for the decisions that actually require judgment."
-      },
-      {
-        "type": "heading",
-        "text": "Where teams should start"
-      },
-      {
-        "type": "paragraph",
-        "text": "Not with the biggest problem, but with the most clearly bounded one. A process with clear inputs and outputs, a repeating pattern, and manageable risk delivers a result in weeks — and the confidence to take the next step."
-      }
-    ]
-  },
-  {
-    "slug": "wartungswissen-sichern",
-    "title": "Securing maintenance knowledge: what happens when the experienced technician leaves?",
-    "seoTitle": "Keep maintenance knowledge when experts leave – Venture Labs",
-    "seoDescription": "What happens to experience when the most experienced technician leaves? Where knowledge gets lost and three ways to capture it before it is missing.",
-    "excerpt": "What happens to experience when the most experienced maintenance technician leaves? Where knowledge gets lost and three ways to capture it before it is missing.",
-    "topicSlug": "ai-automation",
-    "topic": "AI Automation",
-    "readTime": "5 min read",
-    "featured": false,
-    "publishedDate": "November 23, 2026",
-    "author": "VentureLabs Team",
-    "image": "",
-    "imageAlt": "",
-    "draft": false,
-    "kind": "",
-    "plannedUrl": "",
-    "week": "",
-    "keyword": "",
-    "content": [
-      {
-        "type": "paragraph",
-        "text": "Every company with machines has someone who knows everything: why this machine runs differently in the cold, which screw is never tightened by the manual, where the spare-part supplier actually is. As long as this person is there, it hardly shows. When they leave, a piece of the business is suddenly missing."
-      },
-      {
-        "type": "heading",
-        "text": "Where knowledge gets lost in a company"
-      },
-      {
-        "type": "paragraph",
-        "text": "It is usually three places. First, in heads: experience that was never written down. Second, in folders: manuals and service reports that lie somewhere, but not where the technician is standing. Third, in emails and notes: hints about a single machine that nobody finds again."
-      },
-      {
-        "type": "heading",
-        "text": "Way 1: a logbook per machine"
-      },
-      {
-        "type": "paragraph",
-        "text": "Whoever fixes a fault or notices something unusual records it briefly, ideally right at the machine and without form-filling: a sentence, a photo or a dictation. The value comes from the fact that it is attached to this one machine and not to a general document."
-      },
-      {
-        "type": "heading",
-        "text": "Way 2: bind documents to the machine"
-      },
-      {
-        "type": "paragraph",
-        "text": "Manual, circuit diagram and service reports are only useful if they can be found where they are needed. A QR or NFC label on the machine that leads to its own page solves exactly that: the technician scans and has everything about this machine."
-      },
-      {
-        "type": "heading",
-        "text": "Way 3: an assistant that answers from these documents"
-      },
-      {
-        "type": "paragraph",
-        "text": "Once documents and logbook are collected in one place, an assistant can answer questions from them, with a source and with an honest note when it can't find something. It doesn't replace a technician, it saves the search. The prerequisite is that the knowledge was written down beforehand."
-      },
-      {
-        "type": "heading",
-        "text": "What to start with"
-      },
-      {
-        "type": "paragraph",
-        "text": "Not with all machines at once. A sensible start is one machine whose knowledge depends on a few people: its documents and the most important experience are collected in one place. What that would mean for a company's own machines, we are happy to discuss."
-      },
-      {
-        "type": "link",
-        "text": "How the digital machine file works",
-        "href": "/leistungen/digitale-maschinenakte"
-      }
-    ]
-  },
-  {
-    "slug": "design-systems-hebel",
-    "title": "Design systems: the underrated lever for faster growth",
-    "seoTitle": "Design systems: the underrated growth lever – Venture Labs",
-    "seoDescription": "A good design system doesn't just save time in design – it speeds up development too. Here's how to build one people actually use.",
-    "excerpt": "A good design system doesn't just save time in design – it speeds up development too. Here's how to build one people actually use.",
-    "topicSlug": "ai-experience",
-    "topic": "AI Experience",
-    "readTime": "5 min read",
-    "featured": false,
-    "publishedDate": "February 9, 2026",
-    "author": "VentureLabs Team",
-    "image": "",
-    "imageAlt": "",
-    "draft": false,
-    "kind": "",
-    "plannedUrl": "",
-    "week": "",
-    "keyword": "",
-    "content": [
-      {
-        "type": "paragraph",
-        "text": "A design system is often treated as the design team's job — a nice-to-have for consistency. But its biggest effect usually isn't visible in the design at all. It shows up in how fast a team can build anything in the first place."
-      },
-      {
-        "type": "heading",
-        "text": "More than a color palette"
-      },
-      {
-        "type": "paragraph",
-        "text": "A design system isn't a collection of colors and font sizes. It's a shared language between design and engineering — components built properly once, then reused everywhere, instead of being reinvented in every feature."
-      },
-      {
-        "type": "heading",
-        "text": "The effect on development speed"
-      },
-      {
-        "type": "paragraph",
-        "text": "Once buttons, forms, and layout building blocks exist as reusable components, the work shifts from \"how do I build this\" to \"where do I plug this in.\" Teams that do this consistently report shipping features in days instead of weeks — not because individual tasks get faster, but because a large share of the work simply stops being new."
-      },
-      {
-        "type": "heading",
-        "text": "Where design systems fail in practice"
-      },
-      {
-        "type": "paragraph",
-        "text": "Usually not on the technical side, but on maintenance. A system that stops evolving after the first release goes stale fast — and developers start building around it again. The second common failure: designing for an idealized state instead of the messy, real requirements that show up day to day."
-      },
-      {
-        "type": "heading",
-        "text": "How to build one people actually use"
-      },
-      {
-        "type": "paragraph",
-        "text": "Start small, with the components used most often, not a complete catalog. Build it together with the people who'll use it daily. And treat it as a product with its own owner, not a one-off project that's eventually done."
-      }
-    ]
-  },
-  {
-    "slug": "pitch-zu-produkt",
-    "title": "From pitch to product: how we build an MVP in 12 weeks",
-    "seoTitle": "From pitch to product: an MVP in 12 weeks – Venture Labs",
-    "seoDescription": "How we build an MVP in 12 weeks: a behind-the-scenes look at our company-building process – from first idea to first paying customer.",
-    "excerpt": "A behind-the-scenes look at our company-building process – from first idea to first paying customer.",
-    "topicSlug": "venture-building",
-    "topic": "Venture Building",
-    "readTime": "7 min read",
-    "featured": false,
-    "publishedDate": "January 15, 2026",
-    "author": "VentureLabs Team",
-    "image": "",
-    "imageAlt": "",
-    "draft": false,
-    "kind": "",
-    "plannedUrl": "",
-    "week": "",
-    "keyword": "",
-    "content": [
-      {
-        "type": "paragraph",
-        "text": "Twelve weeks sounds ambitious for a full product — and it is. But with the right process, it's achievable, plannable, and repeatable. A behind-the-scenes look at our company-building approach."
-      },
-      {
-        "type": "heading",
-        "text": "Weeks 1–2: Validation before code"
-      },
-      {
-        "type": "paragraph",
-        "text": "Before a single line of code gets written, we talk to potential customers. The goal isn't confirmation, it's contradiction — we want to learn as early as possible where the idea doesn't hold up. Only once a clear problem and a paying audience are visible do we move forward."
-      },
-      {
-        "type": "heading",
-        "text": "Weeks 3–8: Building with the core team"
-      },
-      {
-        "type": "paragraph",
-        "text": "A small, cross-functional team of product, design, and engineering builds the core of the solution — deliberately without anything that's \"important later too.\" Weekly reviews with real users make sure course corrections happen early, not at the end."
-      },
-      {
-        "type": "heading",
-        "text": "Weeks 9–12: The first paying customer"
-      },
-      {
-        "type": "paragraph",
-        "text": "This phase isn't about features anymore, it's about closing the first real deal. The product doesn't need to be complete — it needs to solve the one problem someone is willing to pay for. That first customer is the actual proof the idea holds up."
-      },
-      {
-        "type": "heading",
-        "text": "What makes this process plannable"
-      },
-      {
-        "type": "paragraph",
-        "text": "Clear decision points at the end of each phase, where we honestly ask: continue, adjust, or stop? That takes the randomness out of the process — turning \"let's build something\" into an approach that repeats, project after project."
-      }
-    ]
-  },
-  {
-    "slug": "no-code-vs-custom",
-    "title": "No-code vs. custom development: when each one pays off",
-    "seoTitle": "No-code vs. custom: when each one pays off – Venture Labs",
-    "seoDescription": "No-code tools keep getting more powerful – but they're not always the right choice. An honest breakdown of when no-code becomes a dead end.",
-    "excerpt": "No-code tools keep getting more powerful – but they're not always the right choice. An honest breakdown.",
-    "topicSlug": "ai-products",
-    "topic": "AI Products",
-    "readTime": "4 min read",
-    "featured": false,
-    "publishedDate": "June 3, 2026",
-    "author": "VentureLabs Team",
-    "image": "",
-    "imageAlt": "",
-    "draft": false,
-    "kind": "",
-    "plannedUrl": "",
-    "week": "",
-    "keyword": "",
-    "content": [
-      {
-        "type": "paragraph",
-        "text": "No-code tools are powerful enough today to build entire products — at least at first glance. The real question isn't whether no-code works, it's when it's the right choice and when it becomes a dead end."
-      },
-      {
-        "type": "heading",
-        "text": "What no-code is genuinely good at"
-      },
-      {
-        "type": "paragraph",
-        "text": "For internal tools, simple workflows, and early validation, no-code is unbeatably fast. A working prototype in days instead of weeks, without tying up developer resources — exactly what it was built for, and exactly where it plays to its strengths."
-      },
-      {
-        "type": "heading",
-        "text": "Where no-code hits its limits"
-      },
-      {
-        "type": "paragraph",
-        "text": "Once custom logic, heavy scale, or deep integrations enter the picture, things get tight. Many no-code platforms then demand workarounds that end up more complicated than custom code — just without the control custom code gives you."
-      },
-      {
-        "type": "heading",
-        "text": "The cost curve over time"
-      },
-      {
-        "type": "paragraph",
-        "text": "No-code is cheaper at the start; custom development usually is over time. License costs climb with user numbers, and workarounds pile up into technical debt that's more expensive to fix later than a clean build would have been from the start."
-      },
-      {
-        "type": "heading",
-        "text": "An honest way to decide"
-      },
-      {
-        "type": "paragraph",
-        "text": "Ask yourself whether you'll still want to be on the same platform in two years — and whether requirements will stay simple or get complex by then. For validation and internal tools: no-code. For anything that becomes the core product: invest in custom development early."
-      }
-    ]
-  },
-  {
-    "slug": "user-research-schnell",
-    "title": "Fast user research: 3 methods for tight timelines",
-    "seoTitle": "Fast user research: 3 methods that hold up – Venture Labs",
-    "seoDescription": "Even with little time and budget, you can gather solid user feedback. Three methods that hold up in practice, from guerrilla interviews to surveys.",
-    "excerpt": "Even with little time and budget, you can gather solid user feedback. Three methods that hold up in practice.",
-    "topicSlug": "ai-experience",
-    "topic": "AI Experience",
-    "readTime": "5 min read",
-    "featured": false,
-    "publishedDate": "June 22, 2026",
-    "author": "VentureLabs Team",
-    "image": "",
-    "imageAlt": "",
-    "draft": false,
-    "kind": "",
-    "plannedUrl": "",
-    "week": "",
-    "keyword": "",
-    "content": [
-      {
-        "type": "paragraph",
-        "text": "\"We don't have time for that\" is the most common reason user research gets skipped. But solid feedback doesn't need weeks or a big budget — with the right methods, a few days are often enough."
-      },
-      {
-        "type": "heading",
-        "text": "Why \"no time\" isn't an excuse"
-      },
-      {
-        "type": "paragraph",
-        "text": "The biggest time sink in user research usually isn't running it, it's planning it. Teams that use fixed, repeatable formats can run research alongside development instead of gating it beforehand."
-      },
-      {
-        "type": "heading",
-        "text": "Method 1: Guerrilla interviews"
-      },
-      {
-        "type": "paragraph",
-        "text": "Five short conversations with real users — in a café, on-site with a customer, or over video call — often surface more insight than one big, carefully planned study. The only requirement is one clear question per conversation, not a full questionnaire."
-      },
-      {
-        "type": "heading",
-        "text": "Method 2: Fast, focused surveys"
-      },
-      {
-        "type": "paragraph",
-        "text": "One well-worded question to existing users beats any twenty-question survey. Response rates go up, analysis takes minutes instead of days, and the answers are more concrete."
-      },
-      {
-        "type": "heading",
-        "text": "Method 3: Five-second tests"
-      },
-      {
-        "type": "paragraph",
-        "text": "A screenshot, five seconds of viewing time, one question: \"what does this product do?\" This method shows in minutes whether a message lands — long before an elaborate usability test would even be scheduled."
-      }
-    ]
-  },
-  {
-    "slug": "playbook-rolle-oder-eigener-agent",
-    "title": "Playbook, role or custom AI agent: what pays off when?",
-    "seoTitle": "Playbook or AI agent: what pays off when? – Venture Labs",
-    "seoDescription": "Playbook, role, base agent or custom AI agent? What the terms mean, why rights beat a new start text, and how the decision falls.",
-    "excerpt": "Playbook, role, base agent, custom agent: what the terms mean, why rights beat a new start text, and how to tell what is actually needed.",
-    "topicSlug": "ai-automation",
-    "topic": "AI Automation",
-    "readTime": "9 min read",
-    "featured": false,
-    "publishedDate": "November 6, 2026",
-    "author": "VentureLabs Team",
-    "image": "",
-    "imageAlt": "",
-    "draft": false,
-    "kind": "",
-    "plannedUrl": "",
-    "week": "",
-    "keyword": "",
-    "content": [
-      {
-        "type": "paragraph",
-        "text": "A playbook is a text that tells an AI agent how to proceed. A role is the starting configuration an agent begins with, and the playbook is its core. An own AI agent additionally has its own folders, tools, model and keys, and the system enforces those boundaries. The rule of thumb: a text asks, permissions enforce. A playbook is usually enough at the start; separation comes only when it starts to hurt."
-      },
-      {
-        "type": "heading",
-        "text": "Why this sorting is needed"
-      },
-      {
-        "type": "paragraph",
-        "text": "Two slogans circulate online: stop building many agents and build playbooks only, and the opposite. Both sound good, both are slogans rather than expertise."
-      },
-      {
-        "type": "paragraph",
-        "text": "Venture Labs runs its own cluster of AI agents for its own company and uses all three variants there: playbooks, roles and own agents. The sorting below comes from that operation, with examples from it."
-      },
-      {
-        "type": "heading",
-        "text": "The terms in one minute"
-      },
-      {
-        "type": "paragraph",
-        "text": "Playbook: a text that describes how to proceed in a given situation, with goal, steps, limits and the expected result. Guide, runbook or handbook are other names for the same thing. Technically the playbook reaches the agent as a system prompt, the text that precedes every question."
-      },
-      {
-        "type": "paragraph",
-        "text": "Role: the configuration an agent starts in. It includes the playbook, skills, the model and a ceiling for work steps or cost. People who say «role» often mean just a sentence at the start of the prompt; a properly built role is more. The persona, meaning tone and manner, is part of it."
-      },
-      {
-        "type": "paragraph",
-        "text": "Own agent: an agent in its own small world, with its own folder, tools, keys, model and a log. Here the system enforces the limits, not the text."
-      },
-      {
-        "type": "paragraph",
-        "text": "Then there are skills (packages of know-how an agent loads when needed) and sources (documents, a knowledge base, lists that say what applies). Both give an agent knowledge, but not permissions."
-      },
-      {
-        "type": "link",
-        "text": "The single terms in the glossary: AI playbook",
-        "href": "/wissen/ki-playbook"
-      },
-      {
-        "type": "link",
-        "text": "Role, persona and system prompt",
-        "href": "/wissen/rolle-system-prompt"
-      },
-      {
-        "type": "link",
-        "text": "What is an AI skill?",
-        "href": "/wissen/ki-skill"
-      },
-      {
-        "type": "heading",
-        "text": "The difference that decides everything"
-      },
-      {
-        "type": "paragraph",
-        "text": "A playbook is a request, not a lock. If it says «never write to the customer folder», an agent will follow that in most cases. Whether it can is decided by permissions. A role that consists only of text changes the instruction and nothing else. If the role also includes folders, tools, keys and locks that the system enforces, it is an own agent."
-      },
-      {
-        "type": "paragraph",
-        "text": "The text says what the agent should do. The permissions determine what it can do."
-      },
-      {
-        "type": "heading",
-        "text": "When a playbook or a role is enough"
-      },
-      {
-        "type": "paragraph",
-        "text": "When the agent has everything it needs and only know-how is missing: a procedure, a tone, a checklist, a format. And when a mistake is cheap and easy to reverse."
-      },
-      {
-        "type": "paragraph",
-        "text": "Two testers in the same project are an example. One checks interfaces and database, the other click paths and accessibility. Both need the same permissions: read folders, run tests, write a report. They only get different instructions and skills. A separate container or process would be extra effort for nothing."
-      },
-      {
-        "type": "paragraph",
-        "text": "An example of a good playbook from our own operation: on November 6, 2026 the role that coordinates development tasks received a procedure called «strike a part». It describes how a rejected part of a task disappears everywhere so that nothing keeps hanging on it. The trigger was that the same screens had been built twice. No new agent was needed."
-      },
-      {
-        "type": "paragraph",
-        "text": "A good playbook contains the goal in one sentence, the steps in the right order with decisions («if X, then Y»), the limits («what is never done?») and the format, ideally with a good and a bad example."
-      },
-      {
-        "type": "heading",
-        "text": "When an own AI agent makes sense: four questions"
-      },
-      {
-        "type": "paragraph",
-        "text": "One «yes» and separation usually pays off. Four times «no» and a playbook is enough."
-      },
-      {
-        "type": "paragraph",
-        "text": "First: does the task need other permissions, other tools or another folder, for example write access, an account or a customer folder? Second: can a mistake become expensive or leave the house, to a customer, a payment, a publication or a live system? Then a lock and a human approval are needed. Third: does the task need a different model because it must be cheaper, stronger or local so that data does not leave the house? Fourth: does the work run daily and need its own memory?"
-      },
-      {
-        "type": "paragraph",
-        "text": "If only the perspective changes with the same permissions, such as testing the backend or the frontend, writer or editor, a role is enough. If only knowledge or a procedure is missing, a playbook is enough, possibly with a source."
-      },
-      {
-        "type": "heading",
-        "text": "Why permissions beat a new starting prompt"
-      },
-      {
-        "type": "paragraph",
-        "text": "The convenient path: new task, new starting prompt, done. The agent then has everything the previous one had, plus a request. The better path is a start with adjusted permissions: only the permitted folder is visible, only the necessary tools are present, there is a separate key with its own budget. A «not possible» then appears in the log, and in the failure case the lock holds, whatever the agent understood."
-      },
-      {
-        "type": "paragraph",
-        "text": "A case from our own operation, from November 6, 2026: an agent that looks after customer installations was supposed to release a new version of the software and could not, because it simply had no «release version» tool. A sentence in the prompt such as «everything is allowed» would not have changed that. The solution was not a new sentence but the missing tool, with a log line for every release."
-      },
-      {
-        "type": "link",
-        "text": "Deeper: permissions instead of text, as its own article",
-        "href": "/wissen/rechte-statt-text"
-      },
-      {
-        "type": "heading",
-        "text": "What an own agent costs in extra effort"
-      },
-      {
-        "type": "paragraph",
-        "text": "This should not be glossed over. An own agent costs setup (permissions, keys, monitoring), handovers (what one knows must be passed to the other), operation (every agent can fail, age or cost money) and upkeep (a rule must reach every copy). In our own operation a long chain of many separate role sessions cost more than a single agent with its own folder. That is an experience, not a measurement against playbooks as a whole."
-      },
-      {
-        "type": "paragraph",
-        "text": "And a model switch can break an instruction. A reviewing agent once briefly ran on another model with the same instruction. The new model wrote the verdict with asterisks, the parser expected it without. An approval turned into «human needed» because of a one-line format difference. That is why every model switch is followed by tests with real cases."
-      },
-      {
-        "type": "heading",
-        "text": "The base agent: never start from zero"
-      },
-      {
-        "type": "paragraph",
-        "text": "Anyone who needs several similar agents does not write each one anew. A base agent, also called blueprint or template, is the finished shell: core code, locks, log, retries for short network errors, key handling, model choice from a catalog and a stop before anything that goes outside. On top comes only what makes the agent special: role, skills, folder, tools. When the base is improved, all benefit. The price: a bug in the base also hits all, so it is only changed with tests. It starts to pay off with the second similar agent."
-      },
-      {
-        "type": "link",
-        "text": "More on this: multi-agent system and base agent",
-        "href": "/wissen/multi-agent-system"
-      },
-      {
-        "type": "heading",
-        "text": "The basic rule: first ask what the worst case would be"
-      },
-      {
-        "type": "paragraph",
-        "text": "One question comes first: what is the worst that can happen? If it goes outside or gets expensive, a lock and approval are needed, so an own agent. If only the perspective changes, a role is enough. If only knowledge is missing, a playbook with a source is enough. If there are several similar agents, build on a blueprint instead of copying. And start small: playbook first, separate when it hurts. No dogma, always the smallest tool that is enough."
-      },
-      {
-        "type": "heading",
-        "text": "Frequently asked questions"
-      },
-      {
-        "type": "paragraph",
-        "text": "Is a playbook the same as a system prompt? Not quite. The system prompt is the way the playbook reaches the agent, namely the text that precedes every question at the start. The playbook is the content: goal, steps, limits, format."
-      },
-      {
-        "type": "paragraph",
-        "text": "Do small companies need their own AI agents at all? Usually not at the start. A good playbook with clear sources is enough for many tasks. As soon as something goes outside, such as a customer email, a payment or a publication, approvals are needed that no text can replace."
-      },
-      {
-        "type": "paragraph",
-        "text": "How can a company without an IT department find out which processes suit an agent? That is what the Pulse Check is for: together, it is looked at which processes suit an agent at all and what the worst case would be for each."
-      },
-      {
-        "type": "heading",
-        "text": "Further reading"
-      },
-      {
-        "type": "link",
-        "text": "What the difference between an AI agent and a chatbot looks like",
-        "href": "/wissen/ki-agent-oder-chatbot"
-      },
-      {
-        "type": "link",
-        "text": "AI agents for companies: use, control and cost",
-        "href": "/leistungen/ki-agenten-unternehmen"
-      },
-      {
-        "type": "link",
-        "text": "All terms in the knowledge area",
-        "href": "/wissen"
-      },
-      {
-        "type": "link",
-        "text": "Use the Pulse Check to clarify which processes need a playbook and which an own agent",
-        "href": "/leistungen/ki-potenzialanalyse"
-      }
-    ]
-  },
-  {
     "slug": "ki-agent",
     "title": "What is an AI agent? Explained simply",
     "seoTitle": "What is an AI agent? Explained simply – Venture Labs",
@@ -983,8 +270,8 @@ export const blogPosts: BlogPost[] = [
     "featured": false,
     "publishedDate": "November 30, 2026",
     "author": "VentureLabs Team",
-    "image": "",
-    "imageAlt": "",
+    "image": "/uploads/blog/was-kostet-ein-ki-agent.svg",
+    "imageAlt": "Minimal graphic: a balanced scale",
     "draft": true,
     "kind": "blog",
     "plannedUrl": "/en/blog/was-kostet-ein-ki-agent/",
@@ -1112,8 +399,8 @@ export const blogPosts: BlogPost[] = [
     "featured": false,
     "publishedDate": "December 7, 2026",
     "author": "VentureLabs Team",
-    "image": "",
-    "imageAlt": "",
+    "image": "/uploads/blog/ki-agenten-freigabe-regeln.svg",
+    "imageAlt": "Minimal graphic: a letter before an approval gate",
     "draft": true,
     "kind": "blog",
     "plannedUrl": "/en/blog/ki-agenten-freigabe-regeln/",
@@ -1409,8 +696,8 @@ export const blogPosts: BlogPost[] = [
     "featured": false,
     "publishedDate": "December 21, 2026",
     "author": "VentureLabs Team",
-    "image": "",
-    "imageAlt": "",
+    "image": "/uploads/blog/digitale-maschinenakte-qr-code.svg",
+    "imageAlt": "Minimal graphic: a QR code and a machine file",
     "draft": true,
     "kind": "blog",
     "plannedUrl": "/en/blog/digitale-maschinenakte-qr-code/",
@@ -1542,8 +829,8 @@ export const blogPosts: BlogPost[] = [
     "featured": false,
     "publishedDate": "December 28, 2026",
     "author": "VentureLabs Team",
-    "image": "",
-    "imageAlt": "",
+    "image": "/uploads/blog/ki-foerderung-fuer-kmu.svg",
+    "imageAlt": "Minimal graphic: stacked coins with an upward arrow",
     "draft": true,
     "kind": "blog",
     "plannedUrl": "/en/blog/ki-foerderung-fuer-kmu/",
@@ -1671,8 +958,8 @@ export const blogPosts: BlogPost[] = [
     "featured": false,
     "publishedDate": "January 4, 2027",
     "author": "VentureLabs Team",
-    "image": "",
-    "imageAlt": "",
+    "image": "/uploads/blog/ki-assistent-betriebsanleitung-quellenangabe.svg",
+    "imageAlt": "Minimal graphic: a document and an answer bubble with a source link",
     "draft": true,
     "kind": "blog",
     "plannedUrl": "/en/blog/ki-assistent-betriebsanleitung-quellenangabe/",
@@ -1812,8 +1099,8 @@ export const blogPosts: BlogPost[] = [
     "featured": false,
     "publishedDate": "January 11, 2027",
     "author": "VentureLabs Team",
-    "image": "",
-    "imageAlt": "",
+    "image": "/uploads/blog/ki-agenten-ueberwachen.svg",
+    "imageAlt": "Minimal graphic: a screen with a pulse line",
     "draft": true,
     "kind": "blog",
     "plannedUrl": "/en/blog/ki-agenten-ueberwachen/",
@@ -1949,8 +1236,8 @@ export const blogPosts: BlogPost[] = [
     "featured": false,
     "publishedDate": "January 18, 2027",
     "author": "VentureLabs Team",
-    "image": "",
-    "imageAlt": "",
+    "image": "/uploads/blog/ki-anwendungsfaelle-finden.svg",
+    "imageAlt": "Minimal graphic: a magnifier over a dot grid",
     "draft": true,
     "kind": "blog",
     "plannedUrl": "/en/blog/ki-anwendungsfaelle-finden/",
@@ -2094,8 +1381,8 @@ export const blogPosts: BlogPost[] = [
     "featured": false,
     "publishedDate": "January 25, 2027",
     "author": "VentureLabs Team",
-    "image": "",
-    "imageAlt": "",
+    "image": "/uploads/blog/ki-automatisierung-belege-mails.svg",
+    "imageAlt": "Minimal graphic: a letter and a receipt move into a tray",
     "draft": true,
     "kind": "blog",
     "plannedUrl": "/en/blog/ki-automatisierung-belege-mails/",
@@ -3236,9 +2523,9 @@ export const blogPosts: BlogPost[] = [
     "featured": false,
     "publishedDate": "December 14, 2026",
     "author": "VentureLabs Team",
-    "image": "/uploads/blog/angebotserstellung.jpg",
-    "imageAlt": "Man taking notes next to his laptop",
-    "draft": true,
+    "image": "/uploads/blog/angebotserstellung-automatisieren.svg",
+    "imageAlt": "Minimal graphic: an enquiry letter becomes a reviewed quote",
+    "draft": false,
     "kind": "blog",
     "plannedUrl": "/en/blog/angebotserstellung-automatisieren/",
     "week": "Runde 1",
@@ -3380,6 +2667,2196 @@ export const blogPosts: BlogPost[] = [
         "type": "faq",
         "text": "What if an enquiry does not fit the pattern?",
         "answer": "It is flagged as a special case and stays with a person. If such a case occurs more often, it can become a new rule."
+      }
+    ]
+  },
+  {
+    "slug": "belege-scannen-digitalisieren",
+    "title": "Scanning and digitising receipts: from photo to a tidy filing system",
+    "seoTitle": "Scan and digitise receipts automatically – Venture Labs",
+    "seoDescription": "Scan and digitise receipts: how a photo or an email is recognised, assigned and filed automatically, and what the accounting team still reviews.",
+    "excerpt": "How a photo or an email becomes a recognised, assigned and filed receipt, and which decisions stay with accounting.",
+    "topicSlug": "ai-automation",
+    "topic": "AI Automation",
+    "readTime": "5 min read",
+    "featured": false,
+    "publishedDate": "December 14, 2026",
+    "author": "VentureLabs Team",
+    "image": "/uploads/blog/belege-scannen-digitalisieren.svg",
+    "imageAlt": "Minimal graphic: a stack of receipts inside a scan frame",
+    "draft": false,
+    "kind": "blog",
+    "plannedUrl": "/en/blog/belege-scannen-digitalisieren/",
+    "week": "Runde 2",
+    "keyword": "scan receipts",
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "Scanning and digitising receipts can be automated once a system recognises the type, amount, date and supplier itself, files the receipt and only raises what is unclear. The booking decision stays with people."
+      },
+      {
+        "type": "heading",
+        "text": "Where the time goes today"
+      },
+      {
+        "type": "paragraph",
+        "text": "Rarely in the scanning itself. The time goes into everything around it: receipts in the glove box, photos in a chat, invoices in an inbox. Someone collects them, renames files, sorts them into folders and asks what a receipt was for."
+      },
+      {
+        "type": "paragraph",
+        "text": "A worked example, not a measurement: with 40 receipts a week and three minutes each, that is two hours a week spent only on collecting and filing."
+      },
+      {
+        "type": "heading",
+        "text": "How a receipt moves afterwards"
+      },
+      {
+        "type": "step",
+        "text": "Receive the receipt",
+        "body": "The receipt arrives as a photo, an email or an upload. There is one route for it instead of many."
+      },
+      {
+        "type": "step",
+        "text": "Recognise the content",
+        "body": "The system reads supplier, date, amount and type of receipt and flags anything it is not sure about."
+      },
+      {
+        "type": "step",
+        "text": "Assign it",
+        "body": "It suggests a project or cost centre based on earlier assignments and your rules."
+      },
+      {
+        "type": "step",
+        "text": "File it",
+        "body": "The receipt lands named and sorted in your accounting or document system, whichever you already use."
+      },
+      {
+        "type": "step",
+        "text": "Raise what is unclear",
+        "body": "If something is missing or does not fit, the receipt goes to a person with a note. Nothing is guessed silently."
+      },
+      {
+        "type": "heading",
+        "text": "What stays with people"
+      },
+      {
+        "type": "paragraph",
+        "text": "The booking decision, special cases and receipts with no visible purpose. Permissions belong here too: who may see receipts, who confirms, who corrects? That is set up front and not left to the system."
+      },
+      {
+        "type": "heading",
+        "text": "What needs legal clarification"
+      },
+      {
+        "type": "paragraph",
+        "text": "Digital receipts have to be stored in a traceable and unaltered way. Whether the paper original may go after scanning is something you settle with your tax adviser before throwing it away."
+      },
+      {
+        "type": "heading",
+        "text": "Prerequisites"
+      },
+      {
+        "type": "paragraph",
+        "text": "A place where receipts should end up, and one person who can name the assignment rules. If filing today depends on mood, agree on a fixed structure first."
+      },
+      {
+        "type": "heading",
+        "text": "Where to start"
+      },
+      {
+        "type": "paragraph",
+        "text": "With one type of receipt that comes up often, such as fuel receipts or supplier invoices by email. A simple measure is how many receipts pass through without a follow-up question."
+      },
+      {
+        "type": "link",
+        "text": "What AI automation can take over",
+        "href": "/leistungen"
+      },
+      {
+        "type": "link",
+        "text": "AI potential analysis: finding the right first use case",
+        "href": "/leistungen/ki-potenzialanalyse"
+      },
+      {
+        "type": "link",
+        "text": "Further reading: automating receipts and emails",
+        "href": "/blog/ki-automatisierung-belege-mails"
+      },
+      {
+        "type": "heading",
+        "text": "Frequently asked questions"
+      },
+      {
+        "type": "faq",
+        "text": "Do I have to change my accounting software?",
+        "answer": "Not necessarily. Receipts can land in the system you already use, as long as it can be connected."
+      },
+      {
+        "type": "faq",
+        "text": "What happens with photos that are hard to read?",
+        "answer": "The system flags them and asks for a new photo or hands them to a person. It does not guess."
+      },
+      {
+        "type": "faq",
+        "text": "Can the system book receipts itself?",
+        "answer": "Not in the process described here. It prepares and files, and accounting confirms the booking."
+      },
+      {
+        "type": "faq",
+        "text": "Where are the receipts processed?",
+        "answer": "That is decided before the start: where data is processed, who has access and how long it is kept."
+      }
+    ]
+  },
+  {
+    "slug": "eingangsrechnungen-pruefen-bestellung-abgleich",
+    "title": "Checking incoming invoices: matching them to the order without manual work",
+    "seoTitle": "Check incoming invoices automatically – Venture Labs",
+    "seoDescription": "Check incoming invoices: how a system matches invoice and purchase order, flags differences and only puts what needs approval in front of your team.",
+    "excerpt": "How a system matches invoice and purchase order, flags differences and puts them in front of the team for approval, instead of every invoice being compared by hand.",
+    "topicSlug": "ai-automation",
+    "topic": "AI Automation",
+    "readTime": "5 min read",
+    "featured": false,
+    "publishedDate": "December 14, 2026",
+    "author": "VentureLabs Team",
+    "image": "/uploads/blog/eingangsrechnungen-pruefen-bestellung-abgleich.svg",
+    "imageAlt": "Minimal graphic: invoice and order side by side, one line differs",
+    "draft": false,
+    "kind": "blog",
+    "plannedUrl": "/en/blog/eingangsrechnungen-pruefen-bestellung-abgleich/",
+    "week": "Runde 2",
+    "keyword": "invoice processing",
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "In digital invoice processing, a system reads the invoice, matches it to the purchase order and flags differences. People approve. The gain is that differences show up early and uneventful invoices move through quickly."
+      },
+      {
+        "type": "heading",
+        "text": "Where the time goes today"
+      },
+      {
+        "type": "paragraph",
+        "text": "Every invoice is opened on its own, compared with the order, sent round for approval and filed. Differences in quantity or price often only show up when the payment deadline is almost over."
+      },
+      {
+        "type": "heading",
+        "text": "How an invoice moves afterwards"
+      },
+      {
+        "type": "step",
+        "text": "Read the invoice",
+        "body": "The invoice arrives by email or upload. The system reads supplier, line items, amounts and payment terms."
+      },
+      {
+        "type": "step",
+        "text": "Match it to the order",
+        "body": "It looks for the matching purchase order and compares items, quantities and prices."
+      },
+      {
+        "type": "step",
+        "text": "Flag differences",
+        "body": "If something does not fit, it says exactly what differs: quantity, price or a missing item."
+      },
+      {
+        "type": "step",
+        "text": "Put it up for approval",
+        "body": "Matching invoices go to the responsible person with a note, differing ones with a flag. Nothing is waved through silently."
+      },
+      {
+        "type": "step",
+        "text": "File and hand over",
+        "body": "After approval the invoice is filed and passed to accounting."
+      },
+      {
+        "type": "heading",
+        "text": "What stays with people"
+      },
+      {
+        "type": "paragraph",
+        "text": "The approval, negotiating price differences and deciding whether a partial delivery gets paid. The system presents and reminds, it does not pay."
+      },
+      {
+        "type": "heading",
+        "text": "E-invoicing"
+      },
+      {
+        "type": "paragraph",
+        "text": "Companies in Germany have to be able to receive electronic invoices. An invoice processing system should therefore read structured invoices as well as PDFs."
+      },
+      {
+        "type": "heading",
+        "text": "Prerequisites"
+      },
+      {
+        "type": "paragraph",
+        "text": "Purchase orders have to be findable in one place, otherwise there is nothing to match against. A rule on who approves from which amount saves discussions later."
+      },
+      {
+        "type": "heading",
+        "text": "Where to start"
+      },
+      {
+        "type": "paragraph",
+        "text": "With the suppliers that send most invoices and whose orders are well documented. A simple measure is the share of invoices approved without a follow-up question."
+      },
+      {
+        "type": "link",
+        "text": "What AI automation can take over",
+        "href": "/leistungen"
+      },
+      {
+        "type": "link",
+        "text": "AI potential analysis: finding the right first use case",
+        "href": "/leistungen/ki-potenzialanalyse"
+      },
+      {
+        "type": "link",
+        "text": "Further reading: scanning and digitising receipts",
+        "href": "/blog/belege-scannen-digitalisieren"
+      },
+      {
+        "type": "heading",
+        "text": "Frequently asked questions"
+      },
+      {
+        "type": "faq",
+        "text": "What if there is no purchase order for an invoice?",
+        "answer": "Then it is flagged as a special case and put in front of a person. That happens, for example with contracts or small amounts."
+      },
+      {
+        "type": "faq",
+        "text": "Does the system pay invoices itself?",
+        "answer": "No. Payments are made by accounting after approval."
+      },
+      {
+        "type": "faq",
+        "text": "Does it work with many suppliers who each have their own layout?",
+        "answer": "Yes, reading invoices is built for that. Rare layouts go to a person for review more often at the start."
+      },
+      {
+        "type": "faq",
+        "text": "How reliable is the matching?",
+        "answer": "It is only as good as the order data behind it. Uncertain cases are presented, not decided."
+      }
+    ]
+  },
+  {
+    "slug": "zeiterfassung-handwerk-per-chat",
+    "title": "Time tracking in the trades: hours by chat instead of catching up on Friday",
+    "seoTitle": "Time tracking for trades by chat and voice – Venture Labs",
+    "seoDescription": "Time tracking for trades businesses: how hours reported by chat or voice message are assigned to the right project and the Friday catch-up disappears.",
+    "excerpt": "How hours are captured by chat or voice message and assigned to the right project, and what needs to be set up for it.",
+    "topicSlug": "ai-automation",
+    "topic": "AI Automation",
+    "readTime": "5 min read",
+    "featured": false,
+    "publishedDate": "December 14, 2026",
+    "author": "VentureLabs Team",
+    "image": "/uploads/blog/zeiterfassung-handwerk-per-chat.svg",
+    "imageAlt": "Minimal graphic: a clock and a chat bubble",
+    "draft": false,
+    "kind": "blog",
+    "plannedUrl": "/en/blog/zeiterfassung-handwerk-per-chat/",
+    "week": "Runde 2",
+    "keyword": "time tracking trades",
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "People who work in the trades or on construction sites rarely have time for an app with many fields. Time tracking by chat or voice message lowers the barrier: the team reports hours, the system assigns them to the project and asks when something is unclear."
+      },
+      {
+        "type": "heading",
+        "text": "Where the time goes today"
+      },
+      {
+        "type": "paragraph",
+        "text": "Hours are filled in from memory on Friday, collected on slips of paper or chased by the office manager. That costs time in the office, and the numbers end up imprecise."
+      },
+      {
+        "type": "paragraph",
+        "text": "A worked example, not a measurement: if ten people each catch up for 15 minutes a week and the office manager needs another hour to consolidate, that is a little over three and a half hours a week."
+      },
+      {
+        "type": "heading",
+        "text": "How a report moves afterwards"
+      },
+      {
+        "type": "step",
+        "text": "Report",
+        "body": "The team writes or speaks into the chat they already use: “8 hours at Müller’s today, bathroom.”"
+      },
+      {
+        "type": "step",
+        "text": "Understand",
+        "body": "The system picks out person, date, hours and project, including from voice messages."
+      },
+      {
+        "type": "step",
+        "text": "Ask back",
+        "body": "If something is missing or does not fit the schedule, it asks briefly instead of guessing."
+      },
+      {
+        "type": "step",
+        "text": "Assign",
+        "body": "The hours are assigned to the project or cost centre."
+      },
+      {
+        "type": "step",
+        "text": "Evaluate",
+        "body": "They are evaluated by your rules, for example for payroll, invoicing or post-calculation."
+      },
+      {
+        "type": "heading",
+        "text": "What stays with people"
+      },
+      {
+        "type": "paragraph",
+        "text": "Corrections, approval of hours and anything touching pay or billing. A report is a suggestion that can be checked."
+      },
+      {
+        "type": "heading",
+        "text": "What needs legal clarification"
+      },
+      {
+        "type": "paragraph",
+        "text": "Working time has to be recorded in Germany. How exactly is set by law, collective agreements and, where there is one, a works council. Data protection needs clearing too, because working hours are personal data."
+      },
+      {
+        "type": "heading",
+        "text": "Prerequisites"
+      },
+      {
+        "type": "paragraph",
+        "text": "A list of projects with unambiguous names, a channel the team already uses and a rule for when hours have to be reported."
+      },
+      {
+        "type": "heading",
+        "text": "Where to start"
+      },
+      {
+        "type": "paragraph",
+        "text": "With one team or one site that is ready to try it. A simple measure is the share of hours reported on the same day."
+      },
+      {
+        "type": "link",
+        "text": "What AI automation can take over",
+        "href": "/leistungen"
+      },
+      {
+        "type": "link",
+        "text": "AI potential analysis: finding the right first use case",
+        "href": "/leistungen/ki-potenzialanalyse"
+      },
+      {
+        "type": "link",
+        "text": "Further reading: digitising leave requests",
+        "href": "/blog/urlaubsantrag-digitalisieren"
+      },
+      {
+        "type": "heading",
+        "text": "Frequently asked questions"
+      },
+      {
+        "type": "faq",
+        "text": "Does everyone need a smartphone?",
+        "answer": "For this route, yes. Anyone who does not want one can report through a trusted colleague or keep using paper, and the system can take in both."
+      },
+      {
+        "type": "faq",
+        "text": "What happens to voice messages?",
+        "answer": "They are converted to text and evaluated like a chat message. Where processing runs and how long recordings are kept is decided in advance."
+      },
+      {
+        "type": "faq",
+        "text": "Does this replace our time tracking software?",
+        "answer": "Not necessarily. Hours can land in the system you already use."
+      },
+      {
+        "type": "faq",
+        "text": "Who sees the times?",
+        "answer": "You set that through permissions, for example per person, project or role."
+      }
+    ]
+  },
+  {
+    "slug": "urlaubsantrag-digitalisieren",
+    "title": "Digitising leave requests: from request to calendar entry without slips of paper",
+    "seoTitle": "Digitise leave requests: a process, not paper – Venture Labs",
+    "seoDescription": "Digitise leave requests: how request, cover check, approval and calendar entry run without form ping-pong, and what people still decide.",
+    "excerpt": "How request, cover check, approval and calendar entry run as one process, instead of requests being scattered over emails, slips of paper and chats.",
+    "topicSlug": "ai-automation",
+    "topic": "AI Automation",
+    "readTime": "5 min read",
+    "featured": false,
+    "publishedDate": "December 14, 2026",
+    "author": "VentureLabs Team",
+    "image": "/uploads/blog/urlaubsantrag-digitalisieren.svg",
+    "imageAlt": "Minimal graphic: a calendar with a highlighted date range",
+    "draft": false,
+    "kind": "blog",
+    "plannedUrl": "/en/blog/urlaubsantrag-digitalisieren/",
+    "week": "Runde 2",
+    "keyword": "digitise leave requests",
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "People searching for a leave request usually want a template. This article is for anyone who wants to replace the template: a digital leave request joins request, cover check, approval and calendar into one process, so nobody compares slips of paper and chat messages any more."
+      },
+      {
+        "type": "heading",
+        "text": "Where the time goes today"
+      },
+      {
+        "type": "paragraph",
+        "text": "Requests arrive by email, on paper or in a chat. Someone checks that cover is arranged, asks the manager, enters the leave in the calendar and confirms to the team. Each step is small, but together they cost time and patience."
+      },
+      {
+        "type": "heading",
+        "text": "How a request moves afterwards"
+      },
+      {
+        "type": "step",
+        "text": "Submit the request",
+        "body": "The person gives dates and cover, in the channel the team already uses."
+      },
+      {
+        "type": "step",
+        "text": "Check the rules",
+        "body": "The system checks deadlines, remaining leave, blocked periods and whether the cover is free themselves."
+      },
+      {
+        "type": "step",
+        "text": "Put it up for approval",
+        "body": "The responsible person gets the request with all details and decides."
+      },
+      {
+        "type": "step",
+        "text": "Enter and confirm",
+        "body": "After approval the leave is in the calendar and the person is told."
+      },
+      {
+        "type": "heading",
+        "text": "What stays with people"
+      },
+      {
+        "type": "paragraph",
+        "text": "The decision. The system can show that three people would be away at once, but it does not decide who gets leave first. Special cases such as parental leave or unpaid leave belong in human hands as well."
+      },
+      {
+        "type": "heading",
+        "text": "What to clear up front"
+      },
+      {
+        "type": "paragraph",
+        "text": "Leave data is personal data. Who sees what is set through permissions, and where there is a works council it should be involved early."
+      },
+      {
+        "type": "heading",
+        "text": "Prerequisites"
+      },
+      {
+        "type": "paragraph",
+        "text": "Clear rules that can be written down: deadlines, blocked periods, cover, who approves. What today lives only in the office manager’s head has to go on paper first."
+      },
+      {
+        "type": "heading",
+        "text": "Where to start"
+      },
+      {
+        "type": "paragraph",
+        "text": "With one team whose rules are simple. One measure: how many requests pass through without a follow-up question."
+      },
+      {
+        "type": "link",
+        "text": "What AI automation can take over",
+        "href": "/leistungen"
+      },
+      {
+        "type": "link",
+        "text": "AI potential analysis: finding the right first use case",
+        "href": "/leistungen/ki-potenzialanalyse"
+      },
+      {
+        "type": "link",
+        "text": "Further reading: time tracking by chat",
+        "href": "/blog/zeiterfassung-handwerk-per-chat"
+      },
+      {
+        "type": "heading",
+        "text": "Frequently asked questions"
+      },
+      {
+        "type": "faq",
+        "text": "Do we need HR software for this?",
+        "answer": "Not necessarily. The process can run in the calendar and chat you already use, or connect to existing software."
+      },
+      {
+        "type": "faq",
+        "text": "Can the system approve requests itself?",
+        "answer": "Only if you set that for clear cases, for example one day of leave with no overlap. When in doubt the request goes to a person."
+      },
+      {
+        "type": "faq",
+        "text": "What about employees without a smartphone?",
+        "answer": "The request can also be made through a trusted colleague or at a computer."
+      },
+      {
+        "type": "faq",
+        "text": "Where do I find a template?",
+        "answer": "This article is not a template. If all you need is a form, trade associations and chambers publish samples."
+      }
+    ]
+  },
+  {
+    "slug": "ki-im-kundenservice-mittelstand",
+    "title": "AI in customer service: drafting replies, people approve",
+    "seoTitle": "AI in customer service for mid-sized firms – Venture Labs",
+    "seoDescription": "AI in customer service for mid-sized companies: how requests are sorted and replies drafted in your tone, and why a person approves before anything is sent.",
+    "excerpt": "How requests are sorted and replies drafted in your tone, and why nothing is sent until a person agrees.",
+    "topicSlug": "ai-automation",
+    "topic": "AI Automation",
+    "readTime": "6 min read",
+    "featured": false,
+    "publishedDate": "December 14, 2026",
+    "author": "VentureLabs Team",
+    "image": "/uploads/blog/ki-im-kundenservice-mittelstand.svg",
+    "imageAlt": "Minimal graphic: three speech bubbles, one filled",
+    "draft": false,
+    "kind": "blog",
+    "plannedUrl": "/en/blog/ki-im-kundenservice-mittelstand/",
+    "week": "Runde 2",
+    "keyword": "ai customer service",
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "In mid-sized companies, AI in customer service helps most with the requests that keep repeating: they are sorted, the reply is drafted in your tone, and a person approves. That saves rewriting the same answers without leaving customers alone with a machine."
+      },
+      {
+        "type": "heading",
+        "text": "Where the time goes today"
+      },
+      {
+        "type": "paragraph",
+        "text": "Requests pile up in the inbox. A large part asks the same things: delivery status, opening hours, a copy of an invoice, the status of a quote. Every reply is written from scratch, and the urgent cases sit somewhere in the middle."
+      },
+      {
+        "type": "heading",
+        "text": "How a request moves afterwards"
+      },
+      {
+        "type": "step",
+        "text": "Read the request",
+        "body": "The system recognises topic, urgency and the customer."
+      },
+      {
+        "type": "step",
+        "text": "Sort",
+        "body": "The request goes to the right team, urgent ones first."
+      },
+      {
+        "type": "step",
+        "text": "Draft a reply",
+        "body": "From your earlier replies and documents a draft is written in your tone, with the data it needs."
+      },
+      {
+        "type": "step",
+        "text": "Approve",
+        "body": "A person checks, edits and sends. Nothing goes out without agreement."
+      },
+      {
+        "type": "heading",
+        "text": "What stays with people"
+      },
+      {
+        "type": "paragraph",
+        "text": "Complaints, goodwill, prices, legal matters and anything that needs a relationship. Requests the system cannot place with confidence also go to a person."
+      },
+      {
+        "type": "heading",
+        "text": "Chatbot or agent?"
+      },
+      {
+        "type": "paragraph",
+        "text": "A chatbot answers questions directly. An agent that prepares drafts and looks up data can do more but needs clear limits. The difference is covered in the article on AI agents and chatbots."
+      },
+      {
+        "type": "heading",
+        "text": "Prerequisites"
+      },
+      {
+        "type": "paragraph",
+        "text": "A store of your previous replies, a list of the most common types of request and a rule for what is never answered automatically."
+      },
+      {
+        "type": "heading",
+        "text": "Where to start"
+      },
+      {
+        "type": "paragraph",
+        "text": "With the type of request that comes up most often and has few special cases. A simple measure is how much of a draft is still changed before sending."
+      },
+      {
+        "type": "link",
+        "text": "What AI automation can take over",
+        "href": "/leistungen"
+      },
+      {
+        "type": "link",
+        "text": "AI potential analysis: finding the right first use case",
+        "href": "/leistungen/ki-potenzialanalyse"
+      },
+      {
+        "type": "link",
+        "text": "Further reading: may AI agents send emails on their own?",
+        "href": "/blog/ki-agenten-freigabe-regeln"
+      },
+      {
+        "type": "link",
+        "text": "AI agent or chatbot?",
+        "href": "/wissen/ki-agent-oder-chatbot"
+      },
+      {
+        "type": "heading",
+        "text": "Frequently asked questions"
+      },
+      {
+        "type": "faq",
+        "text": "Will customers notice that an AI helped write the reply?",
+        "answer": "The draft is prepared in your tone and checked and sent by a person. Whether and how you mention the use is your decision."
+      },
+      {
+        "type": "faq",
+        "text": "Are replies sent automatically?",
+        "answer": "Not in the process described here. Nothing is sent before approval."
+      },
+      {
+        "type": "faq",
+        "text": "Which systems can be connected?",
+        "answer": "That depends on your inbox, ticketing or CRM system and is clarified beforehand."
+      },
+      {
+        "type": "faq",
+        "text": "How many requests do you need for it to be worth it?",
+        "answer": "There is no fixed number. What matters more is that a large share of requests repeat."
+      }
+    ]
+  },
+  {
+    "slug": "mahnwesen-automatisieren",
+    "title": "Automating dunning: seeing overdue payments early, preparing the reminder",
+    "seoTitle": "Automate dunning: spot overdue invoices early – Venture Labs",
+    "seoDescription": "Automate dunning: how overdue invoices are found and payment reminders prepared, while your team only has to confirm before anything is sent.",
+    "excerpt": "How overdue invoices are found and reminders prepared, with your team confirming before anything goes out.",
+    "topicSlug": "ai-automation",
+    "topic": "AI Automation",
+    "readTime": "5 min read",
+    "featured": false,
+    "publishedDate": "December 14, 2026",
+    "author": "VentureLabs Team",
+    "image": "/uploads/blog/mahnwesen-automatisieren.svg",
+    "imageAlt": "Minimal graphic: a bell with a notification dot",
+    "draft": false,
+    "kind": "blog",
+    "plannedUrl": "/en/blog/mahnwesen-automatisieren/",
+    "week": "Runde 2",
+    "keyword": "dunning process",
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "In automated dunning, a system finds overdue invoices and prepares the right reminder. Your team confirms before it goes out. You set the levels and the tone."
+      },
+      {
+        "type": "heading",
+        "text": "Where the time goes today"
+      },
+      {
+        "type": "paragraph",
+        "text": "Overdue invoices are noticed when someone happens to look at the list. Then the incoming payment is checked, the contact found, a text written and a follow-up set. The later this happens, the longer the money stays out."
+      },
+      {
+        "type": "paragraph",
+        "text": "If you only need a template for a payment reminder, chambers and associations publish them. This article is about the process behind it."
+      },
+      {
+        "type": "heading",
+        "text": "How a reminder moves afterwards"
+      },
+      {
+        "type": "step",
+        "text": "Spot what is overdue",
+        "body": "The system compares invoices with incoming payments and reports what is past the payment date."
+      },
+      {
+        "type": "step",
+        "text": "Check the case",
+        "body": "It shows contact, history and earlier reminders, for example whether a part payment has already arrived."
+      },
+      {
+        "type": "step",
+        "text": "Prepare the reminder",
+        "body": "Depending on the level, a draft is written in the agreed tone: friendly reminder, first dunning letter, further steps."
+      },
+      {
+        "type": "step",
+        "text": "Confirm",
+        "body": "Your team checks and confirms. Only then is it sent."
+      },
+      {
+        "type": "step",
+        "text": "Follow up",
+        "body": "The system remembers deadlines and speaks up if nothing happens."
+      },
+      {
+        "type": "heading",
+        "text": "What stays with people"
+      },
+      {
+        "type": "paragraph",
+        "text": "Dealing with regular customers, payment plans, disputes and the step to debt collection. A friendly reminder to a long-standing customer is different from a third dunning letter to a new one."
+      },
+      {
+        "type": "heading",
+        "text": "What needs legal clarification"
+      },
+      {
+        "type": "paragraph",
+        "text": "Default, deadlines and dunning fees follow legal rules. Levels and deadlines should be agreed with your tax or legal adviser before they go into the system."
+      },
+      {
+        "type": "heading",
+        "text": "Prerequisites"
+      },
+      {
+        "type": "paragraph",
+        "text": "A list of invoices with payment dates and a source for incoming payments, such as accounting or a bank connection. Without reliable payment data there is a risk of wrong reminders."
+      },
+      {
+        "type": "heading",
+        "text": "Where to start"
+      },
+      {
+        "type": "paragraph",
+        "text": "With the first level, the friendly reminder. It carries the least risk, and the benefit shows quickly."
+      },
+      {
+        "type": "link",
+        "text": "What AI automation can take over",
+        "href": "/leistungen"
+      },
+      {
+        "type": "link",
+        "text": "AI potential analysis: finding the right first use case",
+        "href": "/leistungen/ki-potenzialanalyse"
+      },
+      {
+        "type": "link",
+        "text": "Further reading: checking incoming invoices",
+        "href": "/blog/eingangsrechnungen-pruefen-bestellung-abgleich"
+      },
+      {
+        "type": "heading",
+        "text": "Frequently asked questions"
+      },
+      {
+        "type": "faq",
+        "text": "Are reminders sent automatically?",
+        "answer": "Not in the process described here. Your team confirms every reminder."
+      },
+      {
+        "type": "faq",
+        "text": "What if a payment is not yet booked?",
+        "answer": "Then a wrong reminder could go out. That is why the check runs against current payment data, and a person is asked when in doubt."
+      },
+      {
+        "type": "faq",
+        "text": "Can the tone be adjusted?",
+        "answer": "Yes, you set levels and tone, also per customer group."
+      },
+      {
+        "type": "faq",
+        "text": "Does this replace our accounting software?",
+        "answer": "No. The system works with the data that sits there."
+      }
+    ]
+  },
+  {
+    "slug": "gemeinsames-postfach-sortieren",
+    "title": "Sorting a shared inbox: every email with the right team",
+    "seoTitle": "Email management: sort a shared inbox – Venture Labs",
+    "seoDescription": "Email management for teams: how a shared inbox is sorted with AI, every message lands with the right team and urgent items show up first.",
+    "excerpt": "How emails are recognised, assigned to the right team and marked by urgency, so that not everyone reads everything in the shared inbox.",
+    "topicSlug": "ai-automation",
+    "topic": "AI Automation",
+    "readTime": "5 min read",
+    "featured": false,
+    "publishedDate": "December 14, 2026",
+    "author": "VentureLabs Team",
+    "image": "/uploads/blog/gemeinsames-postfach-sortieren.svg",
+    "imageAlt": "Minimal graphic: one envelope sorted into three trays",
+    "draft": false,
+    "kind": "blog",
+    "plannedUrl": "/en/blog/gemeinsames-postfach-sortieren/",
+    "week": "Runde 2",
+    "keyword": "email management",
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "In a shared inbox nobody often knows who deals with which email. With AI email management, each message is recognised, assigned to a team or person and marked by urgency. Routing follows your own responsibilities."
+      },
+      {
+        "type": "heading",
+        "text": "Where the time goes today"
+      },
+      {
+        "type": "paragraph",
+        "text": "Every new email is read by several people, who then decide whether they are responsible. Some of it sits because everyone assumes someone else is on it. Other messages are answered twice."
+      },
+      {
+        "type": "heading",
+        "text": "How an email moves afterwards"
+      },
+      {
+        "type": "step",
+        "text": "Read the email",
+        "body": "The system recognises topic, sender and urgency."
+      },
+      {
+        "type": "step",
+        "text": "Assign it",
+        "body": "The email goes to the responsible team or person, following the list of responsibilities you set."
+      },
+      {
+        "type": "step",
+        "text": "Mark it",
+        "body": "Urgent items become visible, ads and automated messages sort themselves out."
+      },
+      {
+        "type": "step",
+        "text": "Take it on",
+        "body": "Whoever takes the email on is visible in the inbox, so it is not handled twice."
+      },
+      {
+        "type": "heading",
+        "text": "What stays with people"
+      },
+      {
+        "type": "paragraph",
+        "text": "The reply and the decision. The system sorts, it does not delete anything and does not answer without approval. Emails it cannot place go to a fixed contact person."
+      },
+      {
+        "type": "heading",
+        "text": "What to clear up front"
+      },
+      {
+        "type": "paragraph",
+        "text": "Who may read which emails? Assigning by topic is also an access question, for example with HR matters or contracts. That is handled through permissions, not through trust."
+      },
+      {
+        "type": "heading",
+        "text": "Prerequisites"
+      },
+      {
+        "type": "paragraph",
+        "text": "A list of responsibilities that can be written down, and an inbox the system can be connected to."
+      },
+      {
+        "type": "heading",
+        "text": "Where to start"
+      },
+      {
+        "type": "paragraph",
+        "text": "With one shared inbox, such as info@ or the orders inbox. One measure is how often emails still have to be rerouted."
+      },
+      {
+        "type": "link",
+        "text": "What AI automation can take over",
+        "href": "/leistungen"
+      },
+      {
+        "type": "link",
+        "text": "AI potential analysis: finding the right first use case",
+        "href": "/leistungen/ki-potenzialanalyse"
+      },
+      {
+        "type": "link",
+        "text": "Further reading: AI in customer service",
+        "href": "/blog/ki-im-kundenservice-mittelstand"
+      },
+      {
+        "type": "link",
+        "text": "Further reading: may AI agents send emails on their own?",
+        "href": "/blog/ki-agenten-freigabe-regeln"
+      },
+      {
+        "type": "heading",
+        "text": "Frequently asked questions"
+      },
+      {
+        "type": "faq",
+        "text": "Does this work with Outlook and Gmail?",
+        "answer": "That depends on the connection and is clarified beforehand. Common mailboxes can usually be connected."
+      },
+      {
+        "type": "faq",
+        "text": "Does the system delete emails?",
+        "answer": "No. It sorts and marks. Deleting stays with people."
+      },
+      {
+        "type": "faq",
+        "text": "What if an email is assigned wrongly?",
+        "answer": "It can be rerouted, and the correction feeds into the rules."
+      },
+      {
+        "type": "faq",
+        "text": "Does everyone see everything?",
+        "answer": "Only what your permissions allow. You set access per team, topic or role."
+      }
+    ]
+  },
+  {
+    "slug": "terminvereinbarung-per-mail-automatisieren",
+    "title": "Automating appointment scheduling: from a request in an email to a calendar entry",
+    "seoTitle": "Automate appointment scheduling from emails – Venture Labs",
+    "seoDescription": "Automate appointment scheduling: how a system reads meeting requests in emails, proposes free slots and enters the appointment after confirmation.",
+    "excerpt": "How meeting requests are read from emails, free slots proposed and confirmed appointments entered, without anyone typing them in by hand.",
+    "topicSlug": "ai-automation",
+    "topic": "AI Automation",
+    "readTime": "5 min read",
+    "featured": false,
+    "publishedDate": "December 14, 2026",
+    "author": "VentureLabs Team",
+    "image": "/uploads/blog/terminvereinbarung-per-mail-automatisieren.svg",
+    "imageAlt": "Minimal graphic: a day grid with one free slot highlighted",
+    "draft": false,
+    "kind": "blog",
+    "plannedUrl": "/en/blog/terminvereinbarung-per-mail-automatisieren/",
+    "week": "Runde 2",
+    "keyword": "automate appointment scheduling",
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "Appointment requests often arrive as an email: “Do you have time next week?” In automated scheduling, a system reads the request, proposes free slots and enters the appointment in the calendar after confirmation. Whom to commit to stays a decision for your people."
+      },
+      {
+        "type": "heading",
+        "text": "Where the time goes today"
+      },
+      {
+        "type": "paragraph",
+        "text": "The request is in one email, the calendar in another program. Someone checks, writes back, waits for the answer, proposes a new date and finally types the result into the calendar. Three or four emails for one appointment is normal."
+      },
+      {
+        "type": "heading",
+        "text": "How an appointment moves afterwards"
+      },
+      {
+        "type": "step",
+        "text": "Read the request",
+        "body": "The system recognises that the email wants an appointment and what is asked for: occasion, length, time window."
+      },
+      {
+        "type": "step",
+        "text": "Find free slots",
+        "body": "It checks the calendar of the responsible person and your rules, such as buffers and travel time."
+      },
+      {
+        "type": "step",
+        "text": "Send a proposal",
+        "body": "Two or three fitting slots go back as a draft. It is sent after approval or, in clear cases, by your rules."
+      },
+      {
+        "type": "step",
+        "text": "Enter it",
+        "body": "Once the other side confirms, the appointment is in the calendar with the key details from the email."
+      },
+      {
+        "type": "heading",
+        "text": "What stays with people"
+      },
+      {
+        "type": "paragraph",
+        "text": "Special requests, rescheduling with important contacts and the question of whom to offer which appointment at all. Commitments that need preparation belong here too."
+      },
+      {
+        "type": "heading",
+        "text": "Prerequisites"
+      },
+      {
+        "type": "paragraph",
+        "text": "A well-kept calendar where appointments really are, and rules for length, buffer and the times when appointments are possible. If you plan by feel today, set that down first."
+      },
+      {
+        "type": "heading",
+        "text": "Where to start"
+      },
+      {
+        "type": "paragraph",
+        "text": "With one type of appointment that comes up often, such as first meetings or site visits. One measure is how many back-and-forth emails an appointment takes."
+      },
+      {
+        "type": "link",
+        "text": "What AI automation can take over",
+        "href": "/leistungen"
+      },
+      {
+        "type": "link",
+        "text": "AI potential analysis: finding the right first use case",
+        "href": "/leistungen/ki-potenzialanalyse"
+      },
+      {
+        "type": "link",
+        "text": "Further reading: sorting a shared inbox",
+        "href": "/blog/gemeinsames-postfach-sortieren"
+      },
+      {
+        "type": "heading",
+        "text": "Frequently asked questions"
+      },
+      {
+        "type": "faq",
+        "text": "Do I need a booking tool for this?",
+        "answer": "Not necessarily. The system works with the emails that arrive anyway and with your calendar. A booking link remains an alternative."
+      },
+      {
+        "type": "faq",
+        "text": "Which calendars can be connected?",
+        "answer": "That depends on your system and is clarified beforehand."
+      },
+      {
+        "type": "faq",
+        "text": "Are appointments confirmed automatically?",
+        "answer": "Only in cases you define. When in doubt the proposal goes to a person."
+      },
+      {
+        "type": "faq",
+        "text": "What about double bookings?",
+        "answer": "The system checks the calendar before every proposal. If a conflict remains, it reports it."
+      }
+    ]
+  },
+  {
+    "slug": "digitales-onboarding-neue-mitarbeitende",
+    "title": "Digital onboarding: new people find answers without long searches",
+    "seoTitle": "Digital onboarding: checklist for new hires – Venture Labs",
+    "seoDescription": "Digital onboarding for mid-sized companies: how guided onboarding with a checklist and an assistant answers questions from your own knowledge, by role.",
+    "excerpt": "What guided onboarding with a checklist and an assistant looks like, one that answers questions from your knowledge and only shows what the role may see.",
+    "topicSlug": "ai-automation",
+    "topic": "AI Automation",
+    "readTime": "6 min read",
+    "featured": false,
+    "publishedDate": "December 14, 2026",
+    "author": "VentureLabs Team",
+    "image": "/uploads/blog/digitales-onboarding-neue-mitarbeitende.svg",
+    "imageAlt": "Minimal graphic: steps with a figure and a check mark at the top",
+    "draft": false,
+    "kind": "blog",
+    "plannedUrl": "/en/blog/digitales-onboarding-neue-mitarbeitende/",
+    "week": "Runde 2",
+    "keyword": "digital onboarding",
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "New colleagues search through folders and keep asking the same questions. Digital onboarding combines a checklist for the first weeks with an assistant that answers questions from your knowledge. Each person only gets access to what their role may see."
+      },
+      {
+        "type": "heading",
+        "text": "Where the time goes today"
+      },
+      {
+        "type": "paragraph",
+        "text": "With the long-standing colleagues: where is the form, who handles travel expenses, how does leave work? The same questions are answered again for every new person, and onboarding depends on who has time right now."
+      },
+      {
+        "type": "heading",
+        "text": "How onboarding runs afterwards"
+      },
+      {
+        "type": "step",
+        "text": "Prepare",
+        "body": "Before the first day a checklist for the role is set up: access, appointments, documents, contacts."
+      },
+      {
+        "type": "step",
+        "text": "Guide",
+        "body": "On the first day and after, the new person gets what comes next, with reminders of what is open."
+      },
+      {
+        "type": "step",
+        "text": "Answer questions",
+        "body": "An assistant answers questions from your documents, saying where each answer comes from."
+      },
+      {
+        "type": "step",
+        "text": "Follow up",
+        "body": "Whoever is responsible for HR sees what is done and where it is stuck."
+      },
+      {
+        "type": "heading",
+        "text": "What stays with people"
+      },
+      {
+        "type": "paragraph",
+        "text": "Getting to know each other, the conversation about expectations and anything that needs a relationship. The checklist takes administration off the table, not the first day in the team."
+      },
+      {
+        "type": "heading",
+        "text": "Access by role"
+      },
+      {
+        "type": "paragraph",
+        "text": "Not every new person may read everything. The assistant only shows what belongs to the role, such as sales documents for sales. That is set up as permissions, not left to the assistant through an instruction."
+      },
+      {
+        "type": "paragraph",
+        "text": "Why this makes the difference is explained in the piece on permissions instead of prompts."
+      },
+      {
+        "type": "heading",
+        "text": "Prerequisites"
+      },
+      {
+        "type": "paragraph",
+        "text": "Documents that are reasonably up to date and a person who maintains the checklist. An assistant can only answer as well as its sources are."
+      },
+      {
+        "type": "heading",
+        "text": "Where to start"
+      },
+      {
+        "type": "paragraph",
+        "text": "With a role you hire for often. One measure: how many questions still go to colleagues instead of the assistant."
+      },
+      {
+        "type": "link",
+        "text": "What AI automation can take over",
+        "href": "/leistungen"
+      },
+      {
+        "type": "link",
+        "text": "AI potential analysis: finding the right first use case",
+        "href": "/leistungen/ki-potenzialanalyse"
+      },
+      {
+        "type": "link",
+        "text": "Further reading: building a knowledge base",
+        "href": "/blog/wissensdatenbank-aufbauen"
+      },
+      {
+        "type": "link",
+        "text": "Permissions instead of prompts",
+        "href": "/wissen/rechte-statt-text"
+      },
+      {
+        "type": "heading",
+        "text": "Frequently asked questions"
+      },
+      {
+        "type": "faq",
+        "text": "Where do the answers come from?",
+        "answer": "From your own documents. Every answer says where it comes from, so it can be checked."
+      },
+      {
+        "type": "faq",
+        "text": "What if an answer is wrong?",
+        "answer": "Then the source is corrected, not just the answer. For uncertain questions the assistant refers to a person."
+      },
+      {
+        "type": "faq",
+        "text": "Does this replace the HR department?",
+        "answer": "No. It takes over recurring questions and administration."
+      },
+      {
+        "type": "faq",
+        "text": "Do we need a learning portal for this?",
+        "answer": "Not necessarily. Checklist and assistant can run in the channel the team already uses."
+      }
+    ]
+  },
+  {
+    "slug": "wissensdatenbank-aufbauen",
+    "title": "Building a knowledge base: making your knowledge searchable by question",
+    "seoTitle": "Build a knowledge base with sourced answers – Venture Labs",
+    "seoDescription": "Build a knowledge base: how knowledge from folders, emails and heads becomes searchable by question, with sources and permissions on who may read what.",
+    "excerpt": "How knowledge from folders, emails and people’s heads becomes searchable, answers name a source and permissions decide who may read what.",
+    "topicSlug": "ai-automation",
+    "topic": "AI Automation",
+    "readTime": "6 min read",
+    "featured": false,
+    "publishedDate": "December 14, 2026",
+    "author": "VentureLabs Team",
+    "image": "/uploads/blog/wissensdatenbank-aufbauen.svg",
+    "imageAlt": "Minimal graphic: a network of connected knowledge points",
+    "draft": false,
+    "kind": "blog",
+    "plannedUrl": "/en/blog/wissensdatenbank-aufbauen/",
+    "week": "Runde 2",
+    "keyword": "knowledge base",
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "In many companies knowledge sits in folders, emails and people’s heads. A knowledge base with AI makes it searchable by question: the answer comes from your documents and names its source. You set who may read what through permissions."
+      },
+      {
+        "type": "heading",
+        "text": "Where the time goes today"
+      },
+      {
+        "type": "paragraph",
+        "text": "In searching and in asking around. Anyone who wants to know something searches folders, asks in the chat and waits for the colleague who knows. When she retires or changes jobs, part of the knowledge goes with her."
+      },
+      {
+        "type": "heading",
+        "text": "How a knowledge base is built"
+      },
+      {
+        "type": "step",
+        "text": "Collect sources",
+        "body": "You decide which folders, mailboxes or systems are included and which are not."
+      },
+      {
+        "type": "step",
+        "text": "Prepare them",
+        "body": "The documents are read and stored so that questions can refer to them."
+      },
+      {
+        "type": "step",
+        "text": "Set up permissions",
+        "body": "Who may read which sources is set in advance."
+      },
+      {
+        "type": "step",
+        "text": "Test",
+        "body": "Everyday questions are asked and the answers compared with the documents."
+      },
+      {
+        "type": "step",
+        "text": "Maintain",
+        "body": "New documents are added, outdated ones are marked or removed."
+      },
+      {
+        "type": "heading",
+        "text": "Answers with a source"
+      },
+      {
+        "type": "paragraph",
+        "text": "An answer without a source cannot be checked. That is why the system says which document it comes from, and says so when it finds no answer. The method behind it is called retrieval-augmented generation and is explained in the glossary."
+      },
+      {
+        "type": "heading",
+        "text": "What stays with people"
+      },
+      {
+        "type": "paragraph",
+        "text": "Responsibility for the content. The system finds and summarises, it does not check whether an old manual is still right. Who maintains a document has to be set."
+      },
+      {
+        "type": "heading",
+        "text": "Prerequisites"
+      },
+      {
+        "type": "paragraph",
+        "text": "Documents in a readable form and someone who decides what belongs in. A mess in the folders does not turn into a good knowledge base by itself."
+      },
+      {
+        "type": "heading",
+        "text": "Where to start"
+      },
+      {
+        "type": "paragraph",
+        "text": "With one area where a lot is asked, such as operating manuals or internal processes. One measure: how many questions are answered without a follow-up."
+      },
+      {
+        "type": "link",
+        "text": "What AI automation can take over",
+        "href": "/leistungen"
+      },
+      {
+        "type": "link",
+        "text": "AI potential analysis: finding the right first use case",
+        "href": "/leistungen/ki-potenzialanalyse"
+      },
+      {
+        "type": "link",
+        "text": "Further reading: sources and RAG explained",
+        "href": "/wissen/ki-quellen-rag"
+      },
+      {
+        "type": "link",
+        "text": "Further reading: an AI assistant for operating manuals with source references",
+        "href": "/blog/ki-assistent-betriebsanleitung-quellenangabe"
+      },
+      {
+        "type": "heading",
+        "text": "Frequently asked questions"
+      },
+      {
+        "type": "faq",
+        "text": "Does all knowledge have to be written down first?",
+        "answer": "No. It starts with what already exists as documents, emails or manuals. Gaps show up later and can be filled on purpose."
+      },
+      {
+        "type": "faq",
+        "text": "Does our data stay with us?",
+        "answer": "Where data is processed and who has access is decided in advance."
+      },
+      {
+        "type": "faq",
+        "text": "What if documents contradict each other?",
+        "answer": "The system can show both. A person decides which applies, and the other is corrected."
+      },
+      {
+        "type": "faq",
+        "text": "Who may ask what?",
+        "answer": "You set that through permissions, for example per role or team."
+      }
+    ]
+  },
+  {
+    "slug": "lead-qualifizierung-automatisieren",
+    "title": "Automating lead qualification: calling the right contacts first",
+    "seoTitle": "Automate lead qualification with AI – Venture Labs",
+    "seoDescription": "Automate lead qualification: how new contacts are pre-sorted and summarised so your team calls the right ones first. You decide the criteria.",
+    "excerpt": "How new contacts from different sources are pre-sorted and briefly summarised, so it is clear whom to call first.",
+    "topicSlug": "ai-automation",
+    "topic": "AI Automation",
+    "readTime": "5 min read",
+    "featured": false,
+    "publishedDate": "December 14, 2026",
+    "author": "VentureLabs Team",
+    "image": "/uploads/blog/lead-qualifizierung-automatisieren.svg",
+    "imageAlt": "Minimal graphic: a funnel filtering dots",
+    "draft": false,
+    "kind": "blog",
+    "plannedUrl": "/en/blog/lead-qualifizierung-automatisieren/",
+    "week": "Runde 2",
+    "keyword": "lead qualification",
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "New contacts come from everywhere: form, email, trade fair, phone. In lead qualification they are pre-sorted and briefly summarised, so it is clear who gets called first. You set the criteria, your team has the conversation."
+      },
+      {
+        "type": "heading",
+        "text": "Where the time goes today"
+      },
+      {
+        "type": "paragraph",
+        "text": "In reviewing. Someone looks at every contact, searches for the company online, checks whether it is already in the CRM and decides by feel. Good contacts wait while unsuitable ones cost time."
+      },
+      {
+        "type": "heading",
+        "text": "How a contact moves afterwards"
+      },
+      {
+        "type": "step",
+        "text": "Bring together",
+        "body": "Contacts from forms, email and other sources arrive in one place. Duplicates are recognised."
+      },
+      {
+        "type": "step",
+        "text": "Enrich",
+        "body": "The system adds publicly available details about the company, as far as you want that, and briefly summarises what it is about."
+      },
+      {
+        "type": "step",
+        "text": "Rate",
+        "body": "By your criteria, such as industry, size, request and region, a rating with reasons is produced."
+      },
+      {
+        "type": "step",
+        "text": "Present",
+        "body": "Your team sees the suitable ones first, with a summary and a suggested next step."
+      },
+      {
+        "type": "heading",
+        "text": "What stays with people"
+      },
+      {
+        "type": "paragraph",
+        "text": "The conversation and the decision on whom to pursue seriously. A rating is a hint. Anyone who looks unsuitable is not deleted but lands visibly in another list."
+      },
+      {
+        "type": "heading",
+        "text": "What to clear up front"
+      },
+      {
+        "type": "paragraph",
+        "text": "Contact details are personal data. Which sources are used, what is stored and how people are informed is settled with data protection before the system enriches any data."
+      },
+      {
+        "type": "heading",
+        "text": "Prerequisites"
+      },
+      {
+        "type": "paragraph",
+        "text": "Criteria that can be written down. If you cannot say what makes a good contact, you cannot teach it to a system either. Examples from past orders help."
+      },
+      {
+        "type": "heading",
+        "text": "Where to start"
+      },
+      {
+        "type": "paragraph",
+        "text": "With one source, such as the contact form. One measure: how quickly a suitable contact gets to a first conversation."
+      },
+      {
+        "type": "link",
+        "text": "What AI automation can take over",
+        "href": "/leistungen"
+      },
+      {
+        "type": "link",
+        "text": "AI potential analysis: finding the right first use case",
+        "href": "/leistungen/ki-potenzialanalyse"
+      },
+      {
+        "type": "link",
+        "text": "Further reading: automating quote creation",
+        "href": "/blog/angebotserstellung-automatisieren"
+      },
+      {
+        "type": "link",
+        "text": "Further reading: appointments from emails",
+        "href": "/blog/terminvereinbarung-per-mail-automatisieren"
+      },
+      {
+        "type": "heading",
+        "text": "Frequently asked questions"
+      },
+      {
+        "type": "faq",
+        "text": "Does the system decide whom we call?",
+        "answer": "It suggests an order and gives reasons. Your team decides."
+      },
+      {
+        "type": "faq",
+        "text": "Which criteria make sense?",
+        "answer": "Those that really separate good orders from bad ones at your company. They are derived together from past cases and can be changed later."
+      },
+      {
+        "type": "faq",
+        "text": "Can we keep using our existing CRM?",
+        "answer": "Yes, as long as it can be connected. The rating can appear where your team already works."
+      },
+      {
+        "type": "faq",
+        "text": "Is the rating fair?",
+        "answer": "It is only as good as the criteria. That is why they are visible, and every rating gives its reasons."
+      }
+    ]
+  },
+  {
+    "slug": "warum-ki-projekte-im-mittelstand-scheitern",
+    "title": "Why AI projects in mid-sized companies fail, and how a check prevents it",
+    "seoTitle": "Why AI projects in mid-sized companies fail – Venture Labs",
+    "seoDescription": "Most AI projects fail not because of technology but because of selection, data and handover. Five reasons and how a check makes them visible beforehand.",
+    "excerpt": "Most AI projects fail not because of technology but because of selection, data and handover. Five reasons and how a check makes them visible beforehand.",
+    "topicSlug": "ai-automation",
+    "topic": "AI Automation",
+    "readTime": "6 min read",
+    "featured": false,
+    "publishedDate": "November 16, 2026",
+    "author": "VentureLabs Team",
+    "image": "/uploads/blog/warum-ki-projekte-im-mittelstand-scheitern.svg",
+    "imageAlt": "Minimal graphic: a rising line with a break",
+    "draft": false,
+    "kind": "",
+    "plannedUrl": "",
+    "week": "",
+    "keyword": "",
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "An AI project in a mid-sized company usually starts with enthusiasm and ends quietly: the prototype worked in the demo, nobody uses it in daily work, and at some point nobody asks about it any more. This rarely comes down to technology. In our work we keep seeing the same five reasons."
+      },
+      {
+        "type": "heading",
+        "text": "1. They started with the tool, not the problem"
+      },
+      {
+        "type": "paragraph",
+        "text": "«We need something with AI» is an assignment, but not a use case. Whoever starts with the tool looks for a problem that fits it afterwards. The reverse order works better: first write down which work step eats time or causes errors today, then check whether AI is the right means. Sometimes it isn't, and that is a good result too."
+      },
+      {
+        "type": "heading",
+        "text": "2. The first use case was too big"
+      },
+      {
+        "type": "paragraph",
+        "text": "A project that is meant to change the whole sales or administration department right away takes months before anyone sees anything. If visible benefit stays away, the mood tips. A well-defined process with clear inputs and outputs and manageable risk delivers a result within weeks, and the trust for the next step."
+      },
+      {
+        "type": "heading",
+        "text": "3. The data foundation wasn't checked"
+      },
+      {
+        "type": "paragraph",
+        "text": "An agent that is supposed to answer from scattered, outdated or non-digital documents can only be as good as those documents. Whoever notices this only during the project has spent budget on something that stands on shaky ground. That is why the question «Where is the data, and in what state?» belongs at the very beginning."
+      },
+      {
+        "type": "heading",
+        "text": "4. Nobody is responsible for operations"
+      },
+      {
+        "type": "paragraph",
+        "text": "We had a good concept. Nobody implemented it: we hear this sentence often. A living system has to be maintained: spot errors, adjust rules, make usage visible. If it isn't clear who does that, the solution quietly goes stale."
+      },
+      {
+        "type": "heading",
+        "text": "5. The team wasn't brought along"
+      },
+      {
+        "type": "paragraph",
+        "text": "A solution that isn't used in daily work is worthless, however well it is built. Whoever knows the workflow the solution changes should have a say from the start. That costs a little time at the beginning and saves introducing it against resistance at the end."
+      },
+      {
+        "type": "heading",
+        "text": "What a check makes visible beforehand"
+      },
+      {
+        "type": "paragraph",
+        "text": "This is exactly where the AI Pulse Check comes in. In 1 to 2 days we look at how work really gets done in the company: processes, data, tools and team. At the end there is no presentation but a sorted list of the use cases that pay off first, and an honest recommendation: implement, wait or leave it."
+      },
+      {
+        "type": "paragraph",
+        "text": "That turns «We should do something with AI» into a decision that can be justified before money flows."
+      },
+      {
+        "type": "link",
+        "text": "More on AI potential analysis and the readiness check",
+        "href": "/leistungen/ki-potenzialanalyse"
+      }
+    ]
+  },
+  {
+    "slug": "warum-mvps-floppen",
+    "title": "Why most MVPs fail – and how to do better",
+    "seoTitle": "Why most MVPs fail – and how to do better – Venture Labs",
+    "seoDescription": "An MVP isn't a half-finished product – it's a test. Here are the mistakes teams make most often, and how to learn more with less effort.",
+    "excerpt": "An MVP isn't a half-finished product – it's a test. Here are the mistakes teams make most often, and how to learn more with less effort.",
+    "topicSlug": "ai-products",
+    "topic": "AI Products",
+    "readTime": "6 min read",
+    "featured": true,
+    "publishedDate": "March 12, 2026",
+    "author": "VentureLabs Team",
+    "image": "/uploads/blog/warum-mvps-floppen.svg",
+    "imageAlt": "Minimal graphic: a small core inside a larger dashed shape",
+    "draft": false,
+    "kind": "",
+    "plannedUrl": "",
+    "week": "",
+    "keyword": "",
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "An MVP is supposed to test an assumption, not ship a half-finished product. Yet we see the same pattern in almost every project: too many features, too little focus, and a launch that surprises no one — because no one asked beforehand."
+      },
+      {
+        "type": "heading",
+        "text": "The misunderstanding: MVP as a smaller product"
+      },
+      {
+        "type": "paragraph",
+        "text": "Most teams treat an MVP as version 1.0 with fewer features. That's the first mistake. An MVP isn't a scaled-down product — it's an experiment with a clear hypothesis. The question isn't \"what can we ship by launch,\" it's \"what do we need to know before we keep building.\""
+      },
+      {
+        "type": "heading",
+        "text": "What an MVP is actually supposed to test"
+      },
+      {
+        "type": "paragraph",
+        "text": "A good MVP tests exactly one risky assumption — usually whether anyone would pay for a solution to the problem at all. Anything that doesn't directly answer that question is dead weight, including polish, onboarding flows, and admin dashboards, tempting as they are."
+      },
+      {
+        "type": "heading",
+        "text": "The three most common mistakes"
+      },
+      {
+        "type": "paragraph",
+        "text": "First: building too broad, out of fear of forgetting something. Second: building too long, because \"finished\" feels more important than \"learned.\" Third: building without users and only gathering real feedback after launch — by which point changes get expensive."
+      },
+      {
+        "type": "heading",
+        "text": "How we approach it at VentureLabs"
+      },
+      {
+        "type": "paragraph",
+        "text": "We start with one sentence: \"We believe X, because Y. We'll know when Z happens.\" From that we derive the smallest feature set that can make Z visible at all. That's usually far less than founders originally think they need — and that gap is the difference between an MVP that learns something and one that's just small."
+      }
+    ]
+  },
+  {
+    "slug": "ki-agenten-use-cases",
+    "title": "AI agents in everyday business: 5 use cases that actually work",
+    "seoTitle": "AI agents in everyday business: 5 use cases – Venture Labs",
+    "seoDescription": "From automated support workflows to internal knowledge assistants: five AI applications delivering real value today – no hype attached.",
+    "excerpt": "From automated support workflows to internal knowledge assistants: five AI applications delivering real value today – no hype attached.",
+    "topicSlug": "ai-automation",
+    "topic": "AI Automation",
+    "readTime": "8 min read",
+    "featured": true,
+    "publishedDate": "April 28, 2026",
+    "author": "VentureLabs Team",
+    "image": "/uploads/blog/ki-agenten-use-cases.svg",
+    "imageAlt": "Minimal graphic: five connected dots, one filled",
+    "draft": false,
+    "kind": "",
+    "plannedUrl": "",
+    "week": "",
+    "keyword": "",
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "AI agents are long past being chatbots with better marketing. Used well, they take over entire steps of a workflow — not just individual answers. Here are five applications already running reliably inside companies today."
+      },
+      {
+        "type": "heading",
+        "text": "Why the hype asks the wrong questions"
+      },
+      {
+        "type": "paragraph",
+        "text": "Most AI discourse focuses on models, not processes. The real question is which step in a workflow can be automated reliably enough that a mistake doesn't get expensive. That's exactly where sensible use splits from novelty."
+      },
+      {
+        "type": "heading",
+        "text": "Five use cases with real payoff"
+      },
+      {
+        "type": "paragraph",
+        "text": "Support agents that pre-qualify tickets and only escalate the genuinely hard cases. Internal knowledge assistants that pull answers out of scattered documents instantly. Agents that extract quotes and invoices from emails and write them into the ERP. Research agents that summarize competitive data in a structured way. And code-review agents that catch recurring mistakes before they reach production."
+      },
+      {
+        "type": "heading",
+        "text": "What these use cases have in common"
+      },
+      {
+        "type": "paragraph",
+        "text": "All five have a narrowly scoped task, a verifiable output, and a human who steps in when things get uncertain. None of them replaces an entire role — they remove routine work and free up time for the decisions that actually require judgment."
+      },
+      {
+        "type": "heading",
+        "text": "Where teams should start"
+      },
+      {
+        "type": "paragraph",
+        "text": "Not with the biggest problem, but with the most clearly bounded one. A process with clear inputs and outputs, a repeating pattern, and manageable risk delivers a result in weeks — and the confidence to take the next step."
+      }
+    ]
+  },
+  {
+    "slug": "wartungswissen-sichern",
+    "title": "Securing maintenance knowledge: what happens when the experienced technician leaves?",
+    "seoTitle": "Keep maintenance knowledge when experts leave – Venture Labs",
+    "seoDescription": "What happens to experience when the most experienced technician leaves? Where knowledge gets lost and three ways to capture it before it is missing.",
+    "excerpt": "What happens to experience when the most experienced maintenance technician leaves? Where knowledge gets lost and three ways to capture it before it is missing.",
+    "topicSlug": "ai-automation",
+    "topic": "AI Automation",
+    "readTime": "5 min read",
+    "featured": false,
+    "publishedDate": "November 23, 2026",
+    "author": "VentureLabs Team",
+    "image": "/uploads/blog/wartungswissen-sichern.svg",
+    "imageAlt": "Minimal graphic: a gear and a QR code",
+    "draft": false,
+    "kind": "",
+    "plannedUrl": "",
+    "week": "",
+    "keyword": "",
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "Every company with machines has someone who knows everything: why this machine runs differently in the cold, which screw is never tightened by the manual, where the spare-part supplier actually is. As long as this person is there, it hardly shows. When they leave, a piece of the business is suddenly missing."
+      },
+      {
+        "type": "heading",
+        "text": "Where knowledge gets lost in a company"
+      },
+      {
+        "type": "paragraph",
+        "text": "It is usually three places. First, in heads: experience that was never written down. Second, in folders: manuals and service reports that lie somewhere, but not where the technician is standing. Third, in emails and notes: hints about a single machine that nobody finds again."
+      },
+      {
+        "type": "heading",
+        "text": "Way 1: a logbook per machine"
+      },
+      {
+        "type": "paragraph",
+        "text": "Whoever fixes a fault or notices something unusual records it briefly, ideally right at the machine and without form-filling: a sentence, a photo or a dictation. The value comes from the fact that it is attached to this one machine and not to a general document."
+      },
+      {
+        "type": "heading",
+        "text": "Way 2: bind documents to the machine"
+      },
+      {
+        "type": "paragraph",
+        "text": "Manual, circuit diagram and service reports are only useful if they can be found where they are needed. A QR or NFC label on the machine that leads to its own page solves exactly that: the technician scans and has everything about this machine."
+      },
+      {
+        "type": "heading",
+        "text": "Way 3: an assistant that answers from these documents"
+      },
+      {
+        "type": "paragraph",
+        "text": "Once documents and logbook are collected in one place, an assistant can answer questions from them, with a source and with an honest note when it can't find something. It doesn't replace a technician, it saves the search. The prerequisite is that the knowledge was written down beforehand."
+      },
+      {
+        "type": "heading",
+        "text": "What to start with"
+      },
+      {
+        "type": "paragraph",
+        "text": "Not with all machines at once. A sensible start is one machine whose knowledge depends on a few people: its documents and the most important experience are collected in one place. What that would mean for a company's own machines, we are happy to discuss."
+      },
+      {
+        "type": "link",
+        "text": "How the digital machine file works",
+        "href": "/leistungen/digitale-maschinenakte"
+      }
+    ]
+  },
+  {
+    "slug": "design-systems-hebel",
+    "title": "Design systems: the underrated lever for faster growth",
+    "seoTitle": "Design systems: the underrated growth lever – Venture Labs",
+    "seoDescription": "A good design system doesn't just save time in design – it speeds up development too. Here's how to build one people actually use.",
+    "excerpt": "A good design system doesn't just save time in design – it speeds up development too. Here's how to build one people actually use.",
+    "topicSlug": "ai-experience",
+    "topic": "AI Experience",
+    "readTime": "5 min read",
+    "featured": false,
+    "publishedDate": "February 9, 2026",
+    "author": "VentureLabs Team",
+    "image": "/uploads/blog/design-systems-hebel.svg",
+    "imageAlt": "Minimal graphic: a grid of building blocks, one highlighted",
+    "draft": false,
+    "kind": "",
+    "plannedUrl": "",
+    "week": "",
+    "keyword": "",
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "A design system is often treated as the design team's job — a nice-to-have for consistency. But its biggest effect usually isn't visible in the design at all. It shows up in how fast a team can build anything in the first place."
+      },
+      {
+        "type": "heading",
+        "text": "More than a color palette"
+      },
+      {
+        "type": "paragraph",
+        "text": "A design system isn't a collection of colors and font sizes. It's a shared language between design and engineering — components built properly once, then reused everywhere, instead of being reinvented in every feature."
+      },
+      {
+        "type": "heading",
+        "text": "The effect on development speed"
+      },
+      {
+        "type": "paragraph",
+        "text": "Once buttons, forms, and layout building blocks exist as reusable components, the work shifts from \"how do I build this\" to \"where do I plug this in.\" Teams that do this consistently report shipping features in days instead of weeks — not because individual tasks get faster, but because a large share of the work simply stops being new."
+      },
+      {
+        "type": "heading",
+        "text": "Where design systems fail in practice"
+      },
+      {
+        "type": "paragraph",
+        "text": "Usually not on the technical side, but on maintenance. A system that stops evolving after the first release goes stale fast — and developers start building around it again. The second common failure: designing for an idealized state instead of the messy, real requirements that show up day to day."
+      },
+      {
+        "type": "heading",
+        "text": "How to build one people actually use"
+      },
+      {
+        "type": "paragraph",
+        "text": "Start small, with the components used most often, not a complete catalog. Build it together with the people who'll use it daily. And treat it as a product with its own owner, not a one-off project that's eventually done."
+      }
+    ]
+  },
+  {
+    "slug": "pitch-zu-produkt",
+    "title": "From pitch to product: how we build an MVP in 12 weeks",
+    "seoTitle": "From pitch to product: an MVP in 12 weeks – Venture Labs",
+    "seoDescription": "How we build an MVP in 12 weeks: a behind-the-scenes look at our company-building process – from first idea to first paying customer.",
+    "excerpt": "A behind-the-scenes look at our company-building process – from first idea to first paying customer.",
+    "topicSlug": "venture-building",
+    "topic": "Venture Building",
+    "readTime": "7 min read",
+    "featured": false,
+    "publishedDate": "January 15, 2026",
+    "author": "VentureLabs Team",
+    "image": "/uploads/blog/pitch-zu-produkt.svg",
+    "imageAlt": "Minimal graphic: a slide becomes an app",
+    "draft": false,
+    "kind": "",
+    "plannedUrl": "",
+    "week": "",
+    "keyword": "",
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "Twelve weeks sounds ambitious for a full product — and it is. But with the right process, it's achievable, plannable, and repeatable. A behind-the-scenes look at our company-building approach."
+      },
+      {
+        "type": "heading",
+        "text": "Weeks 1–2: Validation before code"
+      },
+      {
+        "type": "paragraph",
+        "text": "Before a single line of code gets written, we talk to potential customers. The goal isn't confirmation, it's contradiction — we want to learn as early as possible where the idea doesn't hold up. Only once a clear problem and a paying audience are visible do we move forward."
+      },
+      {
+        "type": "heading",
+        "text": "Weeks 3–8: Building with the core team"
+      },
+      {
+        "type": "paragraph",
+        "text": "A small, cross-functional team of product, design, and engineering builds the core of the solution — deliberately without anything that's \"important later too.\" Weekly reviews with real users make sure course corrections happen early, not at the end."
+      },
+      {
+        "type": "heading",
+        "text": "Weeks 9–12: The first paying customer"
+      },
+      {
+        "type": "paragraph",
+        "text": "This phase isn't about features anymore, it's about closing the first real deal. The product doesn't need to be complete — it needs to solve the one problem someone is willing to pay for. That first customer is the actual proof the idea holds up."
+      },
+      {
+        "type": "heading",
+        "text": "What makes this process plannable"
+      },
+      {
+        "type": "paragraph",
+        "text": "Clear decision points at the end of each phase, where we honestly ask: continue, adjust, or stop? That takes the randomness out of the process — turning \"let's build something\" into an approach that repeats, project after project."
+      }
+    ]
+  },
+  {
+    "slug": "no-code-vs-custom",
+    "title": "No-code vs. custom development: when each one pays off",
+    "seoTitle": "No-code vs. custom: when each one pays off – Venture Labs",
+    "seoDescription": "No-code tools keep getting more powerful – but they're not always the right choice. An honest breakdown of when no-code becomes a dead end.",
+    "excerpt": "No-code tools keep getting more powerful – but they're not always the right choice. An honest breakdown.",
+    "topicSlug": "ai-products",
+    "topic": "AI Products",
+    "readTime": "4 min read",
+    "featured": false,
+    "publishedDate": "June 3, 2026",
+    "author": "VentureLabs Team",
+    "image": "/uploads/blog/no-code-vs-custom.svg",
+    "imageAlt": "Minimal graphic: stacked blocks and code brackets",
+    "draft": false,
+    "kind": "",
+    "plannedUrl": "",
+    "week": "",
+    "keyword": "",
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "No-code tools are powerful enough today to build entire products — at least at first glance. The real question isn't whether no-code works, it's when it's the right choice and when it becomes a dead end."
+      },
+      {
+        "type": "heading",
+        "text": "What no-code is genuinely good at"
+      },
+      {
+        "type": "paragraph",
+        "text": "For internal tools, simple workflows, and early validation, no-code is unbeatably fast. A working prototype in days instead of weeks, without tying up developer resources — exactly what it was built for, and exactly where it plays to its strengths."
+      },
+      {
+        "type": "heading",
+        "text": "Where no-code hits its limits"
+      },
+      {
+        "type": "paragraph",
+        "text": "Once custom logic, heavy scale, or deep integrations enter the picture, things get tight. Many no-code platforms then demand workarounds that end up more complicated than custom code — just without the control custom code gives you."
+      },
+      {
+        "type": "heading",
+        "text": "The cost curve over time"
+      },
+      {
+        "type": "paragraph",
+        "text": "No-code is cheaper at the start; custom development usually is over time. License costs climb with user numbers, and workarounds pile up into technical debt that's more expensive to fix later than a clean build would have been from the start."
+      },
+      {
+        "type": "heading",
+        "text": "An honest way to decide"
+      },
+      {
+        "type": "paragraph",
+        "text": "Ask yourself whether you'll still want to be on the same platform in two years — and whether requirements will stay simple or get complex by then. For validation and internal tools: no-code. For anything that becomes the core product: invest in custom development early."
+      }
+    ]
+  },
+  {
+    "slug": "user-research-schnell",
+    "title": "Fast user research: 3 methods for tight timelines",
+    "seoTitle": "Fast user research: 3 methods that hold up – Venture Labs",
+    "seoDescription": "Even with little time and budget, you can gather solid user feedback. Three methods that hold up in practice, from guerrilla interviews to surveys.",
+    "excerpt": "Even with little time and budget, you can gather solid user feedback. Three methods that hold up in practice.",
+    "topicSlug": "ai-experience",
+    "topic": "AI Experience",
+    "readTime": "5 min read",
+    "featured": false,
+    "publishedDate": "June 22, 2026",
+    "author": "VentureLabs Team",
+    "image": "/uploads/blog/user-research-schnell.svg",
+    "imageAlt": "Minimal graphic: a magnifier over speech bubbles",
+    "draft": false,
+    "kind": "",
+    "plannedUrl": "",
+    "week": "",
+    "keyword": "",
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "\"We don't have time for that\" is the most common reason user research gets skipped. But solid feedback doesn't need weeks or a big budget — with the right methods, a few days are often enough."
+      },
+      {
+        "type": "heading",
+        "text": "Why \"no time\" isn't an excuse"
+      },
+      {
+        "type": "paragraph",
+        "text": "The biggest time sink in user research usually isn't running it, it's planning it. Teams that use fixed, repeatable formats can run research alongside development instead of gating it beforehand."
+      },
+      {
+        "type": "heading",
+        "text": "Method 1: Guerrilla interviews"
+      },
+      {
+        "type": "paragraph",
+        "text": "Five short conversations with real users — in a café, on-site with a customer, or over video call — often surface more insight than one big, carefully planned study. The only requirement is one clear question per conversation, not a full questionnaire."
+      },
+      {
+        "type": "heading",
+        "text": "Method 2: Fast, focused surveys"
+      },
+      {
+        "type": "paragraph",
+        "text": "One well-worded question to existing users beats any twenty-question survey. Response rates go up, analysis takes minutes instead of days, and the answers are more concrete."
+      },
+      {
+        "type": "heading",
+        "text": "Method 3: Five-second tests"
+      },
+      {
+        "type": "paragraph",
+        "text": "A screenshot, five seconds of viewing time, one question: \"what does this product do?\" This method shows in minutes whether a message lands — long before an elaborate usability test would even be scheduled."
+      }
+    ]
+  },
+  {
+    "slug": "playbook-rolle-oder-eigener-agent",
+    "title": "Playbook, role or custom AI agent: what pays off when?",
+    "seoTitle": "Playbook or AI agent: what pays off when? – Venture Labs",
+    "seoDescription": "Playbook, role, base agent or custom AI agent? What the terms mean, why rights beat a new start text, and how the decision falls.",
+    "excerpt": "Playbook, role, base agent, custom agent: what the terms mean, why rights beat a new start text, and how to tell what is actually needed.",
+    "topicSlug": "ai-automation",
+    "topic": "AI Automation",
+    "readTime": "9 min read",
+    "featured": false,
+    "publishedDate": "November 6, 2026",
+    "author": "VentureLabs Team",
+    "image": "/uploads/blog/playbook-rolle-oder-eigener-agent.svg",
+    "imageAlt": "Minimal graphic: an open playbook with a role dot",
+    "draft": false,
+    "kind": "",
+    "plannedUrl": "",
+    "week": "",
+    "keyword": "",
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "A playbook is a text that tells an AI agent how to proceed. A role is the starting configuration an agent begins with, and the playbook is its core. An own AI agent additionally has its own folders, tools, model and keys, and the system enforces those boundaries. The rule of thumb: a text asks, permissions enforce. A playbook is usually enough at the start; separation comes only when it starts to hurt."
+      },
+      {
+        "type": "heading",
+        "text": "Why this sorting is needed"
+      },
+      {
+        "type": "paragraph",
+        "text": "Two slogans circulate online: stop building many agents and build playbooks only, and the opposite. Both sound good, both are slogans rather than expertise."
+      },
+      {
+        "type": "paragraph",
+        "text": "Venture Labs runs its own cluster of AI agents for its own company and uses all three variants there: playbooks, roles and own agents. The sorting below comes from that operation, with examples from it."
+      },
+      {
+        "type": "heading",
+        "text": "The terms in one minute"
+      },
+      {
+        "type": "paragraph",
+        "text": "Playbook: a text that describes how to proceed in a given situation, with goal, steps, limits and the expected result. Guide, runbook or handbook are other names for the same thing. Technically the playbook reaches the agent as a system prompt, the text that precedes every question."
+      },
+      {
+        "type": "paragraph",
+        "text": "Role: the configuration an agent starts in. It includes the playbook, skills, the model and a ceiling for work steps or cost. People who say «role» often mean just a sentence at the start of the prompt; a properly built role is more. The persona, meaning tone and manner, is part of it."
+      },
+      {
+        "type": "paragraph",
+        "text": "Own agent: an agent in its own small world, with its own folder, tools, keys, model and a log. Here the system enforces the limits, not the text."
+      },
+      {
+        "type": "paragraph",
+        "text": "Then there are skills (packages of know-how an agent loads when needed) and sources (documents, a knowledge base, lists that say what applies). Both give an agent knowledge, but not permissions."
+      },
+      {
+        "type": "link",
+        "text": "The single terms in the glossary: AI playbook",
+        "href": "/wissen/ki-playbook"
+      },
+      {
+        "type": "link",
+        "text": "Role, persona and system prompt",
+        "href": "/wissen/rolle-system-prompt"
+      },
+      {
+        "type": "link",
+        "text": "What is an AI skill?",
+        "href": "/wissen/ki-skill"
+      },
+      {
+        "type": "heading",
+        "text": "The difference that decides everything"
+      },
+      {
+        "type": "paragraph",
+        "text": "A playbook is a request, not a lock. If it says «never write to the customer folder», an agent will follow that in most cases. Whether it can is decided by permissions. A role that consists only of text changes the instruction and nothing else. If the role also includes folders, tools, keys and locks that the system enforces, it is an own agent."
+      },
+      {
+        "type": "paragraph",
+        "text": "The text says what the agent should do. The permissions determine what it can do."
+      },
+      {
+        "type": "heading",
+        "text": "When a playbook or a role is enough"
+      },
+      {
+        "type": "paragraph",
+        "text": "When the agent has everything it needs and only know-how is missing: a procedure, a tone, a checklist, a format. And when a mistake is cheap and easy to reverse."
+      },
+      {
+        "type": "paragraph",
+        "text": "Two testers in the same project are an example. One checks interfaces and database, the other click paths and accessibility. Both need the same permissions: read folders, run tests, write a report. They only get different instructions and skills. A separate container or process would be extra effort for nothing."
+      },
+      {
+        "type": "paragraph",
+        "text": "An example of a good playbook from our own operation: on November 6, 2026 the role that coordinates development tasks received a procedure called «strike a part». It describes how a rejected part of a task disappears everywhere so that nothing keeps hanging on it. The trigger was that the same screens had been built twice. No new agent was needed."
+      },
+      {
+        "type": "paragraph",
+        "text": "A good playbook contains the goal in one sentence, the steps in the right order with decisions («if X, then Y»), the limits («what is never done?») and the format, ideally with a good and a bad example."
+      },
+      {
+        "type": "heading",
+        "text": "When an own AI agent makes sense: four questions"
+      },
+      {
+        "type": "paragraph",
+        "text": "One «yes» and separation usually pays off. Four times «no» and a playbook is enough."
+      },
+      {
+        "type": "paragraph",
+        "text": "First: does the task need other permissions, other tools or another folder, for example write access, an account or a customer folder? Second: can a mistake become expensive or leave the house, to a customer, a payment, a publication or a live system? Then a lock and a human approval are needed. Third: does the task need a different model because it must be cheaper, stronger or local so that data does not leave the house? Fourth: does the work run daily and need its own memory?"
+      },
+      {
+        "type": "paragraph",
+        "text": "If only the perspective changes with the same permissions, such as testing the backend or the frontend, writer or editor, a role is enough. If only knowledge or a procedure is missing, a playbook is enough, possibly with a source."
+      },
+      {
+        "type": "heading",
+        "text": "Why permissions beat a new starting prompt"
+      },
+      {
+        "type": "paragraph",
+        "text": "The convenient path: new task, new starting prompt, done. The agent then has everything the previous one had, plus a request. The better path is a start with adjusted permissions: only the permitted folder is visible, only the necessary tools are present, there is a separate key with its own budget. A «not possible» then appears in the log, and in the failure case the lock holds, whatever the agent understood."
+      },
+      {
+        "type": "paragraph",
+        "text": "A case from our own operation, from November 6, 2026: an agent that looks after customer installations was supposed to release a new version of the software and could not, because it simply had no «release version» tool. A sentence in the prompt such as «everything is allowed» would not have changed that. The solution was not a new sentence but the missing tool, with a log line for every release."
+      },
+      {
+        "type": "link",
+        "text": "Deeper: permissions instead of text, as its own article",
+        "href": "/wissen/rechte-statt-text"
+      },
+      {
+        "type": "heading",
+        "text": "What an own agent costs in extra effort"
+      },
+      {
+        "type": "paragraph",
+        "text": "This should not be glossed over. An own agent costs setup (permissions, keys, monitoring), handovers (what one knows must be passed to the other), operation (every agent can fail, age or cost money) and upkeep (a rule must reach every copy). In our own operation a long chain of many separate role sessions cost more than a single agent with its own folder. That is an experience, not a measurement against playbooks as a whole."
+      },
+      {
+        "type": "paragraph",
+        "text": "And a model switch can break an instruction. A reviewing agent once briefly ran on another model with the same instruction. The new model wrote the verdict with asterisks, the parser expected it without. An approval turned into «human needed» because of a one-line format difference. That is why every model switch is followed by tests with real cases."
+      },
+      {
+        "type": "heading",
+        "text": "The base agent: never start from zero"
+      },
+      {
+        "type": "paragraph",
+        "text": "Anyone who needs several similar agents does not write each one anew. A base agent, also called blueprint or template, is the finished shell: core code, locks, log, retries for short network errors, key handling, model choice from a catalog and a stop before anything that goes outside. On top comes only what makes the agent special: role, skills, folder, tools. When the base is improved, all benefit. The price: a bug in the base also hits all, so it is only changed with tests. It starts to pay off with the second similar agent."
+      },
+      {
+        "type": "link",
+        "text": "More on this: multi-agent system and base agent",
+        "href": "/wissen/multi-agent-system"
+      },
+      {
+        "type": "heading",
+        "text": "The basic rule: first ask what the worst case would be"
+      },
+      {
+        "type": "paragraph",
+        "text": "One question comes first: what is the worst that can happen? If it goes outside or gets expensive, a lock and approval are needed, so an own agent. If only the perspective changes, a role is enough. If only knowledge is missing, a playbook with a source is enough. If there are several similar agents, build on a blueprint instead of copying. And start small: playbook first, separate when it hurts. No dogma, always the smallest tool that is enough."
+      },
+      {
+        "type": "heading",
+        "text": "Frequently asked questions"
+      },
+      {
+        "type": "paragraph",
+        "text": "Is a playbook the same as a system prompt? Not quite. The system prompt is the way the playbook reaches the agent, namely the text that precedes every question at the start. The playbook is the content: goal, steps, limits, format."
+      },
+      {
+        "type": "paragraph",
+        "text": "Do small companies need their own AI agents at all? Usually not at the start. A good playbook with clear sources is enough for many tasks. As soon as something goes outside, such as a customer email, a payment or a publication, approvals are needed that no text can replace."
+      },
+      {
+        "type": "paragraph",
+        "text": "How can a company without an IT department find out which processes suit an agent? That is what the Pulse Check is for: together, it is looked at which processes suit an agent at all and what the worst case would be for each."
+      },
+      {
+        "type": "heading",
+        "text": "Further reading"
+      },
+      {
+        "type": "link",
+        "text": "What the difference between an AI agent and a chatbot looks like",
+        "href": "/wissen/ki-agent-oder-chatbot"
+      },
+      {
+        "type": "link",
+        "text": "AI agents for companies: use, control and cost",
+        "href": "/leistungen/ki-agenten-unternehmen"
+      },
+      {
+        "type": "link",
+        "text": "All terms in the knowledge area",
+        "href": "/wissen"
+      },
+      {
+        "type": "link",
+        "text": "Use the Pulse Check to clarify which processes need a playbook and which an own agent",
+        "href": "/leistungen/ki-potenzialanalyse"
       }
     ]
   }

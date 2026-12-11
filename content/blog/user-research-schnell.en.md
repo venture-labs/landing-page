@@ -3,7 +3,7 @@ slug: "user-research-schnell"
 language: "en"
 seoTitle: 'Fast user research: 3 methods that hold up – Venture Labs'
 seoDescription: 'Even with little time and budget, you can gather solid user feedback. Three methods that hold up in practice, from guerrilla interviews to surveys.'
-order: 6
+order: 206
 title: "Fast user research: 3 methods for tight timelines"
 excerpt: "Even with little time and budget, you can gather solid user feedback. Three methods that hold up in practice."
 topicSlug: "ai-experience"
@@ -12,6 +12,8 @@ readTime: "5 min read"
 featured: false
 publishedDate: "June 22, 2026"
 author: "VentureLabs Team"
+image: "/uploads/blog/user-research-schnell.svg"  # Grafik: Venture Labs, reduziert, Linien weiß auf dunkel
+imageAlt: "Minimal graphic: a magnifier over speech bubbles"
 content:
   - type: "paragraph"
     text: "\"We don't have time for that\" is the most common reason user research gets skipped. But solid feedback doesn't need weeks or a big budget — with the right methods, a few days are often enough."

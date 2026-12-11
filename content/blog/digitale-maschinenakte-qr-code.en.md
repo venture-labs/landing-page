@@ -12,6 +12,8 @@ readTime: "6 min read"
 featured: false
 publishedDate: "December 21, 2026"  # prüfen: publication date is set by Christian at go-live; follows the SEO plan's weekly schedule
 author: "VentureLabs Team"
+image: "/uploads/blog/digitale-maschinenakte-qr-code.svg"  # Grafik: Venture Labs, reduziert, Linien weiß auf dunkel
+imageAlt: "Minimal graphic: a QR code and a machine file"
 draft: true
 kind: "blog"
 plannedUrl: "/en/blog/digitale-maschinenakte-qr-code/"

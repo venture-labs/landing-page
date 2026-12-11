@@ -92,6 +92,8 @@ link or the contact form itself):
 | `caseDetailCta` | `case-detail-cta` | `CaseDetail` hero's "jetzt anfragen" CTA | `src/app/pages/CaseDetail.tsx:62` |
 | `caseDetailBottomCta` | `case-detail-bottom-cta` | `CaseDetail`'s closing contact CTA | `src/app/pages/CaseDetail.tsx:285` |
 | `blogDetailCta` | `blog-detail-cta` | `BlogDetail`'s end-of-post CTA | `src/app/pages/BlogDetail.tsx:216` |
+| `blogDetailVideo` | `blog-detail-video` | the explainer video under every German blog article (`Video Played`/`Video 50`/`Video Completed`) | `src/app/components/ArticleExpertSection.tsx` |
+| `blogDetailPulse` | `blog-detail-pulse` | the Pulse Score part under every article | `src/app/components/ArticleExpertSection.tsx` |
 | `ueberUnsCta` | `ueber-uns-cta` | `UeberUns`'s closing CTA | `src/app/pages/UeberUns.tsx:277` |
 | `landingHeroCta` | `landing-hero-cta` | `SeoLanding` hero (SEO landing page under `/leistungen/<slug>`; fires `Call Link Clicked` / `book-call` when the page's CTA is a booking link, `Contact Sent` / `contact` when it goes to `/kontakt`) | `src/app/pages/SeoLanding.tsx` |
 | `landingBottomCta` | `landing-bottom-cta` | `SeoLanding` closing CTA block (same two kinds as the hero) | `src/app/pages/SeoLanding.tsx` |

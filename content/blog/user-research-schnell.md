@@ -3,7 +3,7 @@ slug: "user-research-schnell"
 language: "de"
 seoTitle: 'User Research auf die Schnelle: 3 Methoden – Venture Labs'
 seoDescription: 'Auch mit wenig Zeit und Budget lässt sich fundiertes Nutzerfeedback einholen. Drei Methoden, die sich in der Praxis bewährt haben.'
-order: 6
+order: 206
 title: "User Research auf die Schnelle: 3 Methoden für enge Timelines"
 excerpt: "Auch mit wenig Zeit und Budget lässt sich fundiertes Nutzerfeedback einholen. Drei Methoden, die sich in der Praxis bewährt haben."
 topicSlug: "ai-experience"
@@ -12,6 +12,8 @@ readTime: "5 Min. Lesezeit"
 featured: false
 publishedDate: "22. Juni 2026"
 author: "VentureLabs Team"
+image: "/uploads/blog/user-research-schnell.svg"  # Grafik: Venture Labs, reduziert, Linien weiß auf dunkel
+imageAlt: "Reduzierte Grafik: Lupe über Sprechblasen"
 content:
   - type: "paragraph"
     text: "„Dafür haben wir keine Zeit“ ist der häufigste Grund, warum User Research ausfällt. Dabei braucht fundiertes Feedback weder Wochen noch ein großes Budget – mit den richtigen Methoden reichen oft ein paar Tage."

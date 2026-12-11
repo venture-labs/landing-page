@@ -162,6 +162,7 @@
     "heroSubtitle": "Gedanken, Learnings und Einblicke aus unserer Arbeit mit digitalen Produkten, Teams und KI.",
     "featuredLabel": "Empfohlen",
     "readArticle": "Weiterlesen",
+    "moreArticles": "Weitere Blogartikel",
     "backToOverview": "Zurück zur Übersicht",
     "notFound": "Beitrag nicht gefunden.",
     "publishedLabel": "Veröffentlicht",
@@ -169,7 +170,42 @@
     "readTimeLabel": "Lesezeit",
     "tableOfContents": "Inhaltsverzeichnis",
     "ctaText": "Fragen zum Thema? Wir sprechen gerne direkt.",
-    "ctaButton": "Kontakt aufnehmen"
+    "ctaButton": "Kontakt aufnehmen",
+    "expert": {
+      "eyebrow": "AI-Automation",
+      "heading": "Das machen wir: AI-Automation für den Mittelstand",
+      "body": "Venture Labs ist auf AI-Automation spezialisiert. Wir bauen individuelle KI-Tools für Abläufe wie diesen. Sie laufen dort, wo dein Team ohnehin arbeitet, und Menschen geben frei, wo es darauf ankommt.",
+      "steps": {
+        "check": {
+          "title": "Check",
+          "text": "Wir finden heraus, welcher Ablauf sich bei dir zuerst lohnt."
+        },
+        "build": {
+          "title": "Build",
+          "text": "Wir bauen das Tool für deinen Ablauf, nichts von der Stange."
+        },
+        "care": {
+          "title": "Care",
+          "text": "Wir betreuen es im Betrieb und verbessern es mit dem Alltag."
+        }
+      },
+      "link": "Mehr zu AI-Automation bei Venture Labs"
+    },
+    "pulse": {
+      "heading": "Wo steht dein Unternehmen bei KI?",
+      "body": "Der Pulse Score ist kostenlos: zehn Fragen, sofort ein Ergebnis. Er zeigt dir, wo du stehst und welcher Ablauf sich als Erstes anbietet."
+    },
+    "intro": {
+      "label": "Wer wir sind",
+      "text": "Venture Labs ist ein Team für AI-Automation im Mittelstand. Wir bauen individuelle KI-Tools für Abläufe wie diesen: Wir finden heraus, was sich bei dir zuerst lohnt, bauen es passend zu deinem Ablauf und betreuen es im Betrieb.",
+      "linkVideo": "So arbeiten wir: Christian erklärt es im Video weiter unten",
+      "linkSection": "So arbeiten wir"
+    },
+    "homeTeaser": {
+      "eyebrow": "Aus dem Blog",
+      "heading": "So lassen sich Abläufe automatisieren.",
+      "all": "Alle Artikel"
+    }
   },
   "kontakt": {
     "heroTitle": "Was ist dein Anliegen?",

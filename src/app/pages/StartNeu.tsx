@@ -24,7 +24,6 @@ import {
   MessagesSquare,
   RotateCw,
   ScanLine,
-  Sparkles,
   Target,
   UserPlus,
   X,
@@ -36,7 +35,8 @@ import { Footer } from "@/app/components/Footer";
 import { PulseJourney } from "@/app/components/PulseJourney";
 import { PulseCheckModal } from "@/app/components/PulseCheckModal";
 import { CtaButton } from "@/app/components/ui/CtaButton";
-import { useCasesData, useSiteData } from "@/data/content";
+import { BlogTeaser } from "@/app/components/BlogTeaser";
+import { useBlogData, useBlogPreviewExtras, useCasesData, useSiteData } from "@/data/content";
 import { useLocale } from "@/app/locale";
 import { BOOKING_URL } from "@/app/links";
 import { CTAS, EVENTS, PLACEMENTS, trackEvent } from "@/app/analytics";
@@ -142,72 +142,84 @@ const COPY_DE = {
         benefit: "Foto rein, Beleg landet richtig abgelegt in der Buchhaltung.",
         pain: "Du verbringst viel Zeit mit dem Scannen und Ablegen von Belegen.",
         build: "Wir bauen dir ein vollautomatisiertes System: Der Beleg kommt per Foto oder Mail rein, wird erkannt, geprüft und abgelegt. Mit Freigaben und Rechten, wer was sehen und bestätigen darf.",
+        article: "belege-scannen-digitalisieren",
       },
       {
         name: "Eingangsrechnungen prüfen",
         benefit: "Mit der Bestellung abgeglichen, Abweichungen markiert.",
         pain: "Jede Rechnung wird von Hand mit der Bestellung verglichen, und Abweichungen fallen erst spät auf.",
         build: "Das System gleicht Rechnung und Bestellung ab, markiert Abweichungen und legt sie deinem Team zur Freigabe vor. Nichts wird stillschweigend durchgewunken.",
+        article: "eingangsrechnungen-pruefen-bestellung-abgleich",
       },
       {
         name: "Zeiterfassung",
         benefit: "Stunden per Chat oder Sprachnachricht, direkt dem Projekt zugeordnet.",
         pain: "Stunden werden am Freitag aus dem Gedächtnis nachgetragen.",
         build: "Dein Team meldet Zeiten per Chat oder Sprachnachricht, das System ordnet sie dem richtigen Projekt zu und fragt nach, wenn etwas unklar ist. Ausgewertet wird nach deinen Regeln.",
+        article: "zeiterfassung-handwerk-per-chat",
       },
       {
         name: "Urlaubsanträge",
         benefit: "Beantragt, geprüft, im Kalender. Ohne Formular-Pingpong.",
         pain: "Urlaubsanträge kommen per Mail, Zettel oder Chat und müssen von Hand in den Kalender.",
         build: "Antrag stellen, Vertretung und Fristen prüfen, Freigabe durch die richtige Person, Eintrag im Kalender. Rechte und Regeln so, wie sie bei euch gelten.",
+        article: "urlaubsantrag-digitalisieren",
       },
       {
         name: "Kundenkommunikation",
         benefit: "Anfragen sortiert, Antwort vorbereitet, dein Team gibt frei.",
         pain: "Anfragen stapeln sich im Postfach, und immer dieselben Antworten werden neu geschrieben.",
         build: "Das System sortiert Anfragen und bereitet eine Antwort in deinem Ton vor. Gesendet wird erst, wenn ein Mensch zustimmt.",
+        article: "ki-im-kundenservice-mittelstand",
       },
       {
         name: "Angebote",
         benefit: "Aus der Anfrage wird ein fertiger Angebotsentwurf.",
         pain: "Aus jeder Anfrage ein Angebot zu bauen, kostet jedes Mal Zeit.",
         build: "Produkt und Menge werden aus der Anfrage gelesen, der Entwurf entsteht in deinem CRM oder deiner Vorlage. Du prüfst und gibst frei.",
+        article: "angebotserstellung-automatisieren",
       },
       {
         name: "Mahnwesen",
         benefit: "Überfälliges erkannt, Erinnerung vorbereitet.",
         pain: "Überfällige Rechnungen fallen erst auf, wenn es schon lange her ist.",
         build: "Das System erkennt Überfälliges und bereitet die Erinnerung vor, dein Team bestätigt nur noch. Stufen und Ton legst du fest.",
+        article: "mahnwesen-automatisieren",
       },
       {
         name: "Postfach sortieren",
         benefit: "Jede Mail landet beim richtigen Team.",
         pain: "Im gemeinsamen Postfach weiß keiner, wer sich um welche Mail kümmert.",
         build: "Jede Mail wird erkannt und dem richtigen Team oder der richtigen Person zugeordnet, mit Hinweis auf die Dringlichkeit. Zuständigkeiten richten wir nach deinem Ablauf ein.",
+        article: "gemeinsames-postfach-sortieren",
       },
       {
         name: "Termine",
         benefit: "Terminwünsche aus Mails direkt im Kalender.",
         pain: "Terminwünsche stehen in Mails, und jemand tippt sie von Hand in den Kalender.",
         build: "Das System liest den Wunsch, schlägt freie Zeiten vor und trägt den Termin nach Bestätigung ein.",
+        article: "terminvereinbarung-per-mail-automatisieren",
       },
       {
         name: "Onboarding",
         benefit: "Neue im Team finden Antworten, ohne lange zu suchen.",
         pain: "Neue Kolleginnen und Kollegen suchen in Ordnern und fragen immer dasselbe.",
         build: "Eine geführte Einarbeitung mit Checkliste und einem Assistenten, der Fragen aus eurem Wissen beantwortet. Zugriff nur auf das, was die Rolle sehen darf.",
+        article: "digitales-onboarding-neue-mitarbeitende",
       },
       {
         name: "Wissensdatenbank",
         benefit: "Euer Wissen aus Ordnern und Mails, per Frage durchsuchbar.",
         pain: "Das Wissen liegt in Ordnern, Mails und Köpfen.",
         build: "Dein Wissen wird durchsuchbar, Fragen werden mit Quellenangabe beantwortet. Wer was lesen darf, legst du über Rechte fest.",
+        article: "wissensdatenbank-aufbauen",
       },
       {
         name: "Lead-Qualifizierung",
         benefit: "Neue Kontakte vorsortiert, die passenden zuerst.",
         pain: "Neue Kontakte kommen von überall, und keiner weiß, wen man zuerst anruft.",
         build: "Kontakte werden vorsortiert, die passenden zuerst, mit kurzer Zusammenfassung. Die Kriterien bestimmst du.",
+        article: "lead-qualifizierung-automatisieren",
       },
     ],
     more: "Dein Ablauf fehlt? Den bauen wir auch.",
@@ -217,8 +229,8 @@ const COPY_DE = {
       label: "Beispiel",
       before: "Heute",
       after: "Mit Venture Labs",
-      individual: "Immer individuell auf deinen Arbeitsablauf eingerichtet.",
       cta: "Deinen Ablauf besprechen",
+      article: "Mehr dazu im Blogartikel",
       close: "Schließen",
     },
   },
@@ -285,72 +297,84 @@ const COPY_EN: Copy = {
         benefit: "Snap a photo, the receipt is filed in the right place in your books.",
         pain: "You spend a lot of time scanning and filing receipts.",
         build: "We build you a fully automated system: the receipt arrives by photo or email, is recognised, checked and filed. With approvals and permissions for who may see and confirm what.",
+        article: "belege-scannen-digitalisieren",
       },
       {
         name: "Check incoming invoices",
         benefit: "Matched against the order, deviations flagged.",
         pain: "Every invoice is compared with the order by hand, and deviations show up late.",
         build: "The system matches invoice and order, flags deviations and puts them in front of your team for approval. Nothing is waved through silently.",
+        article: "eingangsrechnungen-pruefen-bestellung-abgleich",
       },
       {
         name: "Time tracking",
         benefit: "Hours by chat or voice message, assigned straight to the project.",
         pain: "Hours are filled in from memory on Friday.",
         build: "Your team reports time by chat or voice message, the system assigns it to the right project and asks when something is unclear. Reports follow your rules.",
+        article: "zeiterfassung-handwerk-per-chat",
       },
       {
         name: "Leave requests",
         benefit: "Requested, checked, in the calendar. No form ping-pong.",
         pain: "Leave requests arrive by email, note or chat and have to be entered into the calendar by hand.",
         build: "Submit the request, check cover and deadlines, approval by the right person, entry in the calendar. Permissions and rules as they apply at your company.",
+        article: "urlaubsantrag-digitalisieren",
       },
       {
         name: "Customer communication",
         benefit: "Requests sorted, reply drafted, your team approves.",
         pain: "Requests pile up in the inbox, and the same answers are written again and again.",
         build: "The system sorts requests and drafts a reply in your tone. Nothing is sent until a person agrees.",
+        article: "ki-im-kundenservice-mittelstand",
       },
       {
         name: "Quotes",
         benefit: "A customer request turns into a finished quote draft.",
         pain: "Turning every request into a quote costs time, every time.",
         build: "Product and quantity are read from the request, the draft is created in your CRM or template. You review and approve.",
+        article: "angebotserstellung-automatisieren",
       },
       {
         name: "Payment reminders",
         benefit: "Overdue invoices spotted, reminder prepared.",
         pain: "Overdue invoices are only noticed long after the due date.",
         build: "The system spots overdue invoices and prepares the reminder, your team only confirms. You set the stages and the tone.",
+        article: "mahnwesen-automatisieren",
       },
       {
         name: "Inbox triage",
         benefit: "Every email lands with the right team.",
         pain: "In the shared inbox nobody knows who is looking after which email.",
         build: "Every email is recognised and assigned to the right team or person, with a note on urgency. We set up responsibilities to match your process.",
+        article: "gemeinsames-postfach-sortieren",
       },
       {
         name: "Appointments",
         benefit: "Meeting requests from emails go straight into the calendar.",
         pain: "Meeting requests sit in emails, and someone types them into the calendar by hand.",
         build: "The system reads the request, suggests free slots and enters the appointment once it is confirmed.",
+        article: "terminvereinbarung-per-mail-automatisieren",
       },
       {
         name: "Onboarding",
         benefit: "New colleagues find answers without a long search.",
         pain: "New colleagues search through folders and keep asking the same questions.",
         build: "Guided onboarding with a checklist and an assistant that answers questions from your own knowledge. Access only to what the role may see.",
+        article: "digitales-onboarding-neue-mitarbeitende",
       },
       {
         name: "Knowledge base",
         benefit: "Your knowledge from folders and emails, searchable by question.",
         pain: "Knowledge lives in folders, emails and people's heads.",
         build: "Your knowledge becomes searchable, answers come with their source. Who may read what is set through permissions.",
+        article: "wissensdatenbank-aufbauen",
       },
       {
         name: "Lead qualification",
         benefit: "New contacts pre-sorted, the best fits first.",
         pain: "New contacts arrive from everywhere, and nobody knows who to call first.",
         build: "Contacts are pre-sorted, the best fits first, with a short summary. You decide the criteria.",
+        article: "lead-qualifizierung-automatisieren",
       },
     ],
     more: "Your process is missing? We build that too.",
@@ -360,8 +384,8 @@ const COPY_EN: Copy = {
       label: "Example",
       before: "Today",
       after: "With Venture Labs",
-      individual: "Always set up around your own way of working.",
       cta: "Talk through your process",
+      article: "Read more in the blog article",
       close: "Close",
     },
   },
@@ -965,6 +989,11 @@ function ToolCardOverlay({
   onClose: () => void;
 }) {
   const COPY = useCopy();
+  const { localizedPath } = useLocale();
+  // Link the article only once it exists: drafts are absent from the published list, so no dead link on live.
+  const posts = useBlogData();
+  const previewPosts = useBlogPreviewExtras();
+  const articleExists = !!item && [...posts, ...previewPosts].some((p) => p.slug === item.article);
   const closeRef = useRef<HTMLButtonElement>(null);
   const dialogRef = useRef<HTMLDivElement>(null);
 
@@ -1108,25 +1137,29 @@ function ToolCardOverlay({
                   </div>
                 </div>
 
-                <p
-                  className="flex items-start gap-2.5 rounded-2xl px-4 py-3 font-bold leading-snug text-white"
-                  style={{ backgroundColor: `${accent}1f`, fontSize: "var(--text-small)" }}
-                >
-                  <Sparkles size={18} className="mt-0.5 shrink-0" style={{ color: accent }} />
-                  {COPY.tools.card.individual}
-                </p>
-
-                <a
-                  href={BOOKING_URL}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  onClick={() => trackEvent(EVENTS.callLinkClicked, PLACEMENTS.startNeuToolCard, CTAS.bookCall)}
-                  className="inline-flex items-center justify-center gap-2 self-start rounded-lg px-6 py-3 font-bold text-white transition-all hover:scale-[1.02]"
-                  style={{ backgroundColor: PURPLE, fontSize: "var(--text-body)" }}
-                >
-                  {COPY.tools.card.cta}
-                  <ArrowRight size={16} />
-                </a>
+                <div className="flex flex-wrap items-center gap-x-6 gap-y-3">
+                  <a
+                    href={BOOKING_URL}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    onClick={() => trackEvent(EVENTS.callLinkClicked, PLACEMENTS.startNeuToolCard, CTAS.bookCall)}
+                    className="inline-flex items-center justify-center gap-2 self-start rounded-lg px-6 py-3 font-bold transition-all hover:scale-[1.02]"
+                    style={{ backgroundColor: accent, color: accent === AMBER ? "#14131c" : "#fff", fontSize: "var(--text-body)" }}
+                  >
+                    {COPY.tools.card.cta}
+                    <ArrowRight size={16} />
+                  </a>
+                  {articleExists && item && (
+                    <Link
+                      to={localizedPath(`/blog/${item.article}`)}
+                      className="inline-flex items-center gap-1.5 font-bold text-white/85 underline decoration-white/30 underline-offset-4 transition-colors hover:text-white hover:decoration-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
+                      style={{ fontSize: "var(--text-body)" }}
+                    >
+                      {COPY.tools.card.article}
+                      <ArrowUpRight size={16} />
+                    </Link>
+                  )}
+                </div>
               </div>
             </motion.div>
           </div>
@@ -1414,6 +1447,7 @@ export function StartNeu() {
       <Benefits />
       <PulseJourney compact mode="auto" />
       <CaseStrip />
+      <BlogTeaser />
       <PulseFinal onQuiz={openFinalQuiz} />
       <Outro />
       <Footer />

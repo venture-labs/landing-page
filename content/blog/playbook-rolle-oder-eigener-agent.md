@@ -3,7 +3,7 @@ slug: "playbook-rolle-oder-eigener-agent"
 language: "de"
 seoTitle: 'Playbook oder KI-Agent: Was lohnt wann? – Venture Labs'
 seoDescription: 'Playbook, Rolle, Basis-Agent oder eigener KI-Agent? Was die Begriffe bedeuten, warum Rechte mehr taugen als ein neuer Starttext und wie die Entscheidung fällt.'
-order: 7
+order: 207
 title: "Playbook, Rolle oder eigener KI-Agent: Was lohnt wann?"
 excerpt: "Playbook, Rolle, Basis-Agent, eigener Agent: Was die Begriffe bedeuten, warum Rechte mehr taugen als ein neuer Starttext und woran sich zeigt, was wirklich nötig ist."
 topicSlug: "ai-automation"
@@ -12,6 +12,8 @@ readTime: "9 Min. Lesezeit"
 featured: false
 publishedDate: "6. November 2026"
 author: "VentureLabs Team"
+image: "/uploads/blog/playbook-rolle-oder-eigener-agent.svg"  # Grafik: Venture Labs, reduziert, Linien weiß auf dunkel
+imageAlt: "Reduzierte Grafik: aufgeschlagenes Playbook mit Rollenpunkt"
 content:
   - type: "paragraph"
     text: "Ein Playbook ist ein Text, der einem KI-Agenten sagt, wie er vorgehen soll. Eine Rolle ist die Startkonfiguration, mit der ein Agent loslegt; das Playbook bildet deren Kern. Ein eigener KI-Agent hat zusätzlich eigene Ordner, Werkzeuge, ein eigenes Modell und eigene Schlüssel, und das System erzwingt diese Grenzen. Die Faustregel dazu: Text bittet, Rechte erzwingen. Am Anfang genügt meist das Playbook; getrennt wird erst, wenn es wehtut."

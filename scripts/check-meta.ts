@@ -423,7 +423,12 @@ export function runChecks(distDir: string, env: NodeJS.ProcessEnv = process.env)
       if (htmlLang !== lang) fail(p, "<html lang>", `expected "${lang}", got "${htmlLang}"`);
       eq("meta[property=og:locale]", one(h.props.get("og:locale")), lang === "de" ? "de_DE" : "en_US");
       eq("meta[property=og:locale:alternate]", one(h.props.get("og:locale:alternate")), lang === "de" ? "en_US" : "de_DE");
-      eq("meta[property=og:type]", one(h.props.get("og:type")), "website");
+      const isArticle = /^\/(de|en)\/(blog|wissen)\/[^/]+\/?$/.test(p);
+      eq("meta[property=og:type]", one(h.props.get("og:type")), isArticle ? "article" : "website");
+      if (isArticle) {
+        const published = one(h.props.get("article:published_time"));
+        if (!/^\d{4}-\d{2}-\d{2}$/.test(published ?? "")) fail(p, "meta[property=article:published_time]", `expected YYYY-MM-DD, got ${JSON.stringify(published)}`);
+      }
       eq("meta[property=og:site_name]", one(h.props.get("og:site_name")), BRAND);
       eq("meta[name=robots]", one(h.names.get("robots")), isDraftRoute(p) ? ROBOTS_DRAFT : ROBOTS);
       eq("meta[name=theme-color]", one(h.names.get("theme-color")), THEME_COLOR);
@@ -652,6 +657,15 @@ export function runChecks(distDir: string, env: NodeJS.ProcessEnv = process.env)
       const crumbs = ofType("BreadcrumbList");
       if (crumbs.length !== 1) fail(path, tag, `${crumbs.length} BreadcrumbList nodes, expected 1`);
       if (ofType("Organization").length + ofType("WebSite").length !== 0) fail(path, tag, "only home routes carry Organization/WebSite");
+      if (/^\/(de|en)\/blog\/[^/]+\/?$/.test(path)) {
+        const post = ofType("BlogPosting")[0] ?? ofType("Article")[0];
+        if (!post) fail(path, tag, "an article route needs a BlogPosting node");
+        else {
+          if (!/^\d{4}-\d{2}-\d{2}$/.test(post.datePublished ?? "")) fail(path, tag, `BlogPosting.datePublished is ${JSON.stringify(post.datePublished)}`);
+          if (post.url !== canonical) fail(path, tag, "BlogPosting.url differs from the canonical URL");
+          if (typeof post.headline !== "string" || post.headline.trim() === "") fail(path, tag, "BlogPosting has no headline");
+        }
+      }
       const items: any[] = Array.isArray(crumbs[0]?.itemListElement) ? crumbs[0].itemListElement : [];
       if (crumbs[0] && items.length < 2) fail(path, tag, "BreadcrumbList has fewer than 2 items");
       items.forEach((it, i) => {

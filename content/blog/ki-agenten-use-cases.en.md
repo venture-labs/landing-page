@@ -3,7 +3,7 @@ slug: "ki-agenten-use-cases"
 language: "en"
 seoTitle: 'AI agents in everyday business: 5 use cases – Venture Labs'
 seoDescription: 'From automated support workflows to internal knowledge assistants: five AI applications delivering real value today – no hype attached.'
-order: 2
+order: 202
 title: "AI agents in everyday business: 5 use cases that actually work"
 excerpt: "From automated support workflows to internal knowledge assistants: five AI applications delivering real value today – no hype attached."
 topicSlug: "ai-automation"
@@ -12,6 +12,8 @@ readTime: "8 min read"
 featured: true
 publishedDate: "April 28, 2026"
 author: "VentureLabs Team"
+image: "/uploads/blog/ki-agenten-use-cases.svg"  # Grafik: Venture Labs, reduziert, Linien weiß auf dunkel
+imageAlt: "Minimal graphic: five connected dots, one filled"
 content:
   - type: "paragraph"
     text: "AI agents are long past being chatbots with better marketing. Used well, they take over entire steps of a workflow — not just individual answers. Here are five applications already running reliably inside companies today."

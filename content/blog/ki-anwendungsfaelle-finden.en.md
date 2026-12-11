@@ -12,6 +12,8 @@ readTime: "6 min read"
 featured: false
 publishedDate: "January 18, 2027"  # prüfen: Christian setzt das Datum beim Go-live; Plandatum laut SEO-Plan, Woche 10 · 18.01.
 author: "VentureLabs Team"
+image: "/uploads/blog/ki-anwendungsfaelle-finden.svg"  # Grafik: Venture Labs, reduziert, Linien weiß auf dunkel
+imageAlt: "Minimal graphic: a magnifier over a dot grid"
 draft: true
 kind: "blog"
 plannedUrl: "/en/blog/ki-anwendungsfaelle-finden/"

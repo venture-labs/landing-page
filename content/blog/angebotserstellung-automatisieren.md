@@ -12,9 +12,8 @@ readTime: "5 Min. Lesezeit"
 featured: false
 publishedDate: "14. Dezember 2026"  # prüfen: Veröffentlichungsdatum beim Go-live setzen
 author: "VentureLabs Team"
-image: "/uploads/blog/angebotserstellung.jpg"  # Foto: Vitaly Gariev, Unsplash License
-imageAlt: "Mann macht Notizen neben seinem Laptop"
-draft: true
+image: "/uploads/blog/angebotserstellung-automatisieren.svg"  # Grafik: Venture Labs, reduziert, Linien weiß auf dunkel
+imageAlt: "Reduzierte Grafik: Anfrage per Brief wird zum geprüften Angebot"
 kind: "blog"
 plannedUrl: "/de/blog/angebotserstellung-automatisieren/"
 week: "Runde 1"

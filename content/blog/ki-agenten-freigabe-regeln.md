@@ -12,6 +12,8 @@ readTime: "6 Min. Lesezeit"
 featured: false
 publishedDate: "7. Dezember 2026"  # prüfen: Veröffentlichungsdatum setzt Christian beim Go-live; so steht der Wochenplan des SEO-Plans
 author: "VentureLabs Team"
+image: "/uploads/blog/ki-agenten-freigabe-regeln.svg"  # Grafik: Venture Labs, reduziert, Linien weiß auf dunkel
+imageAlt: "Reduzierte Grafik: Brief vor einer Freigabeschranke"
 draft: true
 kind: "blog"
 plannedUrl: "/de/blog/ki-agenten-freigabe-regeln/"

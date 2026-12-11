@@ -3,7 +3,7 @@ slug: "warum-ki-projekte-im-mittelstand-scheitern"
 language: "de"
 seoTitle: 'Warum KI-Projekte im Mittelstand scheitern – Venture Labs'
 seoDescription: 'Die meisten KI-Projekte scheitern nicht an der Technik, sondern an Auswahl, Daten und Übergabe. Fünf Gründe und wie ein Check das vorher sichtbar macht.'
-order: 1
+order: 201
 title: "Warum KI-Projekte im Mittelstand scheitern und wie ein Check das verhindert"
 excerpt: "Die meisten KI-Projekte scheitern nicht an der Technik, sondern an Auswahl, Daten und Übergabe. Fünf Gründe und wie ein Check das vorher sichtbar macht."
 topicSlug: "ai-automation"
@@ -12,6 +12,8 @@ readTime: "6 Min. Lesezeit"
 featured: false
 publishedDate: "16. November 2026"  # prüfen: Veröffentlichungsdatum setzt Christian beim Go-live; so steht der Wochenplan des SEO-Plans
 author: "VentureLabs Team"
+image: "/uploads/blog/warum-ki-projekte-im-mittelstand-scheitern.svg"  # Grafik: Venture Labs, reduziert, Linien weiß auf dunkel
+imageAlt: "Reduzierte Grafik: ansteigende Linie mit Bruch"
 content:
   - type: "paragraph"
     text: "Ein KI-Projekt im Mittelstand beginnt meistens mit Begeisterung und endet leise: Der Prototyp lief in der Demo, im Alltag nutzt ihn niemand, und irgendwann fragt keiner mehr danach. Das liegt selten an der Technik. In unserer Arbeit sehen wir immer wieder dieselben fünf Gründe."

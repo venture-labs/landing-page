@@ -68,6 +68,8 @@ export const PLACEMENTS = Object.freeze({
   caseDetailCta: "case-detail-cta",
   caseDetailBottomCta: "case-detail-bottom-cta",
   blogDetailCta: "blog-detail-cta",
+  blogDetailVideo: "blog-detail-video",
+  blogDetailPulse: "blog-detail-pulse",
   ueberUnsCta: "ueber-uns-cta",
   videoEnd: "video-end",
   videoEndQuiz: "video-end-quiz",

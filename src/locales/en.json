@@ -162,6 +162,7 @@
     "heroSubtitle": "Thoughts, learnings, and insights from our work on digital products, teams, and AI.",
     "featuredLabel": "Featured",
     "readArticle": "Read article",
+    "moreArticles": "More articles",
     "backToOverview": "Back to overview",
     "notFound": "Post not found.",
     "publishedLabel": "Published",
@@ -169,7 +170,42 @@
     "readTimeLabel": "Read time",
     "tableOfContents": "Table of contents",
     "ctaText": "Questions on this topic? Reach out directly.",
-    "ctaButton": "Get in touch"
+    "ctaButton": "Get in touch",
+    "expert": {
+      "eyebrow": "AI automation",
+      "heading": "What we do: AI automation for mid-sized companies",
+      "body": "Venture Labs specialises in AI automation. We build custom AI tools for processes like this one. They run where your team already works, and people approve where it matters.",
+      "steps": {
+        "check": {
+          "title": "Check",
+          "text": "We find out which process is worth starting with at your company."
+        },
+        "build": {
+          "title": "Build",
+          "text": "We build the tool around your process, nothing off the shelf."
+        },
+        "care": {
+          "title": "Care",
+          "text": "We look after it in operation and improve it as it is used."
+        }
+      },
+      "link": "More on AI automation at Venture Labs"
+    },
+    "pulse": {
+      "heading": "Where does your company stand with AI?",
+      "body": "The Pulse Score is free: ten questions, an instant result. It shows where you stand and which process to start with."
+    },
+    "intro": {
+      "label": "Who we are",
+      "text": "Venture Labs is a team for AI automation in mid-sized companies. We build custom AI tools for processes like this one: we find out what is worth doing first at your company, build it around your process and look after it in operation.",
+      "linkVideo": "How we work",
+      "linkSection": "How we work, further down"
+    },
+    "homeTeaser": {
+      "eyebrow": "From the blog",
+      "heading": "How processes can be automated.",
+      "all": "All articles"
+    }
   },
   "kontakt": {
     "heroTitle": "What's on your mind?",
