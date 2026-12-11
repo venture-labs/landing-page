@@ -10,7 +10,7 @@ topicSlug: "ai-automation"
 topic: "AI Automation"
 readTime: "6 min read"
 featured: false
-publishedDate: "December 14, 2026"  # prüfen: Veröffentlichungsdatum beim Go-live setzen
+publishedDate: "December 11, 2026"  # prüfen: Veröffentlichungsdatum beim Go-live setzen
 author: "VentureLabs Team"
 image: "/uploads/blog/ki-im-kundenservice-mittelstand.svg"  # Grafik: Venture Labs, reduziert, Linien weiß auf dunkel
 imageAlt: "Minimal graphic: three speech bubbles, one filled"

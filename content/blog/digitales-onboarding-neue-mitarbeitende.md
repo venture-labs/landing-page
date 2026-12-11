@@ -10,7 +10,7 @@ topicSlug: "ai-automation"
 topic: "AI Automation"
 readTime: "6 Min. Lesezeit"
 featured: false
-publishedDate: "14. Dezember 2026"  # prüfen: Veröffentlichungsdatum beim Go-live setzen
+publishedDate: "11. Dezember 2026"  # prüfen: Veröffentlichungsdatum beim Go-live setzen
 author: "VentureLabs Team"
 image: "/uploads/blog/digitales-onboarding-neue-mitarbeitende.svg"  # Grafik: Venture Labs, reduziert, Linien weiß auf dunkel
 imageAlt: "Reduzierte Grafik: Treppe mit Figur und Haken am Ziel"
