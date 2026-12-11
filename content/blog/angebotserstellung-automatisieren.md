@@ -47,7 +47,7 @@ content:
   - type: "heading"
     text: "Dein System, deine Daten"
   - type: "paragraph"
-    text: "Das System ist auf deine Firma zugeschnitten und arbeitet mit den Daten deiner Firma. Wir greifen sie nicht ab, wir liefern dir das System. Und wir zeigen deinem Team, wie es Preise, Vorlagen und Regeln selbst pflegt, ohne uns für jede Änderung zu brauchen."  # prüfen: Datenhaltung und Verarbeitungsort je Projekt festlegen; Aussage «Daten bleiben bei dir» vor Go-live bestätigen
+    text: "Das System ist auf deine Firma zugeschnitten und arbeitet mit den Daten deiner Firma. Wir greifen sie nicht ab, wir liefern dir das System. Und wir zeigen deinem Team, wie es Preise, Vorlagen und Regeln selbst pflegt, ohne uns für jede Änderung zu brauchen. Über uns laufen nur Wartung und Ausbau des Systems."  # prüfen: Datenhaltung und Verarbeitungsort je Projekt festlegen; Aussage «Daten bleiben bei dir» vor Go-live bestätigen
   - type: "heading"
     text: "So sieht deine Lösung danach aus"
   - type: "paragraph"

@@ -2545,7 +2545,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         "type": "paragraph",
-        "text": "A quote that once took three days is ready as a draft in minutes."
+        "text": "Instead of starting from scratch, every request starts with a finished draft."
       },
       {
         "type": "heading",
@@ -2584,7 +2584,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         "type": "paragraph",
-        "text": "The system is tailored to your company and works with your company's data. We do not take it, we deliver you the system. And we show your team how to maintain prices, templates and rules themselves, without needing us for every change."
+        "text": "The system is tailored to your company and works with your company's data. We do not take it, we deliver you the system. And we show your team how to maintain prices, templates and rules themselves, without needing us for every change. Only the maintenance and extension of the system run through us."
       },
       {
         "type": "heading",
@@ -2746,7 +2746,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         "type": "paragraph",
-        "text": "The receipts and rules belong to your company. We do not collect data for ourselves, we deliver the system that works with it. Your accounting team learns how to add new receipt types and correct assignments, so the system fits you better every month."
+        "text": "The receipts and rules belong to your company. We do not collect data for ourselves, we deliver the system that works with it. Your accounting team learns how to add new receipt types and correct assignments, so the system fits you better every month. Only the maintenance and extension of the system run through us."
       },
       {
         "type": "heading",
@@ -2907,7 +2907,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         "type": "paragraph",
-        "text": "Invoices, orders and supplier data stay with your company. We do not take them, we deliver you the system. Your accounting team learns to set tolerances and approval limits and add new suppliers themselves, without needing us every time."
+        "text": "Invoices, orders and supplier data stay with your company. We do not take them, we deliver you the system. Your accounting team learns to set tolerances and approval limits and add new suppliers themselves, without needing us every time. Only the maintenance and extension of the system run through us."
       },
       {
         "type": "heading",
@@ -3068,7 +3068,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         "type": "paragraph",
-        "text": "Your people's hours stay with your company. We do not take them, we deliver you the system. Your office manager learns to create projects and adjust rules for breaks and travel time themselves when something changes in the business."
+        "text": "Your people's hours stay with your company. We do not take them, we deliver you the system. Your office manager learns to create projects and adjust rules for breaks and travel time themselves when something changes in the business. Only the maintenance and extension of the system run through us."
       },
       {
         "type": "heading",
@@ -3229,7 +3229,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         "type": "paragraph",
-        "text": "Absences and leave balances stay with your company. We do not take them, we deliver you the system. Your HR people learn to change blackout periods, cover and rules themselves, for example when a new team joins."
+        "text": "Absences and leave balances stay with your company. We do not take them, we deliver you the system. Your HR people learn to change blackout periods, cover and rules themselves, for example when a new team joins. Only the maintenance and extension of the system run through us."
       },
       {
         "type": "heading",
@@ -3395,7 +3395,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         "type": "paragraph",
-        "text": "Customer requests and replies stay with your company. We do not take them, we deliver you the system. Your team learns to adjust templates, tone and the list of off-limits cases themselves."
+        "text": "Customer requests and replies stay with your company. We do not take them, we deliver you the system. Your team learns to adjust templates, tone and the list of off-limits cases themselves. Only the maintenance and extension of the system run through us."
       },
       {
         "type": "heading",
@@ -3558,7 +3558,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         "type": "paragraph",
-        "text": "Invoices, payments and customer data stay with your company. We do not take them, we deliver you the system. Your accounting team learns to maintain stages, deadlines and the tone per customer group themselves."
+        "text": "Invoices, payments and customer data stay with your company. We do not take them, we deliver you the system. Your accounting team learns to maintain stages, deadlines and the tone per customer group themselves. Only the maintenance and extension of the system run through us."
       },
       {
         "type": "heading",
@@ -3724,7 +3724,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         "type": "paragraph",
-        "text": "Your emails stay with your company. We do not take them, we deliver you the system. Your team learns to change responsibilities themselves, for example during holidays or when someone changes role."
+        "text": "Your emails stay with your company. We do not take them, we deliver you the system. Your team learns to change responsibilities themselves, for example during holidays or when someone changes role. Only the maintenance and extension of the system run through us."
       },
       {
         "type": "heading",
@@ -3890,7 +3890,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         "type": "paragraph",
-        "text": "Calendar and emails stay with your company. We do not take them, we deliver you the system. Your team learns to adjust appointment types, buffers and possible times themselves."
+        "text": "Calendar and emails stay with your company. We do not take them, we deliver you the system. Your team learns to adjust appointment types, buffers and possible times themselves. Only the maintenance and extension of the system run through us."
       },
       {
         "type": "heading",
@@ -3906,7 +3906,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         "type": "paragraph",
-        "text": "A typical scenario, not a client project: A consultancy has so far arranged first meetings by email ping-pong. After the change every request gets a proposal within minutes, and the team only approves."
+        "text": "A typical scenario, not a client project: A consultancy has so far arranged first meetings by email ping-pong. After the change every request gets a prepared proposal, and the team only approves."
       },
       {
         "type": "heading",
@@ -4048,7 +4048,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         "type": "paragraph",
-        "text": "Documents and personnel data stay with your company. We do not take them, we deliver you the system. Your HR people learn to add checklists and roles themselves and replace outdated documents."
+        "text": "Documents and personnel data stay with your company. We do not take them, we deliver you the system. Your HR people learn to add checklists and roles themselves and replace outdated documents. Only the maintenance and extension of the system run through us."
       },
       {
         "type": "heading",
@@ -4211,7 +4211,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         "type": "paragraph",
-        "text": "Your documents stay with your company. We do not take them, we deliver you the system. Your team learns to add new sources, grant permissions and sort out outdated documents."
+        "text": "Your documents stay with your company. We do not take them, we deliver you the system. Your team learns to add new sources, grant permissions and sort out outdated documents. Only the maintenance and extension of the system run through us."
       },
       {
         "type": "heading",
@@ -4374,7 +4374,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         "type": "paragraph",
-        "text": "Contacts and criteria stay with your company. We do not take them, we deliver you the system. Your sales team learns to change the criteria themselves and connect new sources."
+        "text": "Contacts and criteria stay with your company. We do not take them, we deliver you the system. Your sales team learns to change the criteria themselves and connect new sources. Only the maintenance and extension of the system run through us."
       },
       {
         "type": "heading",

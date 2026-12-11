@@ -163,12 +163,240 @@
     "featuredLabel": "Featured",
     "readArticle": "Read article",
     "moreArticles": "More articles",
+    "allPosts": "All blog articles",
     "backToOverview": "Back to overview",
     "notFound": "Post not found.",
     "publishedLabel": "Published",
     "byLabel": "By",
     "readTimeLabel": "Read time",
     "tableOfContents": "Table of contents",
+    "flow": {
+      "labels": {
+        "in": "Input",
+        "system": "The system",
+        "out": "Result",
+        "human": "When it is unclear"
+      },
+      "belege-scannen-digitalisieren": {
+        "name": "Receipt processing",
+        "in": {
+          "t": "Receipt",
+          "s": "Photo, email or upload"
+        },
+        "steps": [
+          "Read: supplier, amount, tax rate",
+          "Assign: cost centre by your rules",
+          "Check and file"
+        ],
+        "out": {
+          "t": "A tidy filing system",
+          "s": "Only the unclear cases reach accounting"
+        },
+        "human": "An unclear receipt goes to a person, with the reason."
+      },
+      "eingangsrechnungen-pruefen-bestellung-abgleich": {
+        "name": "Invoice checking",
+        "in": {
+          "t": "Invoice",
+          "s": "By email"
+        },
+        "steps": [
+          "Read: items, amounts, bank details",
+          "Match against order and delivery note",
+          "Flag differences"
+        ],
+        "out": {
+          "t": "Approval proposal",
+          "s": "You see exactly what differs"
+        },
+        "human": "Differences, new bank details and unusual amounts are always checked by a person."
+      },
+      "zeiterfassung-handwerk-per-chat": {
+        "name": "Time tracking by chat",
+        "in": {
+          "t": "Report",
+          "s": "One sentence by chat or voice message"
+        },
+        "steps": [
+          "Understand: person, date, project",
+          "Ask when something is unclear",
+          "Assign the hours to the project"
+        ],
+        "out": {
+          "t": "Up-to-date status",
+          "s": "For payroll, invoicing and job costing"
+        },
+        "human": "If a report does not fit the schedule, the system asks and the office manager sees it."
+      },
+      "urlaubsantrag-digitalisieren": {
+        "name": "Leave requests",
+        "in": {
+          "t": "Request",
+          "s": "As a message in the team channel"
+        },
+        "steps": [
+          "Check: deadlines, remaining leave, blackout periods",
+          "Show cover and overlaps",
+          "Enter and confirm"
+        ],
+        "out": {
+          "t": "Approved leave",
+          "s": "In the calendar, balance updated"
+        },
+        "human": "Approval stays with the manager, one click."
+      },
+      "ki-im-kundenservice-mittelstand": {
+        "name": "Customer service assistant",
+        "in": {
+          "t": "Customer request",
+          "s": "By email or form"
+        },
+        "steps": [
+          "Classify: topic and urgency",
+          "Look up: order status, earlier emails",
+          "Write a draft in your tone"
+        ],
+        "out": {
+          "t": "Reply draft",
+          "s": "You read, edit and send"
+        },
+        "human": "Complaints and special cases go straight to a person, without a draft."
+      },
+      "angebotserstellung-automatisieren": {
+        "name": "Quote creation",
+        "in": {
+          "t": "Request",
+          "s": "By email"
+        },
+        "steps": [
+          "Read: product, quantity, date",
+          "Match against master data and price lists",
+          "Draft in CRM or template"
+        ],
+        "out": {
+          "t": "Quote draft",
+          "s": "You decide whether it goes out"
+        },
+        "human": "For discounts, special requests or delivery commitments the system gives a hint, you decide."
+      },
+      "mahnwesen-automatisieren": {
+        "name": "Dunning",
+        "in": {
+          "t": "Open items",
+          "s": "Invoices and incoming payments"
+        },
+        "steps": [
+          "Match: what is overdue?",
+          "Set the stage by age and history",
+          "Prepare the reminder"
+        ],
+        "out": {
+          "t": "Daily list",
+          "s": "Your team confirms or skips"
+        },
+        "human": "Disputed invoices and partial payments go to a person."
+      },
+      "gemeinsames-postfach-sortieren": {
+        "name": "Inbox sorting",
+        "in": {
+          "t": "Incoming email",
+          "s": "Shared inbox"
+        },
+        "steps": [
+          "Recognise: topic, sender, urgency",
+          "Assign by responsibility list",
+          "Remind when an email sits"
+        ],
+        "out": {
+          "t": "Email with the right person",
+          "s": "With summary, takeover visible"
+        },
+        "human": "If an email sits, the system contacts the cover."
+      },
+      "terminvereinbarung-per-mail-automatisieren": {
+        "name": "Scheduling",
+        "in": {
+          "t": "Appointment request",
+          "s": "By email"
+        },
+        "steps": [
+          "Understand: purpose, duration, time window",
+          "Check calendar and rules",
+          "Propose two or three times"
+        ],
+        "out": {
+          "t": "Appointment in the calendar",
+          "s": "Entered after confirmation"
+        },
+        "human": "The proposal only goes out after your team approves it."
+      },
+      "digitales-onboarding-neue-mitarbeitende": {
+        "name": "Digital onboarding",
+        "in": {
+          "t": "Acceptance",
+          "s": "A new person starts"
+        },
+        "steps": [
+          "Create a checklist for the role",
+          "Remind: new person and owners",
+          "Answer questions from your documents"
+        ],
+        "out": {
+          "t": "A first day without searching",
+          "s": "Status and feedback at a glance"
+        },
+        "human": "If the system finds no answer, the question goes to a person."
+      },
+      "wissensdatenbank-aufbauen": {
+        "name": "Knowledge base",
+        "in": {
+          "t": "Question",
+          "s": "In plain language"
+        },
+        "steps": [
+          "Search your documents",
+          "Answer with the source",
+          "Make gaps visible"
+        ],
+        "out": {
+          "t": "Answer with document and passage",
+          "s": "The source can be checked"
+        },
+        "human": "If there is no answer, the system says so and notes the gap."
+      },
+      "lead-qualifizierung-automatisieren": {
+        "name": "Lead qualification",
+        "in": {
+          "t": "New contact",
+          "s": "Form, email, trade fair or phone"
+        },
+        "steps": [
+          "Merge, spot duplicates",
+          "Summarise the request",
+          "Rate by your criteria"
+        ],
+        "out": {
+          "t": "Sorted list",
+          "s": "Suitable contacts first"
+        },
+        "human": "For “probably not a fit” the reason is attached, you decide."
+      }
+    },
+    "dataGraphic": {
+      "alt": "Graphic: Your data stays inside your company. Venture Labs only delivers the system and takes no data with it.",
+      "company": "Your company",
+      "data": "Your data",
+      "system": "The system",
+      "vendor": "Venture Labs",
+      "delivers": "delivers the system",
+      "noData": "no data",
+      "maintain1": "Maintenance",
+      "maintain2": "& extension"
+    },
+    "cta": {
+      "book": "Book a call",
+      "phone": "Call directly"
+    },
     "ctaText": "Questions on this topic? Reach out directly.",
     "ctaButton": "Get in touch",
     "expert": {

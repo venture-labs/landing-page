@@ -47,7 +47,7 @@ content:
   - type: "heading"
     text: "Your system, your data"
   - type: "paragraph"
-    text: "Invoices, payments and customer data stay with your company. We do not take them, we deliver you the system. Your accounting team learns to maintain stages, deadlines and the tone per customer group themselves."  # prüfen: Datenhaltung und Verarbeitungsort je Projekt festlegen; Aussage «Daten bleiben bei dir» vor Go-live bestätigen
+    text: "Invoices, payments and customer data stay with your company. We do not take them, we deliver you the system. Your accounting team learns to maintain stages, deadlines and the tone per customer group themselves. Only the maintenance and extension of the system run through us."  # prüfen: Datenhaltung und Verarbeitungsort je Projekt festlegen; Aussage «Daten bleiben bei dir» vor Go-live bestätigen
   - type: "heading"
     text: "What your solution looks like afterwards"
   - type: "paragraph"

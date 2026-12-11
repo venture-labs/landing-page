@@ -47,7 +47,7 @@ content:
   - type: "heading"
     text: "Dein System, deine Daten"
   - type: "paragraph"
-    text: "Rechnungen, Zahlungen und Kundendaten bleiben bei deiner Firma. Wir greifen sie nicht ab, wir liefern dir das System. Deine Buchhaltung lernt, Stufen, Fristen und den Ton je Kundengruppe selbst zu pflegen."  # prüfen: Datenhaltung und Verarbeitungsort je Projekt festlegen; Aussage «Daten bleiben bei dir» vor Go-live bestätigen
+    text: "Rechnungen, Zahlungen und Kundendaten bleiben bei deiner Firma. Wir greifen sie nicht ab, wir liefern dir das System. Deine Buchhaltung lernt, Stufen, Fristen und den Ton je Kundengruppe selbst zu pflegen. Über uns laufen nur Wartung und Ausbau des Systems."  # prüfen: Datenhaltung und Verarbeitungsort je Projekt festlegen; Aussage «Daten bleiben bei dir» vor Go-live bestätigen
   - type: "heading"
     text: "So sieht deine Lösung danach aus"
   - type: "paragraph"

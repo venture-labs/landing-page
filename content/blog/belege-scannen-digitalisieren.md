@@ -49,7 +49,7 @@ content:
   - type: "heading"
     text: "Dein System, deine Daten"
   - type: "paragraph"
-    text: "Die Belege und Regeln gehören deiner Firma. Wir sammeln keine Daten für uns, wir liefern dir das System, das damit arbeitet. Deine Buchhaltung lernt, wie sie neue Belegarten aufnimmt und Zuordnungen korrigiert, sodass das System mit jedem Monat besser zu euch passt."  # prüfen: Datenhaltung und Verarbeitungsort je Projekt festlegen; Aussage «Daten bleiben bei dir» vor Go-live bestätigen
+    text: "Die Belege und Regeln gehören deiner Firma. Wir sammeln keine Daten für uns, wir liefern dir das System, das damit arbeitet. Deine Buchhaltung lernt, wie sie neue Belegarten aufnimmt und Zuordnungen korrigiert, sodass das System mit jedem Monat besser zu euch passt. Über uns laufen nur Wartung und Ausbau des Systems."  # prüfen: Datenhaltung und Verarbeitungsort je Projekt festlegen; Aussage «Daten bleiben bei dir» vor Go-live bestätigen
   - type: "heading"
     text: "So sieht deine Lösung danach aus"
   - type: "paragraph"

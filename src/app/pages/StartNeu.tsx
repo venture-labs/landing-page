@@ -1138,26 +1138,27 @@ function ToolCardOverlay({
                 </div>
 
                 <div className="flex flex-wrap items-center gap-x-6 gap-y-3">
-                  <a
-                    href={BOOKING_URL}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    onClick={() => trackEvent(EVENTS.callLinkClicked, PLACEMENTS.startNeuToolCard, CTAS.bookCall)}
-                    className="inline-flex items-center justify-center gap-2 self-start rounded-lg px-6 py-3 font-bold transition-all hover:scale-[1.02]"
-                    style={{ backgroundColor: accent, color: accent === AMBER ? "#14131c" : "#fff", fontSize: "var(--text-body)" }}
-                  >
-                    {COPY.tools.card.cta}
-                    <ArrowRight size={16} />
-                  </a>
-                  {articleExists && item && (
+                  {articleExists && item ? (
                     <Link
                       to={localizedPath(`/blog/${item.article}`)}
-                      className="inline-flex items-center gap-1.5 font-bold text-white/85 underline decoration-white/30 underline-offset-4 transition-colors hover:text-white hover:decoration-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
-                      style={{ fontSize: "var(--text-body)" }}
+                      className="inline-flex items-center justify-center gap-2 self-start rounded-lg px-6 py-3 font-bold transition-all hover:scale-[1.02]"
+                      style={{ backgroundColor: accent, color: accent === AMBER ? "#14131c" : "#fff", fontSize: "var(--text-body)" }}
                     >
                       {COPY.tools.card.article}
-                      <ArrowUpRight size={16} />
+                      <ArrowRight size={16} />
                     </Link>
+                  ) : (
+                    <a
+                      href={BOOKING_URL}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      onClick={() => trackEvent(EVENTS.callLinkClicked, PLACEMENTS.startNeuToolCard, CTAS.bookCall)}
+                      className="inline-flex items-center justify-center gap-2 self-start rounded-lg px-6 py-3 font-bold transition-all hover:scale-[1.02]"
+                      style={{ backgroundColor: accent, color: accent === AMBER ? "#14131c" : "#fff", fontSize: "var(--text-body)" }}
+                    >
+                      {COPY.tools.card.cta}
+                      <ArrowRight size={16} />
+                    </a>
                   )}
                 </div>
               </div>

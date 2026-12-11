@@ -47,7 +47,7 @@ content:
   - type: "heading"
     text: "Dein System, deine Daten"
   - type: "paragraph"
-    text: "Die Stunden deiner Leute bleiben bei deiner Firma. Wir greifen sie nicht ab, wir liefern dir das System. Deine Büroleitung lernt, Projekte anzulegen und Regeln für Pausen und Fahrzeiten selbst anzupassen, wenn sich im Betrieb etwas ändert."  # prüfen: Datenhaltung und Verarbeitungsort je Projekt festlegen; Aussage «Daten bleiben bei dir» vor Go-live bestätigen
+    text: "Die Stunden deiner Leute bleiben bei deiner Firma. Wir greifen sie nicht ab, wir liefern dir das System. Deine Büroleitung lernt, Projekte anzulegen und Regeln für Pausen und Fahrzeiten selbst anzupassen, wenn sich im Betrieb etwas ändert. Über uns laufen nur Wartung und Ausbau des Systems."  # prüfen: Datenhaltung und Verarbeitungsort je Projekt festlegen; Aussage «Daten bleiben bei dir» vor Go-live bestätigen
   - type: "heading"
     text: "So sieht deine Lösung danach aus"
   - type: "paragraph"

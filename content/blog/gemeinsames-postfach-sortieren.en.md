@@ -47,7 +47,7 @@ content:
   - type: "heading"
     text: "Your system, your data"
   - type: "paragraph"
-    text: "Your emails stay with your company. We do not take them, we deliver you the system. Your team learns to change responsibilities themselves, for example during holidays or when someone changes role."  # prüfen: Datenhaltung und Verarbeitungsort je Projekt festlegen; Aussage «Daten bleiben bei dir» vor Go-live bestätigen
+    text: "Your emails stay with your company. We do not take them, we deliver you the system. Your team learns to change responsibilities themselves, for example during holidays or when someone changes role. Only the maintenance and extension of the system run through us."  # prüfen: Datenhaltung und Verarbeitungsort je Projekt festlegen; Aussage «Daten bleiben bei dir» vor Go-live bestätigen
   - type: "heading"
     text: "What your solution looks like afterwards"
   - type: "paragraph"

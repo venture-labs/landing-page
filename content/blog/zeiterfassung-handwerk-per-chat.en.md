@@ -47,7 +47,7 @@ content:
   - type: "heading"
     text: "Your system, your data"
   - type: "paragraph"
-    text: "Your people's hours stay with your company. We do not take them, we deliver you the system. Your office manager learns to create projects and adjust rules for breaks and travel time themselves when something changes in the business."  # prüfen: Datenhaltung und Verarbeitungsort je Projekt festlegen; Aussage «Daten bleiben bei dir» vor Go-live bestätigen
+    text: "Your people's hours stay with your company. We do not take them, we deliver you the system. Your office manager learns to create projects and adjust rules for breaks and travel time themselves when something changes in the business. Only the maintenance and extension of the system run through us."  # prüfen: Datenhaltung und Verarbeitungsort je Projekt festlegen; Aussage «Daten bleiben bei dir» vor Go-live bestätigen
   - type: "heading"
     text: "What your solution looks like afterwards"
   - type: "paragraph"

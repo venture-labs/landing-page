@@ -47,7 +47,7 @@ content:
   - type: "heading"
     text: "Dein System, deine Daten"
   - type: "paragraph"
-    text: "Rechnungen, Bestellungen und Lieferantendaten bleiben bei deiner Firma. Wir greifen sie nicht ab, wir liefern dir das System. Deine Buchhaltung lernt, Toleranzen und Freigabegrenzen selbst zu setzen und neue Lieferanten aufzunehmen, ohne dafür jedes Mal uns zu brauchen."  # prüfen: Datenhaltung und Verarbeitungsort je Projekt festlegen; Aussage «Daten bleiben bei dir» vor Go-live bestätigen
+    text: "Rechnungen, Bestellungen und Lieferantendaten bleiben bei deiner Firma. Wir greifen sie nicht ab, wir liefern dir das System. Deine Buchhaltung lernt, Toleranzen und Freigabegrenzen selbst zu setzen und neue Lieferanten aufzunehmen, ohne dafür jedes Mal uns zu brauchen. Über uns laufen nur Wartung und Ausbau des Systems."  # prüfen: Datenhaltung und Verarbeitungsort je Projekt festlegen; Aussage «Daten bleiben bei dir» vor Go-live bestätigen
   - type: "heading"
     text: "So sieht deine Lösung danach aus"
   - type: "paragraph"

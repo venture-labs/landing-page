@@ -47,7 +47,7 @@ content:
   - type: "heading"
     text: "Your system, your data"
   - type: "paragraph"
-    text: "The system is tailored to your company and works with your company's data. We do not take it, we deliver you the system. And we show your team how to maintain prices, templates and rules themselves, without needing us for every change."  # prüfen: Datenhaltung und Verarbeitungsort je Projekt festlegen; Aussage «Daten bleiben bei dir» vor Go-live bestätigen
+    text: "The system is tailored to your company and works with your company's data. We do not take it, we deliver you the system. And we show your team how to maintain prices, templates and rules themselves, without needing us for every change. Only the maintenance and extension of the system run through us."  # prüfen: Datenhaltung und Verarbeitungsort je Projekt festlegen; Aussage «Daten bleiben bei dir» vor Go-live bestätigen
   - type: "heading"
     text: "What your solution looks like afterwards"
   - type: "paragraph"
