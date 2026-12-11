@@ -1,17 +1,15 @@
 /**
  * Preview switch for the article drafts (`draft: true` in content/blog).
  *
- * Production (Netlify context `production`, or a plain local build) keeps drafts
- * out of the blog list, the knowledge hub and the sitemap, and they stay noindex.
- * A Netlify branch deploy or deploy preview (the dev site that Christian reads
- * through) lists every draft with an "Entwurf" badge and puts it into the sitemap,
- * so all articles are reachable there. The page itself stays `noindex`.
- * `SHOW_DRAFTS=1` forces it for a local build. Free of React and Node-only APIs
- * so vite.config.ts, scripts/prerender.ts and the app can all read it.
+ * Drafts stay out of the blog list, the knowledge hub and the sitemap everywhere
+ * (production, Netlify previews and local runs) and stay noindex. They are listed,
+ * with an "Entwurf" badge, only when asked for explicitly: `SHOW_DRAFTS=1`, for
+ * a local run (`SHOW_DRAFTS=1 pnpm dev`) or as an environment variable of a Netlify
+ * branch deploy. The page itself stays `noindex`. Free of React and Node-only
+ * APIs so vite.config.ts, scripts/prerender.ts and the app can all read it.
  */
 export function previewDraftsEnabled(env: { CONTEXT?: string; SHOW_DRAFTS?: string }): boolean {
-  if (env.SHOW_DRAFTS === "1") return true;
-  return env.CONTEXT === "branch-deploy" || env.CONTEXT === "deploy-preview";
+  return env.SHOW_DRAFTS === "1";
 }
 
 declare const __SHOW_DRAFTS__: boolean | undefined;

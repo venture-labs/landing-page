@@ -2519,7 +2519,7 @@ export const blogPosts: BlogPost[] = [
     "excerpt": "Wie aus einer Anfrage per Mail ein Angebotsentwurf wird, was dabei automatisch läuft und wo ein Mensch entscheidet.",
     "topicSlug": "ai-automation",
     "topic": "AI Automation",
-    "readTime": "5 Min. Lesezeit",
+    "readTime": "3 Min. Lesezeit",
     "featured": false,
     "publishedDate": "11. Dezember 2026",
     "author": "VentureLabs Team",
@@ -2533,72 +2533,74 @@ export const blogPosts: BlogPost[] = [
     "content": [
       {
         "type": "paragraph",
-        "text": "Angebotserstellung lässt sich dort automatisieren, wo sie aus wiederkehrenden Schritten besteht: Anfrage lesen, Produkt und Menge erkennen, Preise nachschlagen, Dokument zusammensetzen. Die Entscheidung, ob das Angebot so rausgeht, bleibt bei einem Menschen."
+        "text": "Angebotserstellung lässt sich automatisieren, wo sie aus wiederkehrenden Schritten besteht: Anfrage lesen, Produkt und Menge erkennen, Preise nachschlagen, Dokument zusammensetzen. Wir bauen dir ein System, das diesen Entwurf vorbereitet. Ob das Angebot so rausgeht, entscheidest du."
       },
       {
         "type": "heading",
-        "text": "Wo die Zeit heute bleibt"
+        "text": "Das Problem: Wo deine Zeit heute bleibt"
       },
       {
         "type": "paragraph",
-        "text": "Selten beim Schreiben selbst. Zeit kostet das Zusammensuchen: Was wurde angefragt, welche Artikel passen, welcher Preis gilt für diesen Kunden, wo liegt die letzte Vorlage. Kommt die Anfrage unvollständig an, folgt erst eine Rückfrage."
-      },
-      {
-        "type": "heading",
-        "text": "Wie das System entsteht"
+        "text": "Zeit kostet selten das Schreiben selbst, sondern das Zusammensuchen: Was wurde angefragt, welche Artikel passen, welcher Preis gilt für diesen Kunden, wo liegt die letzte Vorlage. Kommt die Anfrage unvollständig an, folgt erst eine Rückfrage."
       },
       {
         "type": "paragraph",
-        "text": "Ein Angebotssystem startet nicht auf der grünen Wiese. Wie bei dir Angebote entstehen, steckt meist schon im Postfach: in den Anfragen, den Rückfragen und den verschickten Angeboten."
-      },
-      {
-        "type": "step",
-        "text": "Bisherige Konversationen auslesen",
-        "body": "Aus dem Postfach werden vergangene Anfragen, Rückfragen und die dazu verschickten Angebote zusammengetragen. Welche Postfächer und Zeiträume dafür genutzt werden, legst du fest."
-      },
-      {
-        "type": "step",
-        "text": "Das Schema erkennen",
-        "body": "Daraus wird abgeleitet, wie Angebote bisher zustande kamen: welche Angaben nötig waren, welche Positionen und Preise zusammengehören, wann nachgefragt wurde."
-      },
-      {
-        "type": "step",
-        "text": "KI-Subagenten anlernen",
-        "body": "Spezialisierte Agenten werden mit diesen Beispielen und Regeln eingerichtet, etwa einer für das Lesen der Anfrage, einer für Positionen und Preise und einer für den Text."
-      },
-      {
-        "type": "step",
-        "text": "Gegen echte Fälle testen",
-        "body": "Die Entwürfe werden mit Angeboten verglichen, die ihr tatsächlich verschickt habt. Abweichungen zeigen, wo Regeln fehlen."
-      },
-      {
-        "type": "step",
-        "text": "In den Alltag übernehmen",
-        "body": "Das System bereitet neue Angebote nach diesem Schema vor. Was sich im Alltag ändert, wird nachgeschärft."
+        "text": "Ein Angebot, das früher drei Tage brauchte, steht so in Minuten als Entwurf bereit."
       },
       {
         "type": "heading",
-        "text": "So läuft ein Angebot danach"
+        "text": "Das kann eine KI übernehmen"
+      },
+      {
+        "type": "paragraph",
+        "text": "Eine KI liest die Anfrage, zieht Produkt, Menge und Wunschtermin heraus und markiert, was fehlt. Sie gleicht die Positionen mit deinen Stammdaten und Preislisten ab und setzt den Entwurf in deinem CRM oder deiner Vorlage zusammen. Wo Rabatt, Sonderwunsch oder Lieferzusage im Spiel sind, gibt sie einen Hinweis statt einer Entscheidung."
+      },
+      {
+        "type": "heading",
+        "text": "So gehen wir vor"
+      },
+      {
+        "type": "paragraph",
+        "text": "Ein Angebotssystem startet nicht auf der grünen Wiese. Wie bei dir Angebote entstehen, steckt meist schon im Postfach: in den Anfragen, den Rückfragen und den verschickten Angeboten. Wir bauen das System aus genau diesem Wissen."
       },
       {
         "type": "step",
-        "text": "Anfrage lesen",
-        "body": "Produkt, Menge und Termin werden herausgezogen, fehlende Angaben markiert."
+        "text": "Check",
+        "body": "In ein bis zwei Tagen lesen wir mit dir vergangene Anfragen, Rückfragen und verschickte Angebote aus dem Postfach zusammen und leiten ab, wie Angebote bisher zustande kamen: welche Angaben nötig waren, welche Positionen und Preise zusammengehören, wann nachgefragt wurde. Welche Postfächer und Zeiträume dafür genutzt werden, legst du fest."
       },
       {
         "type": "step",
-        "text": "Positionen abgleichen",
-        "body": "Die Positionen werden mit deinen Stammdaten und Preislisten abgeglichen."
+        "text": "Build",
+        "body": "In einem vierwöchigen Sprint richten wir spezialisierte KI-Subagenten mit diesen Beispielen und Regeln ein, etwa einen für das Lesen der Anfrage, einen für Positionen und Preise und einen für den Text. Wir testen die Entwürfe gegen Angebote, die ihr tatsächlich verschickt habt. Abweichungen zeigen, wo Regeln fehlen."
       },
       {
         "type": "step",
-        "text": "Entwurf vorbereiten",
-        "body": "Das Angebot entsteht in deinem CRM oder in deiner Vorlage."
+        "text": "Care",
+        "body": "Danach übernimmt das System neue Angebote nach diesem Schema. Wir schauen gemeinsam, wie viel am Entwurf vor der Freigabe noch geändert wird, und schärfen nach."
       },
       {
-        "type": "step",
-        "text": "Prüfen und senden",
-        "body": "Du prüfst, änderst und sendest selbst. Ohne Freigabe geht nichts raus."
+        "type": "heading",
+        "text": "Dein System, deine Daten"
+      },
+      {
+        "type": "paragraph",
+        "text": "Das System ist auf deine Firma zugeschnitten und arbeitet mit den Daten deiner Firma. Wir greifen sie nicht ab, wir liefern dir das System. Und wir zeigen deinem Team, wie es Preise, Vorlagen und Regeln selbst pflegt, ohne uns für jede Änderung zu brauchen."
+      },
+      {
+        "type": "heading",
+        "text": "So sieht deine Lösung danach aus"
+      },
+      {
+        "type": "paragraph",
+        "text": "Eine Anfrage kommt per Mail. Das System liest sie, zieht Produkt, Menge und Termin heraus und markiert, was fehlt. Die Positionen werden mit deinen Preisen abgeglichen, der Entwurf entsteht in deinem CRM oder in deiner Vorlage."
+      },
+      {
+        "type": "paragraph",
+        "text": "Du prüfst, änderst und sendest selbst. Ohne Freigabe geht nichts raus."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ein typisches Szenario, kein Kundenprojekt: Ein Betrieb schreibt 15 Angebote pro Woche, die meisten nach demselben Muster. Nach der Umstellung liegt für jede Standardanfrage ein Entwurf bereit. Die Zeit geht in Sonderfälle und Gespräche."
       },
       {
         "type": "heading",
@@ -2610,19 +2612,16 @@ export const blogPosts: BlogPost[] = [
       },
       {
         "type": "heading",
-        "text": "Voraussetzungen"
+        "text": "Du willst das für deine Firma?"
       },
       {
         "type": "paragraph",
-        "text": "Preise und Artikel müssen an einer Stelle aktuell vorliegen. Es braucht eine Vorlage, die tatsächlich verwendet wird, und einen Zugang zum Postfach oder System, in dem Anfragen ankommen. Widersprüchliche Preislisten sollte man vorher aufräumen."
+        "text": "Dann ruf uns an. In einem ersten Gespräch klären wir, wo bei dir der größte Hebel liegt, und sagen dir ehrlich, ob sich ein eigenes System lohnt."
       },
       {
-        "type": "heading",
-        "text": "Womit anfangen"
-      },
-      {
-        "type": "paragraph",
-        "text": "Mit einer Angebotsart, die oft vorkommt und wenig Sonderfälle hat. Läuft der Entwurf dort zuverlässig, kommt die nächste dazu. Eine einfache Messgröße ist, wie viel an einem Entwurf vor der Freigabe noch geändert wird."
+        "type": "link",
+        "text": "Ruf uns an: Gespräch vereinbaren",
+        "href": "/kontakt"
       },
       {
         "type": "link",
@@ -2656,7 +2655,7 @@ export const blogPosts: BlogPost[] = [
       {
         "type": "faq",
         "text": "Was passiert mit unseren Mails?",
-        "answer": "Vor dem Start wird festgelegt, welche Postfächer gelesen werden, wo die Daten verarbeitet werden und wer Zugriff hat. Personenbezogene Daten verlangen dafür klare Regeln."
+        "answer": "Vor dem Start legen wir fest, welche Postfächer gelesen werden, wo die Daten verarbeitet werden und wer Zugriff hat. Personenbezogene Daten verlangen dafür klare Regeln."
       },
       {
         "type": "faq",
@@ -2678,7 +2677,7 @@ export const blogPosts: BlogPost[] = [
     "excerpt": "Wie aus einem Foto oder einer Mail ein erkannter, zugeordneter und abgelegter Beleg wird, und welche Entscheidungen bei der Buchhaltung bleiben.",
     "topicSlug": "ai-automation",
     "topic": "AI Automation",
-    "readTime": "5 Min. Lesezeit",
+    "readTime": "4 Min. Lesezeit",
     "featured": false,
     "publishedDate": "11. Dezember 2026",
     "author": "VentureLabs Team",
@@ -2692,48 +2691,78 @@ export const blogPosts: BlogPost[] = [
     "content": [
       {
         "type": "paragraph",
-        "text": "Belege scannen und digitalisieren lässt sich automatisieren, sobald ein System Art, Betrag, Datum und Lieferant selbst erkennt, den Beleg ablegt und nur Unklares vorlegt. Die Buchungsentscheidung bleibt bei Menschen."
+        "text": "Belege scannen ist der leichte Teil. Ein Foto in einem Ordner ist nur ein digitaler Papierstapel: Jemand muss es trotzdem lesen, zuordnen, benennen und ablegen. Wir bauen dir ein System, das genau das übernimmt und nur das Unklare bei einem Menschen landen lässt."
       },
       {
         "type": "heading",
-        "text": "Wo die Zeit heute bleibt"
+        "text": "Das Problem: Wo deine Zeit heute bleibt"
       },
       {
         "type": "paragraph",
-        "text": "Selten beim Scannen selbst. Zeit kostet das Drumherum: Quittungen im Handschuhfach, Fotos im Chat, Rechnungen im Postfach. Jemand sammelt, benennt Dateien, sortiert in Ordner und fragt nach, wofür ein Beleg war."
+        "text": "Belege kommen auf drei Wegen: als Foto im Chat, als PDF per Mail, als Quittung aus dem Handschuhfach. Jemand sammelt, benennt Dateien, sortiert und fragt nach, wofür der Beleg war. Genau diese Rückfrage ist teuer: Je älter der Beleg, desto schlechter die Antwort, und am Monatsende wird geraten."
       },
       {
         "type": "paragraph",
-        "text": "Rechenbeispiel, keine Messung: Bei 40 Belegen pro Woche und drei Minuten je Beleg sind es zwei Stunden pro Woche, nur für Sammeln und Ablegen."
+        "text": "Die Arbeit ist nicht schwer, aber sie ist endlos und immer gleich. Genau deshalb bleibt sie liegen, bis die Buchhaltung nachfragt."
+      },
+      {
+        "type": "paragraph",
+        "text": "Rechenbeispiel, keine Messung: 40 Belege pro Woche mit drei Minuten Sammeln und Ablegen sind zwei Stunden. Braucht jeder fünfte Beleg eine Rückfrage von fünf Minuten, kommen gut 40 Minuten dazu."
       },
       {
         "type": "heading",
-        "text": "So läuft ein Beleg danach"
+        "text": "Das kann eine KI übernehmen"
+      },
+      {
+        "type": "paragraph",
+        "text": "Eine KI liest Lieferant, Datum, Betrag, Steuersatz und Belegart vom Foto oder PDF und ordnet den Beleg nach deinen Regeln einer Kostenstelle oder einem Projekt zu. Sie prüft, ob der Beleg schon vorliegt, ob die Summen aufgehen und ob etwas fehlt. Und sie fragt nach, solange der Beleg noch in der Hand ist, statt am Monatsende."
+      },
+      {
+        "type": "heading",
+        "text": "So gehen wir vor"
+      },
+      {
+        "type": "paragraph",
+        "text": "Bei Belegen entscheidet nicht die Texterkennung, sondern die Ordnung dahinter. Deshalb fangen wir bei deiner Ablage und deinen Zuordnungsregeln an, nicht bei der Technik."
       },
       {
         "type": "step",
-        "text": "Beleg annehmen",
-        "body": "Der Beleg kommt als Foto, als Mail oder als Upload an. Es gibt einen Weg dafür statt vieler."
+        "text": "Check",
+        "body": "In ein bis zwei Tagen sehen wir uns an, wie Belege bei dir ankommen, wo sie landen und welche Regeln nur im Kopf der Buchhaltung stecken. Du bekommst eine klare Empfehlung, welche Belegart du zuerst automatisierst."
       },
       {
         "type": "step",
-        "text": "Inhalt erkennen",
-        "body": "Das System liest Lieferant, Datum, Betrag und Belegart und markiert, was es nicht sicher erkennt."
+        "text": "Build",
+        "body": "In einem vierwöchigen Sprint bauen wir den ersten Fall: Annahme per Mail oder Chat, Lesen, Zuordnen, Plausibilitätsprüfung, Ablage. Alles ist an deine Buchhaltung oder dein Dokumentensystem angebunden."
       },
       {
         "type": "step",
-        "text": "Zuordnen",
-        "body": "Es schlägt Projekt oder Kostenstelle vor, anhand früherer Zuordnungen und deiner Regeln."
+        "text": "Care",
+        "body": "Nach dem Start bleiben wir dran. Wir schauen gemeinsam, wie viele Belege ohne Rückfrage durchlaufen, und schärfen die Regeln nach."
       },
       {
-        "type": "step",
-        "text": "Ablegen",
-        "body": "Der Beleg landet benannt und sortiert in der Buchhaltung oder im Dokumentenablagesystem, das ihr ohnehin nutzt."
+        "type": "heading",
+        "text": "Dein System, deine Daten"
       },
       {
-        "type": "step",
-        "text": "Unklares vorlegen",
-        "body": "Fehlt etwas oder passt etwas nicht, geht der Beleg mit Hinweis an eine Person. Nichts wird still geraten."
+        "type": "paragraph",
+        "text": "Die Belege und Regeln gehören deiner Firma. Wir sammeln keine Daten für uns, wir liefern dir das System, das damit arbeitet. Deine Buchhaltung lernt, wie sie neue Belegarten aufnimmt und Zuordnungen korrigiert, sodass das System mit jedem Monat besser zu euch passt."
+      },
+      {
+        "type": "heading",
+        "text": "So sieht deine Lösung danach aus"
+      },
+      {
+        "type": "paragraph",
+        "text": "Ein Beleg kommt an, egal ob als Foto, Mail oder Upload. Wer ein Foto schickt, erfährt sofort, ob es lesbar ist. Das System liest den Beleg, schlägt die Kostenstelle vor, prüft ihn auf Auffälligkeiten und legt ihn ab. Unklares geht mit Begründung an eine Person."
+      },
+      {
+        "type": "paragraph",
+        "text": "Die Buchhaltung bekommt keine Zettel mehr, sondern eine geordnete Ablage und eine kurze Liste der Fälle, die wirklich eine Entscheidung brauchen."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ein typisches Szenario, kein Kundenprojekt: Ein Betrieb mit zehn Fahrzeugen sammelt Tankbelege bisher im Handschuhfach. Nach der Umstellung fotografiert der Fahrer den Beleg an der Tankstelle, das System ordnet ihn dem Fahrzeug zu und legt ihn ab. Die Buchhaltung sieht nur noch die Belege, bei denen etwas nicht stimmt."
       },
       {
         "type": "heading",
@@ -2741,7 +2770,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         "type": "paragraph",
-        "text": "Die Buchungsentscheidung, Sonderfälle und Belege ohne erkennbaren Zweck. Dazu gehören Rechte: Wer darf Belege sehen, wer bestätigen, wer korrigieren? Das wird vorab festgelegt und nicht dem System überlassen."
+        "text": "Die Buchungsentscheidung, Sonderfälle wie Bewirtung oder Mischbelege und Belege ohne erkennbaren Zweck. Wer Belege sehen, bestätigen und korrigieren darf, legen wir vorab als Rechte fest."
       },
       {
         "type": "heading",
@@ -2749,23 +2778,20 @@ export const blogPosts: BlogPost[] = [
       },
       {
         "type": "paragraph",
-        "text": "Digitale Belege müssen nachvollziehbar und unveränderbar aufbewahrt werden. Ob das Papieroriginal nach dem Scannen entfallen darf, klärt ihr mit eurer Steuerberatung, bevor ihr es wegwerft."
+        "text": "Digitale Belege müssen nachvollziehbar und unveränderbar aufbewahrt werden, Buchungsbelege acht Jahre lang. Das Papieroriginal darf nach dem Scannen nur entfallen, wenn das Verfahren dokumentiert ist (Verfahrensdokumentation). Das klärst du mit deiner Steuerberatung, bevor du etwas wegwirfst."
       },
       {
         "type": "heading",
-        "text": "Voraussetzungen"
+        "text": "Du willst das für deine Firma?"
       },
       {
         "type": "paragraph",
-        "text": "Eine Ablage, in der die Belege am Ende liegen sollen, und eine Person, die Zuordnungsregeln benennen kann. Wer heute je nach Stimmung ablegt, sollte zuerst eine feste Struktur festlegen."
+        "text": "Dann ruf uns an. In einem ersten Gespräch klären wir, wo bei dir der größte Hebel liegt, und sagen dir ehrlich, ob sich ein eigenes System lohnt."
       },
       {
-        "type": "heading",
-        "text": "Womit anfangen"
-      },
-      {
-        "type": "paragraph",
-        "text": "Mit einer Belegart, die oft vorkommt, etwa Tankquittungen oder Lieferantenrechnungen per Mail. Eine einfache Messgröße ist, wie viele Belege ohne Rückfrage durchlaufen."
+        "type": "link",
+        "text": "Ruf uns an: Gespräch vereinbaren",
+        "href": "/kontakt"
       },
       {
         "type": "link",
@@ -2789,12 +2815,12 @@ export const blogPosts: BlogPost[] = [
       {
         "type": "faq",
         "text": "Muss ich meine Buchhaltungssoftware wechseln?",
-        "answer": "Nicht unbedingt. Die Belege können in dem System landen, das ihr schon nutzt, sofern es sich anbinden lässt."
+        "answer": "Nein. Die Belege landen in dem System, das du schon nutzt, sofern es sich anbinden lässt."
       },
       {
         "type": "faq",
         "text": "Was passiert mit schlecht lesbaren Fotos?",
-        "answer": "Das System markiert sie und bittet um ein neues Foto oder legt sie einer Person vor. Geraten wird nicht."
+        "answer": "Das System bittet sofort um ein neues Foto oder legt den Beleg einer Person vor. Geraten wird nicht."
       },
       {
         "type": "faq",
@@ -2803,8 +2829,8 @@ export const blogPosts: BlogPost[] = [
       },
       {
         "type": "faq",
-        "text": "Wo werden die Belege verarbeitet?",
-        "answer": "Das wird vor dem Start festgelegt: Wo die Daten verarbeitet werden, wer Zugriff hat und wie lange sie gespeichert bleiben."
+        "text": "Woran erkenne ich, ob sich das für uns lohnt?",
+        "answer": "Zähle, wie viele Belege pro Monat ankommen und wie viele davon eine Rückfrage brauchen. Kommen wenige auf einem Weg an, reicht oft eine feste Ablagestruktur. Kommen sie über mehrere Wege und sind Rückfragen Alltag, lohnt sich die Automatisierung."
       }
     ]
   },
@@ -2816,7 +2842,7 @@ export const blogPosts: BlogPost[] = [
     "excerpt": "Wie ein System Rechnung und Bestellung abgleicht, Abweichungen markiert und dem Team zur Freigabe vorlegt, statt jede Rechnung von Hand zu vergleichen.",
     "topicSlug": "ai-automation",
     "topic": "AI Automation",
-    "readTime": "5 Min. Lesezeit",
+    "readTime": "3 Min. Lesezeit",
     "featured": false,
     "publishedDate": "11. Dezember 2026",
     "author": "VentureLabs Team",
@@ -2830,44 +2856,74 @@ export const blogPosts: BlogPost[] = [
     "content": [
       {
         "type": "paragraph",
-        "text": "Bei der digitalen Rechnungsverarbeitung liest ein System die Rechnung, gleicht sie mit der Bestellung ab und markiert Abweichungen. Freigegeben wird von Menschen. Der Gewinn liegt darin, dass Abweichungen früh auffallen und unauffällige Rechnungen schnell durchlaufen."
+        "text": "Digitale Rechnungsverarbeitung heißt nicht nur, Eingangsrechnungen als PDF abzulegen. Wir bauen dir ein System, das jede Rechnung liest, mit Bestellung und Lieferschein abgleicht und dir genau zeigt, was abweicht. Die Freigabe bleibt bei dir."
       },
       {
         "type": "heading",
-        "text": "Wo die Zeit heute bleibt"
+        "text": "Das Problem: Wo deine Zeit heute bleibt"
       },
       {
         "type": "paragraph",
-        "text": "Jede Rechnung wird einzeln geöffnet, mit der Bestellung verglichen, nach der Freigabe gefragt und abgelegt. Abweichungen bei Menge oder Preis fallen oft erst auf, wenn die Zahlungsfrist fast abgelaufen ist."
+        "text": "Jede Rechnung wird einzeln geöffnet, mit der Bestellung verglichen, bei der zuständigen Person zur Freigabe angefragt und abgelegt. Das Vergleichen ist der kleinere Teil. Viel Zeit geht fürs Hinterherfragen drauf: Wer hat das bestellt? Ist die Ware angekommen?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Abweichungen bei Menge oder Preis fallen oft erst auf, wenn die Zahlungsfrist fast abgelaufen ist. Und jede Rechnung, die durchrutscht, kostet bares Geld."
       },
       {
         "type": "heading",
-        "text": "So läuft eine Rechnung danach"
+        "text": "Das kann eine KI übernehmen"
+      },
+      {
+        "type": "paragraph",
+        "text": "Eine KI liest Lieferant, Rechnungsnummer, Positionen, Beträge, Zahlungsziel und Bankverbindung, auch bei Lieferanten mit eigenem Layout. Sie erkennt doppelte Rechnungen, gleicht Mengen und Preise mit Bestellung und Lieferschein ab und markiert jede Abweichung. Sie erinnert an Freigabe und Skontofrist. Eine geänderte Bankverbindung oder ein ungewöhnlicher Betrag geht immer an eine Person."
+      },
+      {
+        "type": "heading",
+        "text": "So gehen wir vor"
+      },
+      {
+        "type": "paragraph",
+        "text": "Rechnungsprüfung ist so gut wie die Bestelldaten dahinter. Deshalb klären wir zuerst, wo deine Bestellungen stehen und wer was freigeben darf, und bauen erst dann."
       },
       {
         "type": "step",
-        "text": "Rechnung einlesen",
-        "body": "Die Rechnung kommt per Mail oder Upload an. Das System liest Lieferant, Positionen, Beträge und Zahlungsziel."
+        "text": "Check",
+        "body": "In ein bis zwei Tagen sehen wir uns an, woher deine Rechnungen kommen, wo die Bestellungen liegen und wer wann freigibt. Du bekommst eine Empfehlung, mit welchen Lieferanten du anfängst."
       },
       {
         "type": "step",
-        "text": "Mit der Bestellung abgleichen",
-        "body": "Es sucht die passende Bestellung und vergleicht Positionen, Mengen und Preise."
+        "text": "Build",
+        "body": "In einem vierwöchigen Sprint bauen wir den ersten Fall: Einlesen, Doppelte erkennen, Abgleich mit der Bestellung, Abweichungen markieren, Freigabe. Alles ist an dein Bestell- und Buchhaltungssystem angebunden."
       },
       {
         "type": "step",
-        "text": "Abweichungen markieren",
-        "body": "Stimmt etwas nicht, steht genau da, was abweicht: Menge, Preis oder fehlende Position."
+        "text": "Care",
+        "body": "Danach bleiben wir dran. Wir messen gemeinsam, wie viele Rechnungen ohne Nachfrage freigegeben werden, und nehmen weitere Lieferanten dazu."
       },
       {
-        "type": "step",
-        "text": "Zur Freigabe vorlegen",
-        "body": "Passende Rechnungen gehen mit Hinweis an die zuständige Person, abweichende mit Markierung. Nichts wird stillschweigend durchgewunken."
+        "type": "heading",
+        "text": "Dein System, deine Daten"
       },
       {
-        "type": "step",
-        "text": "Ablegen und weitergeben",
-        "body": "Nach der Freigabe wird die Rechnung abgelegt und an die Buchhaltung übergeben."
+        "type": "paragraph",
+        "text": "Rechnungen, Bestellungen und Lieferantendaten bleiben bei deiner Firma. Wir greifen sie nicht ab, wir liefern dir das System. Deine Buchhaltung lernt, Toleranzen und Freigabegrenzen selbst zu setzen und neue Lieferanten aufzunehmen, ohne dafür jedes Mal uns zu brauchen."
+      },
+      {
+        "type": "heading",
+        "text": "So sieht deine Lösung danach aus"
+      },
+      {
+        "type": "paragraph",
+        "text": "Eine Rechnung kommt per Mail an. Das System liest sie, findet die Bestellung und prüft Positionen, Mengen und Preise. Passt alles, geht sie mit Hinweis zur Freigabe. Weicht etwas ab, steht genau da, was abweicht, und die Person entscheidet."
+      },
+      {
+        "type": "paragraph",
+        "text": "Nichts wird bezahlt, ohne dass ein Mensch es freigegeben hat. Aber niemand muss mehr jede Rechnung selbst nachrechnen."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ein typisches Szenario, kein Kundenprojekt: Ein Händler bekommt zehn Rechnungen am Tag von denselben fünf Lieferanten. Acht passen zur Bestellung und gehen mit einem Klick durch. Bei zweien weicht der Preis ab, und das System zeigt die Zeile. Dein Team verhandelt nur diese zwei."
       },
       {
         "type": "heading",
@@ -2883,23 +2939,20 @@ export const blogPosts: BlogPost[] = [
       },
       {
         "type": "paragraph",
-        "text": "Unternehmen in Deutschland müssen elektronische Rechnungen empfangen können. Ein System zur Rechnungsverarbeitung sollte deshalb strukturierte Rechnungen ebenso lesen wie PDF."
+        "text": "Unternehmen in Deutschland müssen elektronische Rechnungen seit dem 1. Januar 2025 empfangen können. Für das Ausstellen gelten Übergangsfristen bis 2027 und 2028. Das System liest deshalb strukturierte Rechnungen ebenso wie PDF."
       },
       {
         "type": "heading",
-        "text": "Voraussetzungen"
+        "text": "Du willst das für deine Firma?"
       },
       {
         "type": "paragraph",
-        "text": "Bestellungen müssen an einer Stelle auffindbar sein, sonst gibt es nichts zum Abgleichen. Eine Regel dafür, wer ab welchem Betrag freigibt, spart später Diskussionen."
+        "text": "Dann ruf uns an. In einem ersten Gespräch klären wir, wo bei dir der größte Hebel liegt, und sagen dir ehrlich, ob sich ein eigenes System lohnt."
       },
       {
-        "type": "heading",
-        "text": "Womit anfangen"
-      },
-      {
-        "type": "paragraph",
-        "text": "Mit den Lieferanten, von denen die meisten Rechnungen kommen und deren Bestellungen sauber vorliegen. Eine einfache Messgröße ist der Anteil der Rechnungen, die ohne Nachfrage freigegeben werden."
+        "type": "link",
+        "text": "Ruf uns an: Gespräch vereinbaren",
+        "href": "/kontakt"
       },
       {
         "type": "link",
@@ -2923,7 +2976,7 @@ export const blogPosts: BlogPost[] = [
       {
         "type": "faq",
         "text": "Was, wenn es zur Rechnung keine Bestellung gibt?",
-        "answer": "Dann wird sie als Sonderfall markiert und einer Person vorgelegt. Das kommt vor, etwa bei Verträgen oder Kleinbeträgen."
+        "answer": "Dann wird sie als Sonderfall markiert und einer Person vorgelegt. Wo das häufig vorkommt, lohnt eine eigene Regel."
       },
       {
         "type": "faq",
@@ -2932,13 +2985,13 @@ export const blogPosts: BlogPost[] = [
       },
       {
         "type": "faq",
-        "text": "Funktioniert das auch bei vielen Lieferanten mit eigenen Layouts?",
-        "answer": "Ja, das Lesen der Rechnungen ist dafür ausgelegt. Seltene Layouts landen anfangs öfter zur Prüfung bei einer Person."
+        "text": "Funktioniert das bei vielen Lieferanten mit eigenen Layouts?",
+        "answer": "Ja. Seltene Layouts landen anfangs öfter zur Prüfung bei einer Person, mit der Zeit werden es weniger."
       },
       {
         "type": "faq",
-        "text": "Wie sicher ist der Abgleich?",
-        "answer": "Er ist so gut wie die Bestelldaten dahinter. Unsichere Fälle werden vorgelegt, nicht entschieden."
+        "text": "Erkennt das System gefälschte Rechnungen?",
+        "answer": "Es erkennt Auffälligkeiten wie eine geänderte Bankverbindung, einen unbekannten Lieferanten oder einen ungewöhnlichen Betrag und legt sie vor. Eine Garantie gegen Betrug ist das nicht, deshalb bleibt die Freigabe bei Menschen."
       }
     ]
   },
@@ -2950,7 +3003,7 @@ export const blogPosts: BlogPost[] = [
     "excerpt": "Wie Stunden per Chat oder Sprachnachricht erfasst und dem richtigen Projekt zugeordnet werden, und was dafür festgelegt sein muss.",
     "topicSlug": "ai-automation",
     "topic": "AI Automation",
-    "readTime": "5 Min. Lesezeit",
+    "readTime": "3 Min. Lesezeit",
     "featured": false,
     "publishedDate": "11. Dezember 2026",
     "author": "VentureLabs Team",
@@ -2964,15 +3017,15 @@ export const blogPosts: BlogPost[] = [
     "content": [
       {
         "type": "paragraph",
-        "text": "Wer im Handwerk oder auf Baustellen arbeitet, hat selten Zeit für eine App mit vielen Feldern. Zeiterfassung per Chat oder Sprachnachricht senkt die Hürde: Das Team meldet Stunden, das System ordnet sie dem Projekt zu und fragt nach, wenn etwas unklar ist."
+        "text": "Zeiterfassung im Handwerk scheitert selten am Willen, sondern an der App mit zu vielen Feldern. Wir bauen dir eine Zeiterfassung, bei der dein Team Stunden in einem Satz meldet, per Chat oder Sprachnachricht. Den Rest erledigt das System."
       },
       {
         "type": "heading",
-        "text": "Wo die Zeit heute bleibt"
+        "text": "Das Problem: Wo deine Zeit heute bleibt"
       },
       {
         "type": "paragraph",
-        "text": "Stunden werden am Freitag aus dem Gedächtnis nachgetragen, auf Zetteln gesammelt oder von der Büroleitung hinterhertelefoniert. Das kostet Zeit im Büro, und die Zahlen sind am Ende ungenau."
+        "text": "Stunden werden am Freitag aus dem Gedächtnis nachgetragen, auf Zetteln gesammelt oder von der Büroleitung hinterhertelefoniert. Das kostet Zeit im Büro, und die Zahlen sind am Ende ungenau. Für Nachkalkulation und Rechnungsstellung sind ungenaue Stunden ein echtes Problem."
       },
       {
         "type": "paragraph",
@@ -2980,32 +3033,58 @@ export const blogPosts: BlogPost[] = [
       },
       {
         "type": "heading",
-        "text": "So läuft eine Meldung danach"
+        "text": "Das kann eine KI übernehmen"
+      },
+      {
+        "type": "paragraph",
+        "text": "Eine KI versteht Meldungen wie „Heute 8 Stunden bei Müller, Bad“, auch gesprochen und mit Baustellenlärm im Hintergrund. Sie ordnet Person, Datum und Projekt zu und fragt nach, wenn zwei Projekte passen oder die Meldung nicht zum Einsatzplan passt. Abends erinnert sie, wer noch nichts gemeldet hat, und bereitet die Stunden für Lohn, Rechnung und Nachkalkulation auf."
+      },
+      {
+        "type": "heading",
+        "text": "So gehen wir vor"
+      },
+      {
+        "type": "paragraph",
+        "text": "Eine Zeiterfassung, die das Team nicht nutzt, ist wertlos. Deshalb bauen wir sie in den Kanal, den deine Leute schon auf dem Handy haben, und nach den Regeln, die in deinem Betrieb gelten."
       },
       {
         "type": "step",
-        "text": "Melden",
-        "body": "Das Team schreibt oder spricht in den Chat, den es ohnehin nutzt: „Heute 8 Stunden bei Müller, Bad.“"
+        "text": "Check",
+        "body": "In ein bis zwei Tagen klären wir, welchen Kanal dein Team nutzt, wie deine Projekte heißen und welche Regeln für Pausen, Fahrzeiten und Freigaben gelten."
       },
       {
         "type": "step",
-        "text": "Verstehen",
-        "body": "Das System erkennt Person, Datum, Stunden und Projekt, auch bei Sprachnachrichten."
+        "text": "Build",
+        "body": "In einem vierwöchigen Sprint bauen wir den ersten Fall: Meldung per Chat oder Sprache, Zuordnung zum Projekt, Rückfragen, Auswertung. Die Stunden landen in dem System, das du schon nutzt."
       },
       {
         "type": "step",
-        "text": "Nachfragen",
-        "body": "Fehlt etwas oder passt es nicht zum Einsatzplan, fragt es kurz nach, statt zu raten."
+        "text": "Care",
+        "body": "Danach bleiben wir dran. Wir schauen gemeinsam, wie viele Stunden am selben Tag gemeldet werden, und schärfen nach."
       },
       {
-        "type": "step",
-        "text": "Zuordnen",
-        "body": "Die Stunden werden dem Projekt oder der Kostenstelle zugeordnet."
+        "type": "heading",
+        "text": "Dein System, deine Daten"
       },
       {
-        "type": "step",
-        "text": "Auswerten",
-        "body": "Ausgewertet wird nach euren Regeln, etwa für Lohn, Rechnungsstellung oder Nachkalkulation."
+        "type": "paragraph",
+        "text": "Die Stunden deiner Leute bleiben bei deiner Firma. Wir greifen sie nicht ab, wir liefern dir das System. Deine Büroleitung lernt, Projekte anzulegen und Regeln für Pausen und Fahrzeiten selbst anzupassen, wenn sich im Betrieb etwas ändert."
+      },
+      {
+        "type": "heading",
+        "text": "So sieht deine Lösung danach aus"
+      },
+      {
+        "type": "paragraph",
+        "text": "Dein Team meldet am Abend in einem Satz, wo es war. Das System versteht die Meldung, fragt nach, wenn etwas unklar ist, und ordnet die Stunden dem Projekt zu. Die Büroleitung sieht am nächsten Morgen den aktuellen Stand, statt freitags Zettel zu sammeln."
+      },
+      {
+        "type": "paragraph",
+        "text": "Zu jedem Eintrag bleibt sichtbar, wer ihn wann gemeldet oder geändert hat. Die Meldung ist ein Vorschlag, den die Büroleitung prüfen kann."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ein typisches Szenario, kein Kundenprojekt: Ein Sanitärbetrieb mit zwölf Leuten meldet Stunden bisher auf Zetteln. Nach der Umstellung schreibt jeder abends einen Satz in den Teamchat. Die Büroleitung korrigiert nur noch die Fälle, die das System als unklar markiert hat."
       },
       {
         "type": "heading",
@@ -3013,7 +3092,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         "type": "paragraph",
-        "text": "Korrekturen, Freigaben der Stunden und alles, was Lohn oder Abrechnung betrifft. Die Meldung ist ein Vorschlag, der geprüft werden kann."
+        "text": "Korrekturen, Freigaben der Stunden und alles, was Lohn oder Abrechnung betrifft. Wer die Zeiten sehen darf, legen wir vorab als Rechte fest."
       },
       {
         "type": "heading",
@@ -3025,19 +3104,16 @@ export const blogPosts: BlogPost[] = [
       },
       {
         "type": "heading",
-        "text": "Voraussetzungen"
+        "text": "Du willst das für deine Firma?"
       },
       {
         "type": "paragraph",
-        "text": "Eine Liste der Projekte mit eindeutigen Namen, ein Kanal, den das Team schon nutzt, und eine Regel, bis wann Stunden gemeldet sein müssen."
+        "text": "Dann ruf uns an. In einem ersten Gespräch klären wir, wo bei dir der größte Hebel liegt, und sagen dir ehrlich, ob sich ein eigenes System lohnt."
       },
       {
-        "type": "heading",
-        "text": "Womit anfangen"
-      },
-      {
-        "type": "paragraph",
-        "text": "Mit einem Team oder einer Baustelle, die bereit ist, es auszuprobieren. Eine einfache Messgröße ist der Anteil der Stunden, die am selben Tag gemeldet werden."
+        "type": "link",
+        "text": "Ruf uns an: Gespräch vereinbaren",
+        "href": "/kontakt"
       },
       {
         "type": "link",
@@ -3066,17 +3142,17 @@ export const blogPosts: BlogPost[] = [
       {
         "type": "faq",
         "text": "Was passiert mit Sprachnachrichten?",
-        "answer": "Sie werden in Text umgewandelt und wie eine Chatnachricht ausgewertet. Wo die Verarbeitung läuft und wie lange die Aufnahme bleibt, wird vorab festgelegt."
+        "answer": "Sie werden in Text umgewandelt und wie eine Chatnachricht ausgewertet. Wo die Verarbeitung läuft und wie lange die Aufnahme bleibt, legen wir vorab fest."
       },
       {
         "type": "faq",
         "text": "Ersetzt das unsere Zeiterfassungssoftware?",
-        "answer": "Nicht zwingend. Die Stunden können in dem System landen, das ihr schon nutzt."
+        "answer": "Nicht zwingend. Die Stunden können in dem System landen, das du schon nutzt."
       },
       {
         "type": "faq",
-        "text": "Wer sieht die Zeiten?",
-        "answer": "Das legt ihr über Rechte fest, zum Beispiel pro Person, Projekt oder Rolle."
+        "text": "Ist das ein Kontrollinstrument?",
+        "answer": "Nein. Auffälligkeiten wie ein Einsatz an zwei Orten zur selben Zeit werden markiert und mit der Person geklärt, nicht automatisch korrigiert."
       }
     ]
   },
@@ -3088,7 +3164,7 @@ export const blogPosts: BlogPost[] = [
     "excerpt": "Wie Antrag, Vertretungsprüfung, Freigabe und Kalendereintrag zusammen laufen, statt dass Anträge per Mail, Zettel und Chat verteilt sind.",
     "topicSlug": "ai-automation",
     "topic": "AI Automation",
-    "readTime": "5 Min. Lesezeit",
+    "readTime": "3 Min. Lesezeit",
     "featured": false,
     "publishedDate": "11. Dezember 2026",
     "author": "VentureLabs Team",
@@ -3102,39 +3178,74 @@ export const blogPosts: BlogPost[] = [
     "content": [
       {
         "type": "paragraph",
-        "text": "Wer „Urlaubsantrag“ sucht, will meist eine Vorlage. Dieser Artikel richtet sich an alle, die sie ersetzen wollen: Ein digitaler Urlaubsantrag verbindet Antrag, Vertretungsprüfung, Freigabe und Kalender zu einem Ablauf, damit niemand mehr Zettel und Chatnachrichten abgleicht."
+        "text": "Einen Urlaubsantrag digitalisieren heißt mehr, als das Formular als PDF zu verschicken. Wir bauen dir einen Ablauf, in dem Antrag, Vertretungsprüfung, Freigabe und Kalender zusammenlaufen, ohne dass jemand Zettel und Chatnachrichten abgleicht."
       },
       {
         "type": "heading",
-        "text": "Wo die Zeit heute bleibt"
+        "text": "Das Problem: Wo deine Zeit heute bleibt"
       },
       {
         "type": "paragraph",
-        "text": "Anträge kommen per Mail, Zettel oder Chat. Jemand prüft, ob die Vertretung steht, fragt bei der Leitung nach, trägt den Urlaub in den Kalender ein und bestätigt dem Team. Jeder Schritt ist klein, zusammen kosten sie Nerven und Zeit."
+        "text": "Anträge kommen per Mail, Zettel oder Chat. Jemand prüft, ob die Vertretung steht, fragt bei der Leitung nach, trägt den Urlaub in den Kalender ein und bestätigt dem Team. Jeder Schritt ist klein, zusammen kosten sie Nerven."
+      },
+      {
+        "type": "paragraph",
+        "text": "Besonders teuer sind die Fälle, in denen zwei Anträge für denselben Zeitraum nacheinander freigegeben werden, weil niemand den ersten im Blick hatte."
       },
       {
         "type": "heading",
-        "text": "So läuft ein Antrag danach"
+        "text": "Das kann eine KI übernehmen"
+      },
+      {
+        "type": "paragraph",
+        "text": "Eine KI nimmt den Antrag in dem Kanal entgegen, den dein Team ohnehin nutzt, auch als freie Nachricht. Sie prüft Fristen, Resturlaub, Sperrzeiten und ob die Vertretung selbst frei ist, und zeigt, wer im selben Zeitraum noch fehlt. Nach der Freigabe trägt sie den Urlaub in den Kalender ein und gibt der Person Bescheid."
+      },
+      {
+        "type": "heading",
+        "text": "So gehen wir vor"
+      },
+      {
+        "type": "paragraph",
+        "text": "Urlaubsregeln stehen in den meisten Betrieben nirgends, sie stecken im Kopf der Büroleitung. Unser erster Schritt ist deshalb, sie mit dir aufzuschreiben."
       },
       {
         "type": "step",
-        "text": "Antrag stellen",
-        "body": "Die Person nennt Zeitraum und Vertretung, in dem Kanal, den das Team ohnehin nutzt."
+        "text": "Check",
+        "body": "In ein bis zwei Tagen schreiben wir mit dir die Regeln auf, die heute im Kopf der Büroleitung stecken: Fristen, Sperrzeiten, Vertretungen, Freigabe, unterschiedliche Modelle wie Teilzeit oder Schicht."
       },
       {
         "type": "step",
-        "text": "Regeln prüfen",
-        "body": "Das System prüft Fristen, Resturlaub, Sperrzeiten und ob die Vertretung selbst frei ist."
+        "text": "Build",
+        "body": "In einem vierwöchigen Sprint bauen wir den Ablauf im Kanal, den dein Team nutzt, und binden den Kalender und gegebenenfalls deine HR-Software an."
       },
       {
         "type": "step",
-        "text": "Zur Freigabe vorlegen",
-        "body": "Die zuständige Person bekommt den Antrag mit allen Angaben und entscheidet."
+        "text": "Care",
+        "body": "Danach bleiben wir dran. Wir schauen gemeinsam, wie viele Anträge ohne Rückfrage durchlaufen, und passen Regeln an, wenn sich etwas ändert."
       },
       {
-        "type": "step",
-        "text": "Eintragen und bestätigen",
-        "body": "Nach der Freigabe steht der Urlaub im Kalender, und die Person bekommt Bescheid."
+        "type": "heading",
+        "text": "Dein System, deine Daten"
+      },
+      {
+        "type": "paragraph",
+        "text": "Abwesenheiten und Urlaubskonten bleiben bei deiner Firma. Wir greifen sie nicht ab, wir liefern dir das System. Deine Personalverantwortlichen lernen, Sperrzeiten, Vertretungen und Regeln selbst zu ändern, etwa wenn ein neues Team dazukommt."
+      },
+      {
+        "type": "heading",
+        "text": "So sieht deine Lösung danach aus"
+      },
+      {
+        "type": "paragraph",
+        "text": "Ein Antrag kommt als Nachricht: „Urlaub vom 4. bis 15. August, Vertretung Anna.“ Das System prüft die Regeln und zeigt der Freigabe, wer sonst noch fehlt. Mit einem Klick ist der Urlaub genehmigt, im Kalender eingetragen und der Resturlaub angepasst."
+      },
+      {
+        "type": "paragraph",
+        "text": "Niemand sucht mehr nach dem Zettel, und doppelt vergebene Zeiträume fallen vor der Freigabe auf."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ein typisches Szenario, kein Kundenprojekt: Ein Betrieb mit 25 Leuten und drei Teams verwaltet Urlaub bisher per Mail und Wandkalender. Nach der Umstellung stellt jeder den Antrag im Teamchat, die Teamleitung sieht sofort, wer in der Zeit fehlt, und der Kalender pflegt sich selbst."
       },
       {
         "type": "heading",
@@ -3142,7 +3253,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         "type": "paragraph",
-        "text": "Die Entscheidung. Das System kann zeigen, dass drei Leute gleichzeitig fehlen würden, es entscheidet nicht, wer zuerst Urlaub bekommt. Auch Sonderfälle wie Elternzeit oder unbezahlter Urlaub gehören in Menschenhand."
+        "text": "Die Entscheidung. Das System kann zeigen, dass drei Leute gleichzeitig fehlen würden, es entscheidet nicht, wer zuerst Urlaub bekommt. Sonderfälle wie Elternzeit oder unbezahlter Urlaub bleiben in Menschenhand."
       },
       {
         "type": "heading",
@@ -3150,23 +3261,20 @@ export const blogPosts: BlogPost[] = [
       },
       {
         "type": "paragraph",
-        "text": "Urlaubsdaten sind personenbezogene Daten. Wer was sehen darf, regelt ihr über Rechte, und wo es einen Betriebsrat gibt, gehört er früh dazu."
+        "text": "Urlaubsdaten sind personenbezogene Daten. Wer was sehen darf, legen wir über Rechte fest, und wo es einen Betriebsrat gibt, gehört er früh dazu. Für das Team reicht oft zu sehen, dass jemand fehlt, ohne den Grund."
       },
       {
         "type": "heading",
-        "text": "Voraussetzungen"
+        "text": "Du willst das für deine Firma?"
       },
       {
         "type": "paragraph",
-        "text": "Klare Regeln, die sich aufschreiben lassen: Fristen, Sperrzeiten, Vertretungen, wer freigibt. Was heute nur im Kopf der Büroleitung steckt, muss vorher auf Papier."
+        "text": "Dann ruf uns an. In einem ersten Gespräch klären wir, wo bei dir der größte Hebel liegt, und sagen dir ehrlich, ob sich ein eigenes System lohnt."
       },
       {
-        "type": "heading",
-        "text": "Womit anfangen"
-      },
-      {
-        "type": "paragraph",
-        "text": "Mit einem Team, dessen Regeln einfach sind. Eine Messgröße: wie viele Anträge ohne Rückfrage durchlaufen."
+        "type": "link",
+        "text": "Ruf uns an: Gespräch vereinbaren",
+        "href": "/kontakt"
       },
       {
         "type": "link",
@@ -3190,17 +3298,22 @@ export const blogPosts: BlogPost[] = [
       {
         "type": "faq",
         "text": "Brauchen wir dafür eine HR-Software?",
-        "answer": "Nicht unbedingt. Der Ablauf kann in Kalender und Chat laufen, die ihr schon nutzt, oder an eine vorhandene Software andocken."
+        "answer": "Nicht unbedingt. Der Ablauf kann in Kalender und Chat laufen, die du schon nutzt, oder an eine vorhandene Software andocken."
       },
       {
         "type": "faq",
         "text": "Kann das System Anträge selbst genehmigen?",
-        "answer": "Nur, wenn ihr das für klare Fälle festlegt, zum Beispiel einen Tag Urlaub ohne Überschneidung. Im Zweifel geht der Antrag an eine Person."
+        "answer": "Nur, wenn du das für klare Fälle festlegst, zum Beispiel einen Tag Urlaub ohne Überschneidung. Im Zweifel geht der Antrag an eine Person."
       },
       {
         "type": "faq",
         "text": "Was ist mit Mitarbeitenden ohne Smartphone?",
         "answer": "Der Antrag kann auch über eine Vertrauensperson oder am Rechner gestellt werden."
+      },
+      {
+        "type": "faq",
+        "text": "Wie geht das System mit Resturlaub und Übertrag um?",
+        "answer": "Es rechnet nach den Regeln, die du hinterlegst, und zeigt den Stand beim Antrag. Welche Regeln gelten, legt dein Arbeitsvertrag oder deine Betriebsvereinbarung fest, nicht das System."
       },
       {
         "type": "faq",
@@ -3217,7 +3330,7 @@ export const blogPosts: BlogPost[] = [
     "excerpt": "Wie Anfragen sortiert und Antworten in deinem Ton vorbereitet werden, und warum gesendet wird, erst wenn ein Mensch zustimmt.",
     "topicSlug": "ai-automation",
     "topic": "AI Automation",
-    "readTime": "6 Min. Lesezeit",
+    "readTime": "3 Min. Lesezeit",
     "featured": false,
     "publishedDate": "11. Dezember 2026",
     "author": "VentureLabs Team",
@@ -3231,39 +3344,74 @@ export const blogPosts: BlogPost[] = [
     "content": [
       {
         "type": "paragraph",
-        "text": "KI im Kundenservice hilft im Mittelstand am meisten bei den immer gleichen Anfragen: Sie werden sortiert, die Antwort wird in eurem Ton vorbereitet, und ein Mensch gibt frei. Das spart das erneute Schreiben, ohne dass die Kundschaft mit einer Maschine allein bleibt."
+        "text": "KI im Kundenservice lohnt sich im Mittelstand dort, wo du jeden Tag dieselben Antworten neu schreibst. Wir bauen dir ein System, das Anfragen sortiert und die Antwort in deinem Ton vorbereitet. Ein Mensch gibt frei, die Kundschaft bleibt nie mit einer Maschine allein."
       },
       {
         "type": "heading",
-        "text": "Wo die Zeit heute bleibt"
+        "text": "Das Problem: Wo deine Zeit heute bleibt"
       },
       {
         "type": "paragraph",
         "text": "Anfragen stapeln sich im Postfach. Ein großer Teil fragt dasselbe: Lieferstatus, Öffnungszeiten, Rechnungskopie, Angebotsstand. Jede Antwort wird neu geschrieben, und die dringenden Fälle liegen irgendwo in der Mitte."
       },
       {
+        "type": "paragraph",
+        "text": "Wer dann in Eile antwortet, schreibt knapper und ungenauer, als er möchte."
+      },
+      {
         "type": "heading",
-        "text": "So läuft eine Anfrage danach"
+        "text": "Das kann eine KI übernehmen"
+      },
+      {
+        "type": "paragraph",
+        "text": "Eine KI erkennt Thema, Dringlichkeit und Kunde und schlägt dazu nach, was ihr schon wisst: Auftragsstatus, Lieferdatum, frühere Mails. Sie trennt Routinefragen von Fällen, die geprüft werden müssen, und von solchen, die nie vorbereitet werden, etwa Beschwerden. Für die Routine schreibt sie einen Entwurf in eurem Ton und lernt aus dem, was ihr daran ändert."
+      },
+      {
+        "type": "heading",
+        "text": "So gehen wir vor"
+      },
+      {
+        "type": "paragraph",
+        "text": "Ein Entwurf ist nur gut, wenn er nach euch klingt und die richtigen Daten enthält. Deshalb bauen wir ihn aus euren echten früheren Antworten und binden die Systeme an, in denen eure Daten liegen."
       },
       {
         "type": "step",
-        "text": "Anfrage lesen",
-        "body": "Das System erkennt Thema, Dringlichkeit und Kundin oder Kunde."
+        "text": "Check",
+        "body": "In ein bis zwei Tagen sehen wir uns deine Anfragen an: Welche kommen am häufigsten, wo liegen die Antworten, was darf nie automatisch vorbereitet werden, etwa Beschwerden oder Rechtliches?"
       },
       {
         "type": "step",
-        "text": "Sortieren",
-        "body": "Die Anfrage geht an das richtige Team, Dringendes zuerst."
+        "text": "Build",
+        "body": "In einem vierwöchigen Sprint bauen wir den Ablauf für die erste Anfrageart und binden Postfach und das System an, in dem die Daten liegen. Daten im Entwurf stammen aus deinen Systemen, nicht aus dem Gedächtnis des Modells."
       },
       {
         "type": "step",
-        "text": "Antwort vorbereiten",
-        "body": "Aus euren früheren Antworten und Unterlagen entsteht ein Entwurf in eurem Ton, mit den Daten, die es braucht."
+        "text": "Care",
+        "body": "Danach schauen wir gemeinsam auf deine Änderungen am Entwurf und schärfen Vorlagen und Regeln nach."
       },
       {
-        "type": "step",
-        "text": "Freigeben",
-        "body": "Eine Person prüft, ändert und sendet. Ohne Zustimmung geht nichts raus."
+        "type": "heading",
+        "text": "Dein System, deine Daten"
+      },
+      {
+        "type": "paragraph",
+        "text": "Kundenanfragen und Antworten bleiben bei deiner Firma. Wir greifen sie nicht ab, wir liefern dir das System. Dein Team lernt, Vorlagen, Ton und die Liste der Tabu-Fälle selbst anzupassen."
+      },
+      {
+        "type": "heading",
+        "text": "So sieht deine Lösung danach aus"
+      },
+      {
+        "type": "paragraph",
+        "text": "Eine Anfrage kommt an, das System ordnet sie ein und schlägt eine Antwort vor, mit dem aktuellen Lieferstatus aus deinem System. Du liest, änderst bei Bedarf und sendest. Ohne deine Freigabe geht nichts raus."
+      },
+      {
+        "type": "paragraph",
+        "text": "Was du am Entwurf änderst, zeigt dem System, wo es noch danebenliegt. Mit der Zeit musst du weniger ändern."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ein typisches Szenario, kein Kundenprojekt: Ein Händler beantwortet täglich 40 Mails, ein Großteil zu Lieferstatus und Rechnungskopien. Nach der Umstellung liegen für diese Fälle fertige Entwürfe bereit. Das Team nimmt sich die Zeit für Reklamationen und Beratung."
       },
       {
         "type": "heading",
@@ -3275,27 +3423,16 @@ export const blogPosts: BlogPost[] = [
       },
       {
         "type": "heading",
-        "text": "Chatbot oder Agent?"
+        "text": "Du willst das für deine Firma?"
       },
       {
         "type": "paragraph",
-        "text": "Ein Chatbot beantwortet Fragen direkt. Ein Agent, der Entwürfe vorbereitet und Daten nachschlägt, kann mehr, braucht aber klare Grenzen. Der Unterschied steht im Artikel zu KI-Agent und Chatbot."
+        "text": "Dann ruf uns an. In einem ersten Gespräch klären wir, wo bei dir der größte Hebel liegt, und sagen dir ehrlich, ob sich ein eigenes System lohnt."
       },
       {
-        "type": "heading",
-        "text": "Voraussetzungen"
-      },
-      {
-        "type": "paragraph",
-        "text": "Eine Ablage mit euren bisherigen Antworten, eine Liste der häufigsten Anfragearten und die Regel, was nie automatisch beantwortet wird."
-      },
-      {
-        "type": "heading",
-        "text": "Womit anfangen"
-      },
-      {
-        "type": "paragraph",
-        "text": "Mit der Anfrageart, die am häufigsten vorkommt und wenig Sonderfälle hat. Eine einfache Messgröße ist, wie viel am Entwurf vor dem Senden noch geändert wird."
+        "type": "link",
+        "text": "Ruf uns an: Gespräch vereinbaren",
+        "href": "/kontakt"
       },
       {
         "type": "link",
@@ -3324,7 +3461,7 @@ export const blogPosts: BlogPost[] = [
       {
         "type": "faq",
         "text": "Merkt die Kundschaft, dass eine KI mitgeschrieben hat?",
-        "answer": "Der Entwurf wird in eurem Ton vorbereitet und von einer Person geprüft und gesendet. Ob und wie ihr den Einsatz nennt, entscheidet ihr."
+        "answer": "Der Entwurf wird in deinem Ton vorbereitet und von einer Person geprüft und gesendet. Ob und wie du den Einsatz nennst, entscheidest du."
       },
       {
         "type": "faq",
@@ -3333,13 +3470,18 @@ export const blogPosts: BlogPost[] = [
       },
       {
         "type": "faq",
-        "text": "Welche Systeme lassen sich anbinden?",
-        "answer": "Das hängt von eurem Postfach, Ticket- oder CRM-System ab und wird vorab geklärt."
+        "text": "Was ist der Unterschied zu einem Chatbot?",
+        "answer": "Ein Chatbot antwortet direkt. Hier bereitet ein System Entwürfe vor, die ein Mensch freigibt. Mehr dazu im Beitrag KI-Agent oder Chatbot."
       },
       {
         "type": "faq",
         "text": "Wie viele Anfragen müssen es sein, damit es sich lohnt?",
         "answer": "Eine feste Zahl gibt es nicht. Wichtiger ist, dass ein großer Teil der Anfragen sich wiederholt."
+      },
+      {
+        "type": "faq",
+        "text": "Was, wenn das System etwas Falsches schreibt?",
+        "answer": "Dafür gibt es die Freigabe: Ein Mensch liest, bevor etwas rausgeht. Fehler, die dort auffallen, zeigen, welche Regel oder Quelle ergänzt werden muss."
       }
     ]
   },
@@ -3351,7 +3493,7 @@ export const blogPosts: BlogPost[] = [
     "excerpt": "Wie überfällige Rechnungen erkannt und Erinnerungen vorbereitet werden, wobei dein Team bestätigt, bevor etwas rausgeht.",
     "topicSlug": "ai-automation",
     "topic": "AI Automation",
-    "readTime": "5 Min. Lesezeit",
+    "readTime": "3 Min. Lesezeit",
     "featured": false,
     "publishedDate": "11. Dezember 2026",
     "author": "VentureLabs Team",
@@ -3365,15 +3507,15 @@ export const blogPosts: BlogPost[] = [
     "content": [
       {
         "type": "paragraph",
-        "text": "Beim automatisierten Mahnwesen erkennt ein System überfällige Rechnungen und bereitet die passende Erinnerung vor. Dein Team bestätigt, bevor sie rausgeht. Stufen und Ton legst du fest."
+        "text": "Im Mahnwesen fallen überfällige Rechnungen oft erst auf, wenn jemand zufällig in die Liste schaut. Wir bauen dir ein System, das Überfälliges täglich erkennt und die passende Erinnerung vorbereitet. Dein Team bestätigt, bevor sie rausgeht."
       },
       {
         "type": "heading",
-        "text": "Wo die Zeit heute bleibt"
+        "text": "Das Problem: Wo deine Zeit heute bleibt"
       },
       {
         "type": "paragraph",
-        "text": "Überfällige Rechnungen fallen auf, wenn jemand zufällig in die Liste schaut. Dann wird der Zahlungseingang geprüft, der Kontakt gesucht, ein Text formuliert und nachgehalten. Je später das passiert, desto länger bleibt das Geld aus."
+        "text": "Erst wird der Zahlungseingang geprüft, dann der Kontakt gesucht, ein Text formuliert und nachgehalten. Je später das passiert, desto länger bleibt das Geld aus. Und je unregelmäßiger gemahnt wird, desto unangenehmer wird es: Der eine Kunde bekommt nach drei Tagen eine Mail, der andere nach drei Monaten."
       },
       {
         "type": "paragraph",
@@ -3381,32 +3523,58 @@ export const blogPosts: BlogPost[] = [
       },
       {
         "type": "heading",
-        "text": "So läuft eine Mahnung danach"
+        "text": "Das kann eine KI übernehmen"
+      },
+      {
+        "type": "paragraph",
+        "text": "Eine KI gleicht jeden Tag Rechnungen mit Zahlungseingängen ab und erkennt Überfälliges, Teilzahlungen und bestrittene Rechnungen. Sie bestimmt aus Alter und Verlauf die Stufe und bereitet die Erinnerung im vereinbarten Ton vor, mit Rechnungsnummer, Betrag und Zahlungsweg. Danach hält sie die Frist nach und meldet sich, wenn nichts passiert."
+      },
+      {
+        "type": "heading",
+        "text": "So gehen wir vor"
+      },
+      {
+        "type": "paragraph",
+        "text": "Eine falsche Mahnung an einen guten Kunden kostet mehr als eine späte. Deshalb beginnen wir mit sauberen Zahlungsdaten und der freundlichsten Stufe, nicht mit allen Stufen auf einmal."
       },
       {
         "type": "step",
-        "text": "Überfälliges erkennen",
-        "body": "Das System gleicht Rechnungen mit Zahlungseingängen ab und meldet, was über dem Zahlungsziel liegt."
+        "text": "Check",
+        "body": "In ein bis zwei Tagen klären wir, wo deine Rechnungen und Zahlungseingänge liegen, wie heute gemahnt wird und welche Kundengruppen es gibt."
       },
       {
         "type": "step",
-        "text": "Fall prüfen",
-        "body": "Es zeigt Kontakt, Verlauf und bisherige Erinnerungen, etwa ob schon eine Teilzahlung eingegangen ist."
+        "text": "Build",
+        "body": "In einem vierwöchigen Sprint bauen wir die erste Stufe, die freundliche Erinnerung, und binden Buchhaltung und Postfach an. Weitere Stufen kommen dazu, sobald die erste zuverlässig läuft."
       },
       {
         "type": "step",
-        "text": "Erinnerung vorbereiten",
-        "body": "Je nach Stufe entsteht ein Entwurf im vereinbarten Ton: freundliche Erinnerung, erste Mahnung, weitere Schritte."
+        "text": "Care",
+        "body": "Danach bleiben wir dran. Wir messen gemeinsam, wie schnell nach der Fälligkeit die erste Erinnerung rausgeht, und passen Stufen und Ton an."
       },
       {
-        "type": "step",
-        "text": "Bestätigen",
-        "body": "Dein Team prüft und bestätigt. Erst danach wird gesendet."
+        "type": "heading",
+        "text": "Dein System, deine Daten"
       },
       {
-        "type": "step",
-        "text": "Nachhalten",
-        "body": "Das System merkt sich Fristen und meldet sich, wenn nichts passiert."
+        "type": "paragraph",
+        "text": "Rechnungen, Zahlungen und Kundendaten bleiben bei deiner Firma. Wir greifen sie nicht ab, wir liefern dir das System. Deine Buchhaltung lernt, Stufen, Fristen und den Ton je Kundengruppe selbst zu pflegen."
+      },
+      {
+        "type": "heading",
+        "text": "So sieht deine Lösung danach aus"
+      },
+      {
+        "type": "paragraph",
+        "text": "Jeden Morgen liegt eine kurze Liste bereit: Diese Rechnungen sind überfällig, hier sind die vorbereiteten Erinnerungen. Dein Team prüft, bestätigt oder überspringt eine. Erst dann wird gesendet, und das System merkt sich die nächste Frist."
+      },
+      {
+        "type": "paragraph",
+        "text": "Strittige Rechnungen und Fälle mit Teilzahlung werden nicht gemahnt, sondern bleiben bei einer Person."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ein typisches Szenario, kein Kundenprojekt: Ein Dienstleister mit 150 offenen Rechnungen mahnt bisher, wenn Zeit ist. Nach der Umstellung geht die erste freundliche Erinnerung gleichmäßig wenige Tage nach der Fälligkeit raus, nach Bestätigung durch das Team."
       },
       {
         "type": "heading",
@@ -3422,23 +3590,20 @@ export const blogPosts: BlogPost[] = [
       },
       {
         "type": "paragraph",
-        "text": "Zahlungsverzug, Fristen und Mahngebühren folgen rechtlichen Regeln. Die Stufen und Fristen sollten mit Steuerberatung oder Rechtsberatung abgestimmt sein, bevor sie ins System kommen."
+        "text": "Gegenüber Unternehmen gerät ein Schuldner spätestens 30 Tage nach Fälligkeit und Zugang der Rechnung in Verzug, auch ohne Mahnung. Gegenüber Verbrauchern gilt das nur, wenn die Rechnung darauf hinweist. Stufen, Fristen und Mahngebühren stimmst du vor dem Start mit deiner Steuer- oder Rechtsberatung ab."
       },
       {
         "type": "heading",
-        "text": "Voraussetzungen"
+        "text": "Du willst das für deine Firma?"
       },
       {
         "type": "paragraph",
-        "text": "Eine Rechnungsliste mit Zahlungszielen und eine Quelle für Zahlungseingänge, etwa Buchhaltung oder Bankanbindung. Ohne verlässliche Zahlungsdaten drohen falsche Mahnungen."
+        "text": "Dann ruf uns an. In einem ersten Gespräch klären wir, wo bei dir der größte Hebel liegt, und sagen dir ehrlich, ob sich ein eigenes System lohnt."
       },
       {
-        "type": "heading",
-        "text": "Womit anfangen"
-      },
-      {
-        "type": "paragraph",
-        "text": "Mit der ersten Stufe, der freundlichen Erinnerung. Sie ist am risikoärmsten, und der Nutzen zeigt sich schnell."
+        "type": "link",
+        "text": "Ruf uns an: Gespräch vereinbaren",
+        "href": "/kontakt"
       },
       {
         "type": "link",
@@ -3478,6 +3643,11 @@ export const blogPosts: BlogPost[] = [
         "type": "faq",
         "text": "Ersetzt das unsere Buchhaltungssoftware?",
         "answer": "Nein. Das System arbeitet mit den Daten, die dort liegen."
+      },
+      {
+        "type": "faq",
+        "text": "Was passiert bei einer bestrittenen Rechnung?",
+        "answer": "Ist sie als strittig gekennzeichnet, wird keine Erinnerung vorbereitet. Der Fall bleibt bei einer Person, bis er geklärt ist."
       }
     ]
   },
@@ -3489,7 +3659,7 @@ export const blogPosts: BlogPost[] = [
     "excerpt": "Wie Mails erkannt, dem richtigen Team zugeordnet und nach Dringlichkeit markiert werden, damit im gemeinsamen Postfach nicht mehr jeder alles liest.",
     "topicSlug": "ai-automation",
     "topic": "AI Automation",
-    "readTime": "5 Min. Lesezeit",
+    "readTime": "3 Min. Lesezeit",
     "featured": false,
     "publishedDate": "11. Dezember 2026",
     "author": "VentureLabs Team",
@@ -3503,39 +3673,74 @@ export const blogPosts: BlogPost[] = [
     "content": [
       {
         "type": "paragraph",
-        "text": "Im gemeinsamen Postfach weiß oft keiner, wer sich um welche Mail kümmert. Beim E-Mail-Management mit KI wird jede Mail erkannt, einem Team oder einer Person zugeordnet und nach Dringlichkeit markiert. Weitergeleitet wird nach euren Zuständigkeiten."
+        "text": "E-Mail-Management mit KI beginnt beim gemeinsamen Postfach, in dem oft keiner weiß, wer sich um welche Mail kümmert. Wir bauen dir ein System, das jede Mail erkennt, der zuständigen Person zuordnet und Dringendes sichtbar macht."
       },
       {
         "type": "heading",
-        "text": "Wo die Zeit heute bleibt"
+        "text": "Das Problem: Wo deine Zeit heute bleibt"
       },
       {
         "type": "paragraph",
         "text": "Jede neue Mail wird von mehreren Leuten gelesen, die dann entscheiden, ob sie zuständig sind. Manches bleibt liegen, weil jeder denkt, jemand anders kümmert sich. Anderes wird doppelt beantwortet."
       },
       {
+        "type": "paragraph",
+        "text": "Am teuersten ist die Mail, die drei Tage unbemerkt bleibt, obwohl sie dringend war."
+      },
+      {
         "type": "heading",
-        "text": "So läuft eine Mail danach"
+        "text": "Das kann eine KI übernehmen"
+      },
+      {
+        "type": "paragraph",
+        "text": "Eine KI liest Thema, Absender und Dringlichkeit jeder Mail und erkennt, ob sie zu einem laufenden Vorgang gehört. Sie ordnet sie nach deiner Zuständigkeitsliste zu, sortiert Werbung und automatische Mails aus und macht sichtbar, wer eine Mail übernommen hat. Bleibt etwas zu lange liegen, erinnert sie die Person und danach die Vertretung."
+      },
+      {
+        "type": "heading",
+        "text": "So gehen wir vor"
+      },
+      {
+        "type": "paragraph",
+        "text": "Das Schwierigste an einem sortierten Postfach ist die Liste, wer wofür zuständig ist. Die schreiben wir zuerst mit dir auf, die Technik kommt danach."
       },
       {
         "type": "step",
-        "text": "Mail lesen",
-        "body": "Das System erkennt Thema, Absender und Dringlichkeit."
+        "text": "Check",
+        "body": "In ein bis zwei Tagen schreiben wir mit dir die Zuständigkeiten auf und sehen uns an, was im Postfach tatsächlich ankommt. Diese Liste ist oft schon der halbe Gewinn."
       },
       {
         "type": "step",
-        "text": "Zuordnen",
-        "body": "Die Mail geht an das zuständige Team oder die zuständige Person, nach der Zuständigkeitsliste, die ihr festlegt."
+        "text": "Build",
+        "body": "In einem vierwöchigen Sprint bauen wir die Zuordnung für das erste Postfach und binden sie an dein Mailsystem an. Die Zuordnung ist dort sichtbar, wo dein Team arbeitet."
       },
       {
         "type": "step",
-        "text": "Markieren",
-        "body": "Dringendes wird sichtbar, Werbung und Automatisches sortiert sich aus."
+        "text": "Care",
+        "body": "Danach schauen wir gemeinsam, wie oft Mails noch umgeleitet werden müssen, und schärfen die Regeln nach."
       },
       {
-        "type": "step",
-        "text": "Übernehmen",
-        "body": "Wer die Mail übernimmt, wird im Postfach sichtbar, damit sie nicht doppelt bearbeitet wird."
+        "type": "heading",
+        "text": "Dein System, deine Daten"
+      },
+      {
+        "type": "paragraph",
+        "text": "Deine Mails bleiben bei deiner Firma. Wir greifen sie nicht ab, wir liefern dir das System. Dein Team lernt, Zuständigkeiten selbst zu ändern, etwa bei Urlaub oder wenn jemand die Stelle wechselt."
+      },
+      {
+        "type": "heading",
+        "text": "So sieht deine Lösung danach aus"
+      },
+      {
+        "type": "paragraph",
+        "text": "Eine Mail kommt an und liegt kurz darauf bei der richtigen Person, mit Dringlichkeit und kurzer Zusammenfassung. Wer sie übernimmt, wird sichtbar. Bleibt sie liegen, meldet sich das System bei der Vertretung."
+      },
+      {
+        "type": "paragraph",
+        "text": "Das System sortiert und markiert. Es löscht nichts und beantwortet nichts ohne Freigabe."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ein typisches Szenario, kein Kundenprojekt: Ein Betrieb mit einem info@-Postfach und vier Zuständigen verteilt Mails bisher per Zuruf. Nach der Umstellung geht jede Mail an das richtige Team, und Dringendes steht oben."
       },
       {
         "type": "heading",
@@ -3543,7 +3748,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         "type": "paragraph",
-        "text": "Die Antwort und die Entscheidung. Das System sortiert, es löscht nichts und beantwortet nichts ohne Freigabe. Mails, die es nicht einordnen kann, gehen an eine feste Ansprechperson."
+        "text": "Die Antwort und die Entscheidung. Mails, die das System nicht einordnen kann, gehen an eine feste Ansprechperson."
       },
       {
         "type": "heading",
@@ -3551,23 +3756,20 @@ export const blogPosts: BlogPost[] = [
       },
       {
         "type": "paragraph",
-        "text": "Wer darf welche Mails lesen? Eine Zuordnung nach Thema ist auch eine Zugriffsfrage, etwa bei Personalthemen oder Verträgen. Das wird über Rechte geregelt, nicht über Vertrauen."
+        "text": "Wer darf welche Mails lesen? Eine Zuordnung nach Thema ist auch eine Zugriffsfrage, etwa bei Personalthemen oder Verträgen. Das regeln wir über Rechte, nicht über Vertrauen."
       },
       {
         "type": "heading",
-        "text": "Voraussetzungen"
+        "text": "Du willst das für deine Firma?"
       },
       {
         "type": "paragraph",
-        "text": "Eine Liste der Zuständigkeiten, die sich aufschreiben lässt, und ein Postfach, an das sich das System anbinden lässt."
+        "text": "Dann ruf uns an. In einem ersten Gespräch klären wir, wo bei dir der größte Hebel liegt, und sagen dir ehrlich, ob sich ein eigenes System lohnt."
       },
       {
-        "type": "heading",
-        "text": "Womit anfangen"
-      },
-      {
-        "type": "paragraph",
-        "text": "Mit einem gemeinsamen Postfach, etwa info@ oder dem Eingang für Bestellungen. Eine Messgröße ist, wie oft Mails noch umgeleitet werden müssen."
+        "type": "link",
+        "text": "Ruf uns an: Gespräch vereinbaren",
+        "href": "/kontakt"
       },
       {
         "type": "link",
@@ -3611,7 +3813,7 @@ export const blogPosts: BlogPost[] = [
       {
         "type": "faq",
         "text": "Sehen alle alles?",
-        "answer": "Nur, was eure Rechte erlauben. Zugriff legt ihr pro Team, Thema oder Rolle fest."
+        "answer": "Nur, was deine Rechte erlauben. Zugriff legst du pro Team, Thema oder Rolle fest."
       }
     ]
   },
@@ -3623,7 +3825,7 @@ export const blogPosts: BlogPost[] = [
     "excerpt": "Wie Terminwünsche aus Mails gelesen, freie Zeiten vorgeschlagen und bestätigte Termine eingetragen werden, ohne dass jemand von Hand abtippt.",
     "topicSlug": "ai-automation",
     "topic": "AI Automation",
-    "readTime": "5 Min. Lesezeit",
+    "readTime": "3 Min. Lesezeit",
     "featured": false,
     "publishedDate": "11. Dezember 2026",
     "author": "VentureLabs Team",
@@ -3637,39 +3839,74 @@ export const blogPosts: BlogPost[] = [
     "content": [
       {
         "type": "paragraph",
-        "text": "Terminwünsche kommen oft als Mail: „Haben Sie nächste Woche Zeit?“ Bei der automatisierten Terminvereinbarung liest ein System den Wunsch, schlägt freie Zeiten vor und trägt den Termin nach Bestätigung in den Kalender ein. Wer sich verpflichtet, bleibt eine Entscheidung eurer Leute."
+        "text": "Terminvereinbarung per Mail lässt sich automatisieren, ohne dass du ein Buchungstool einführen musst. Der Wunsch kommt wie immer: „Haben Sie nächste Woche Zeit?“ Wir bauen dir ein System, das ihn liest, freie Zeiten vorschlägt und den Termin nach Bestätigung in den Kalender einträgt."
       },
       {
         "type": "heading",
-        "text": "Wo die Zeit heute bleibt"
+        "text": "Das Problem: Wo deine Zeit heute bleibt"
       },
       {
         "type": "paragraph",
         "text": "Der Wunsch steht in einer Mail, der Kalender in einem anderen Programm. Jemand schaut nach, schreibt zurück, wartet auf die Antwort, schlägt einen neuen Termin vor und tippt das Ergebnis schließlich in den Kalender. Drei, vier Mails für einen Termin sind normal."
       },
       {
+        "type": "paragraph",
+        "text": "Dazu kommt das Warten: Jede Runde dauert einen halben Tag, und aus einem Terminwunsch am Montag wird ein Termin am Donnerstag."
+      },
+      {
         "type": "heading",
-        "text": "So läuft ein Termin danach"
+        "text": "Das kann eine KI übernehmen"
+      },
+      {
+        "type": "paragraph",
+        "text": "Eine KI erkennt, dass eine Mail einen Termin will, und liest Anlass, Dauer und gewünschten Zeitraum heraus. Sie prüft deinen Kalender nach deinen Regeln, etwa Puffer und Wegzeiten, und schlägt zwei oder drei passende Zeiten vor. Nach der Bestätigung trägt sie den Termin ein, und Verschiebungen oder Absagen laufen auf demselben Weg."
+      },
+      {
+        "type": "heading",
+        "text": "So gehen wir vor"
+      },
+      {
+        "type": "paragraph",
+        "text": "Ein Termin ist schnell vorgeschlagen, wenn klar ist, wie lange er dauert und wann er passt. Diese Regeln legen wir mit dir fest, bevor das System den ersten Vorschlag macht."
       },
       {
         "type": "step",
-        "text": "Wunsch lesen",
-        "body": "Das System erkennt, dass die Mail einen Termin will, und was gewünscht ist: Anlass, Dauer, Zeitraum."
+        "text": "Check",
+        "body": "In ein bis zwei Tagen klären wir, welche Terminarten bei dir vorkommen, wie lange sie dauern und nach welchen Regeln du sie vergibst."
       },
       {
         "type": "step",
-        "text": "Freie Zeiten finden",
-        "body": "Es prüft den Kalender der zuständigen Person und eure Regeln, etwa Pufferzeiten und Wegstrecken."
+        "text": "Build",
+        "body": "In einem vierwöchigen Sprint bauen wir den Ablauf für die erste Terminart und binden Postfach und Kalender an. Vorschläge gehen nach deiner Freigabe raus oder, bei klaren Fällen, nach deinen Regeln."
       },
       {
         "type": "step",
-        "text": "Vorschlag senden",
-        "body": "Zwei oder drei passende Zeiten gehen als Entwurf zurück. Gesendet wird nach Freigabe oder bei klaren Fällen nach euren Regeln."
+        "text": "Care",
+        "body": "Danach prüfen wir gemeinsam, wie viele Mails ein Termin noch braucht, und nehmen weitere Terminarten dazu."
       },
       {
-        "type": "step",
-        "text": "Eintragen",
-        "body": "Bestätigt die Gegenseite, steht der Termin im Kalender, mit den wichtigen Angaben aus der Mail."
+        "type": "heading",
+        "text": "Dein System, deine Daten"
+      },
+      {
+        "type": "paragraph",
+        "text": "Kalender und Mails bleiben bei deiner Firma. Wir greifen sie nicht ab, wir liefern dir das System. Dein Team lernt, Terminarten, Puffer und mögliche Zeiten selbst anzupassen."
+      },
+      {
+        "type": "heading",
+        "text": "So sieht deine Lösung danach aus"
+      },
+      {
+        "type": "paragraph",
+        "text": "Eine Mail kommt an, und wenig später liegt der Vorschlag mit zwei oder drei freien Zeiten zur Freigabe bereit. Bestätigt die Gegenseite, steht der Termin im Kalender, mit den wichtigen Angaben aus der Mail."
+      },
+      {
+        "type": "paragraph",
+        "text": "Aus drei, vier Mails wird eine Runde. Wichtige Kontakte gehen immer an eine Person."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ein typisches Szenario, kein Kundenprojekt: Ein Beratungsbetrieb vergibt Erstgespräche bisher per Mail-Pingpong. Nach der Umstellung bekommt jede Anfrage binnen Minuten einen Vorschlag, und das Team gibt nur noch frei."
       },
       {
         "type": "heading",
@@ -3677,23 +3914,20 @@ export const blogPosts: BlogPost[] = [
       },
       {
         "type": "paragraph",
-        "text": "Sonderwünsche, Terminverschiebungen bei wichtigen Kontakten und die Frage, wem man welchen Termin überhaupt anbietet. Auch Zusagen, die Vorbereitung brauchen, gehören dazu."
+        "text": "Sonderwünsche, Terminverschiebungen bei wichtigen Kontakten und die Frage, wem man welchen Termin überhaupt anbietet."
       },
       {
         "type": "heading",
-        "text": "Voraussetzungen"
+        "text": "Du willst das für deine Firma?"
       },
       {
         "type": "paragraph",
-        "text": "Ein gepflegter Kalender, in dem Termine tatsächlich stehen, und Regeln für Dauer, Puffer und Zeiten, zu denen Termine möglich sind. Wer heute nach Gefühl plant, muss das vorher festlegen."
+        "text": "Dann ruf uns an. In einem ersten Gespräch klären wir, wo bei dir der größte Hebel liegt, und sagen dir ehrlich, ob sich ein eigenes System lohnt."
       },
       {
-        "type": "heading",
-        "text": "Womit anfangen"
-      },
-      {
-        "type": "paragraph",
-        "text": "Mit einer Terminart, die oft vorkommt, etwa Erstgespräche oder Besichtigungen. Eine Messgröße ist, wie viele Hin-und-her-Mails ein Termin braucht."
+        "type": "link",
+        "text": "Ruf uns an: Gespräch vereinbaren",
+        "href": "/kontakt"
       },
       {
         "type": "link",
@@ -3717,22 +3951,27 @@ export const blogPosts: BlogPost[] = [
       {
         "type": "faq",
         "text": "Brauche ich dafür ein Buchungstool?",
-        "answer": "Nicht unbedingt. Das System arbeitet mit den Mails, die ohnehin ankommen, und eurem Kalender. Ein Buchungslink bleibt eine Alternative."
+        "answer": "Nicht unbedingt. Das System arbeitet mit den Mails, die ohnehin ankommen, und deinem Kalender. Ein Buchungslink bleibt eine Alternative."
       },
       {
         "type": "faq",
         "text": "Welche Kalender lassen sich anbinden?",
-        "answer": "Das hängt von eurem System ab und wird vorab geklärt."
+        "answer": "Das hängt von deinem System ab und wird vorab geklärt."
       },
       {
         "type": "faq",
         "text": "Werden Termine automatisch zugesagt?",
-        "answer": "Nur in Fällen, die ihr dafür festlegt. Im Zweifel geht der Vorschlag an eine Person."
+        "answer": "Nur in Fällen, die du dafür festlegst. Im Zweifel geht der Vorschlag an eine Person."
       },
       {
         "type": "faq",
         "text": "Was passiert bei Doppelbuchungen?",
         "answer": "Das System prüft den Kalender vor jedem Vorschlag. Bleibt ein Konflikt, meldet es ihn."
+      },
+      {
+        "type": "faq",
+        "text": "Wann ist ein Buchungslink besser?",
+        "answer": "Wenn Termine immer gleich aussehen und die Gegenseite gern selbst bucht. Der Mailweg passt, wenn Wünsche frei formuliert ankommen und du den Ton einer persönlichen Antwort behalten willst."
       }
     ]
   },
@@ -3744,7 +3983,7 @@ export const blogPosts: BlogPost[] = [
     "excerpt": "Wie eine geführte Einarbeitung mit Checkliste und einem Assistenten aussieht, der Fragen aus eurem Wissen beantwortet und nur zeigt, was die Rolle sehen darf.",
     "topicSlug": "ai-automation",
     "topic": "AI Automation",
-    "readTime": "6 Min. Lesezeit",
+    "readTime": "3 Min. Lesezeit",
     "featured": false,
     "publishedDate": "11. Dezember 2026",
     "author": "VentureLabs Team",
@@ -3758,39 +3997,74 @@ export const blogPosts: BlogPost[] = [
     "content": [
       {
         "type": "paragraph",
-        "text": "Neue Kolleginnen und Kollegen suchen in Ordnern und fragen immer dasselbe. Digitales Onboarding verbindet eine Checkliste für die ersten Wochen mit einem Assistenten, der Fragen aus eurem Wissen beantwortet. Zugriff bekommt jede Person nur auf das, was ihre Rolle sehen darf."
+        "text": "Digitales Onboarding hilft neuen Mitarbeitenden, die sonst in Ordnern suchen und immer dasselbe fragen. Wir bauen dir eine Checkliste für die ersten Wochen und einen Assistenten, der Fragen aus euren Unterlagen beantwortet. Jede Person sieht nur, was ihre Rolle sehen darf."
       },
       {
         "type": "heading",
-        "text": "Wo die Zeit heute bleibt"
+        "text": "Das Problem: Wo deine Zeit heute bleibt"
       },
       {
         "type": "paragraph",
         "text": "Bei den Alteingesessenen: Wo liegt das Formular, wer ist für Reisekosten zuständig, wie läuft der Urlaub? Dieselben Fragen werden jedem Neuen neu beantwortet, und die Einarbeitung hängt davon ab, wer gerade Zeit hat."
       },
       {
+        "type": "paragraph",
+        "text": "Vor dem ersten Tag fehlen oft Zugänge, Laptop oder Schlüssel, weil niemand die Liste hatte."
+      },
+      {
         "type": "heading",
-        "text": "So läuft die Einarbeitung danach"
+        "text": "Das kann eine KI übernehmen"
+      },
+      {
+        "type": "paragraph",
+        "text": "Eine KI erstellt mit der Zusage eine Checkliste für die Rolle, mit Zuständigen und Terminen, und erinnert an Offenes, bei der neuen Person und bei den Verantwortlichen. Sie beantwortet Fragen wie „Wie reiche ich Reisekosten ein?“ aus euren Unterlagen und nennt die Quelle. Nach zwei und sechs Wochen fragt sie kurz nach, was gefehlt hat."
+      },
+      {
+        "type": "heading",
+        "text": "So gehen wir vor"
+      },
+      {
+        "type": "paragraph",
+        "text": "Gutes Onboarding hängt an zwei Dingen: einer Liste, die jemand pflegt, und Unterlagen, die stimmen. Beides klären wir mit dir, bevor wir den Assistenten bauen."
       },
       {
         "type": "step",
-        "text": "Vorbereiten",
-        "body": "Vor dem ersten Tag entsteht eine Checkliste für die Rolle: Zugänge, Termine, Unterlagen, Ansprechpersonen."
+        "text": "Check",
+        "body": "In ein bis zwei Tagen sammeln wir mit dir, was neue Leute brauchen, wer wofür zuständig ist und welche Unterlagen es gibt. Du bekommst eine Empfehlung, für welche Rolle du anfängst."
       },
       {
         "type": "step",
-        "text": "Führen",
-        "body": "Am ersten Tag und danach bekommt die neue Person, was als Nächstes dran ist, mit Erinnerung an Offenes."
+        "text": "Build",
+        "body": "In einem vierwöchigen Sprint bauen wir Checkliste und Assistent für die erste Rolle und binden sie an den Kanal an, den dein Team nutzt. Zugriffe richten wir als Rechte ein, nicht als Anweisung an den Assistenten."
       },
       {
         "type": "step",
-        "text": "Fragen beantworten",
-        "body": "Ein Assistent beantwortet Fragen aus euren Unterlagen, mit Hinweis, woher die Antwort stammt."
+        "text": "Care",
+        "body": "Danach pflegen wir gemeinsam nach. Wir schauen, welche Fragen noch an Kolleginnen und Kollegen gehen, und füllen die Lücken."
       },
       {
-        "type": "step",
-        "text": "Nachhalten",
-        "body": "Die Personalverantwortlichen sehen, was erledigt ist und wo es hängt."
+        "type": "heading",
+        "text": "Dein System, deine Daten"
+      },
+      {
+        "type": "paragraph",
+        "text": "Unterlagen und Personaldaten bleiben bei deiner Firma. Wir greifen sie nicht ab, wir liefern dir das System. Deine Personalverantwortlichen lernen, Checklisten und Rollen selbst zu ergänzen und veraltete Unterlagen zu ersetzen."
+      },
+      {
+        "type": "heading",
+        "text": "So sieht deine Lösung danach aus"
+      },
+      {
+        "type": "paragraph",
+        "text": "Mit der Zusage startet die Checkliste: Wer richtet den Laptop ein, wer klärt den Zugang, wer holt die neue Person ab. Am ersten Tag weiß sie, was ansteht, und bekommt Antworten, ohne jemanden zu stören."
+      },
+      {
+        "type": "paragraph",
+        "text": "Die Personalverantwortung sieht auf einen Blick, was erledigt ist und was hängt."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ein typisches Szenario, kein Kundenprojekt: Ein Betrieb stellt jedes Quartal zwei bis drei Leute ein. Bisher erklärt die Büroleitung jedes Mal dasselbe. Nach der Umstellung beantwortet der Assistent die Routinefragen, und die Büroleitung nimmt sich Zeit für das Gespräch."
       },
       {
         "type": "heading",
@@ -3802,31 +4076,16 @@ export const blogPosts: BlogPost[] = [
       },
       {
         "type": "heading",
-        "text": "Zugriff nach Rolle"
+        "text": "Du willst das für deine Firma?"
       },
       {
         "type": "paragraph",
-        "text": "Nicht jede neue Person darf alles lesen. Der Assistent zeigt nur, was zur Rolle gehört, etwa Vertriebsunterlagen für den Vertrieb. Das wird als Rechte eingerichtet, nicht dem Assistenten per Anweisung überlassen."
+        "text": "Dann ruf uns an. In einem ersten Gespräch klären wir, wo bei dir der größte Hebel liegt, und sagen dir ehrlich, ob sich ein eigenes System lohnt."
       },
       {
-        "type": "paragraph",
-        "text": "Warum das den Unterschied macht, erklärt der Beitrag zu Rechten statt Text."
-      },
-      {
-        "type": "heading",
-        "text": "Voraussetzungen"
-      },
-      {
-        "type": "paragraph",
-        "text": "Unterlagen, die einigermaßen aktuell sind, und eine Person, die die Checkliste pflegt. Ein Assistent kann nur so gut antworten, wie die Quellen sind."
-      },
-      {
-        "type": "heading",
-        "text": "Womit anfangen"
-      },
-      {
-        "type": "paragraph",
-        "text": "Mit einer Rolle, für die ihr häufig einstellt. Eine Messgröße: wie viele Fragen noch an Kolleginnen und Kollegen gehen statt an den Assistenten."
+        "type": "link",
+        "text": "Ruf uns an: Gespräch vereinbaren",
+        "href": "/kontakt"
       },
       {
         "type": "link",
@@ -3855,7 +4114,7 @@ export const blogPosts: BlogPost[] = [
       {
         "type": "faq",
         "text": "Wo kommen die Antworten her?",
-        "answer": "Aus euren eigenen Unterlagen. Jede Antwort nennt, woher sie stammt, damit sie sich prüfen lässt."
+        "answer": "Aus deinen eigenen Unterlagen. Jede Antwort nennt, woher sie stammt, damit sie sich prüfen lässt."
       },
       {
         "type": "faq",
@@ -3866,6 +4125,11 @@ export const blogPosts: BlogPost[] = [
         "type": "faq",
         "text": "Ersetzt das die Personalabteilung?",
         "answer": "Nein. Es nimmt wiederkehrende Fragen und Verwaltung ab."
+      },
+      {
+        "type": "faq",
+        "text": "Was ist mit sensiblen Unterlagen?",
+        "answer": "Sie sind nur für die Rollen sichtbar, die sie lesen dürfen. Der Zugriff wird als Recht eingerichtet und nicht im Text des Assistenten geregelt."
       },
       {
         "type": "faq",
@@ -3882,7 +4146,7 @@ export const blogPosts: BlogPost[] = [
     "excerpt": "Wie Wissen aus Ordnern, Mails und Köpfen durchsuchbar wird, Antworten eine Quelle nennen und Rechte bestimmen, wer was lesen darf.",
     "topicSlug": "ai-automation",
     "topic": "AI Automation",
-    "readTime": "6 Min. Lesezeit",
+    "readTime": "3 Min. Lesezeit",
     "featured": false,
     "publishedDate": "11. Dezember 2026",
     "author": "VentureLabs Team",
@@ -3896,52 +4160,74 @@ export const blogPosts: BlogPost[] = [
     "content": [
       {
         "type": "paragraph",
-        "text": "In vielen Firmen liegt das Wissen in Ordnern, Mails und Köpfen. Eine Wissensdatenbank mit KI macht es per Frage durchsuchbar: Die Antwort kommt aus euren Unterlagen und nennt die Quelle. Wer was lesen darf, legt ihr über Rechte fest."
+        "text": "Eine Wissensdatenbank aufbauen heißt nicht, alles neu aufzuschreiben. Das Wissen deiner Firma liegt längst in Ordnern, Mails und Handbüchern. Wir bauen dir ein System, in dem dein Team Fragen stellt und Antworten aus genau diesen Unterlagen bekommt, mit Quelle."
       },
       {
         "type": "heading",
-        "text": "Wo die Zeit heute bleibt"
+        "text": "Das Problem: Wo deine Zeit heute bleibt"
       },
       {
         "type": "paragraph",
-        "text": "Beim Suchen und beim Nachfragen. Wer etwas wissen will, durchsucht Ordner, fragt im Chat und wartet auf die Kollegin, die es weiß. Geht sie in Rente oder wechselt die Stelle, geht ein Teil des Wissens mit."
-      },
-      {
-        "type": "heading",
-        "text": "Wie eine Wissensdatenbank entsteht"
-      },
-      {
-        "type": "step",
-        "text": "Quellen sammeln",
-        "body": "Ihr legt fest, welche Ordner, Postfächer oder Systeme einbezogen werden und welche nicht."
-      },
-      {
-        "type": "step",
-        "text": "Aufbereiten",
-        "body": "Die Unterlagen werden gelesen und so abgelegt, dass sich Fragen darauf beziehen lassen."
-      },
-      {
-        "type": "step",
-        "text": "Rechte einrichten",
-        "body": "Wer welche Quellen lesen darf, wird vorab festgelegt."
-      },
-      {
-        "type": "step",
-        "text": "Testen",
-        "body": "Fragen aus dem Alltag werden gestellt und die Antworten mit den Unterlagen verglichen."
-      },
-      {
-        "type": "step",
-        "text": "Pflegen",
-        "body": "Neue Unterlagen kommen hinzu, veraltete werden markiert oder entfernt."
-      },
-      {
-        "type": "heading",
-        "text": "Antwort mit Quelle"
+        "text": "Wer etwas wissen will, durchsucht Ordner, fragt im Chat und wartet auf die Kollegin, die es weiß. Geht sie in Rente oder wechselt die Stelle, geht ein Teil des Wissens mit."
       },
       {
         "type": "paragraph",
-        "text": "Eine Antwort ohne Quelle lässt sich nicht prüfen. Deshalb nennt das System, aus welcher Unterlage sie stammt, und sagt, wenn es keine Antwort findet. Das Verfahren dahinter heißt Retrieval-Augmented Generation und ist im Glossar erklärt."
+        "text": "Besonders teuer wird es, wenn zwei Leute dieselbe Frage mit zwei verschiedenen Antworten beantworten."
+      },
+      {
+        "type": "heading",
+        "text": "Das kann eine KI übernehmen"
+      },
+      {
+        "type": "paragraph",
+        "text": "Eine KI liest deine Unterlagen und beantwortet Fragen in normaler Sprache, mit Verweis auf Dokument und Stelle. Findet sie nichts, sagt sie das, statt zu raten, und notiert die Frage als Lücke. Nebenbei zeigt sie Dubletten und Widersprüche, die bisher niemandem aufgefallen sind."
+      },
+      {
+        "type": "heading",
+        "text": "So gehen wir vor"
+      },
+      {
+        "type": "paragraph",
+        "text": "Eine Wissensdatenbank ist so gut wie ihre Quellen. Deshalb wählen wir mit dir einen Bereich und die Unterlagen aus, die dort wirklich gelten, und legen die Rechte fest, bevor die erste Frage gestellt wird."
+      },
+      {
+        "type": "step",
+        "text": "Check",
+        "body": "In ein bis zwei Tagen sehen wir uns an, wo dein Wissen liegt, wer es pflegt und welche Fragen am häufigsten kommen. Du bekommst eine Empfehlung, mit welchem Bereich du anfängst."
+      },
+      {
+        "type": "step",
+        "text": "Build",
+        "body": "In einem vierwöchigen Sprint bauen wir die Wissensdatenbank für einen Bereich, mit Quellenangabe und Rechten. Die Rechte stehen, bevor die erste Frage gestellt wird."
+      },
+      {
+        "type": "step",
+        "text": "Care",
+        "body": "Danach prüfen wir gemeinsam die offenen Fragen, füllen Lücken gezielt und legen fest, wer welche Quelle pflegt."
+      },
+      {
+        "type": "heading",
+        "text": "Dein System, deine Daten"
+      },
+      {
+        "type": "paragraph",
+        "text": "Deine Unterlagen bleiben bei deiner Firma. Wir greifen sie nicht ab, wir liefern dir das System. Dein Team lernt, neue Quellen aufzunehmen, Rechte zu vergeben und veraltete Dokumente auszusortieren."
+      },
+      {
+        "type": "heading",
+        "text": "So sieht deine Lösung danach aus"
+      },
+      {
+        "type": "paragraph",
+        "text": "Dein Team fragt: „Wie läuft die Wartung der Presse 3?“ und bekommt die Antwort aus der Betriebsanleitung, mit Seite und Dokument. Findet das System nichts, sagt es das und notiert die Frage als Lücke."
+      },
+      {
+        "type": "paragraph",
+        "text": "Mit der Zeit zeigt die Liste unbeantworteter Fragen, welches Wissen aufgeschrieben werden muss."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ein typisches Szenario, kein Kundenprojekt: Ein Betrieb mit vielen Maschinen und langen Handbüchern verliert Zeit mit Suchen. Nach der Umstellung stellt das Team seine Frage und bekommt die Stelle im Handbuch, statt es durchzublättern."
       },
       {
         "type": "heading",
@@ -3949,23 +4235,20 @@ export const blogPosts: BlogPost[] = [
       },
       {
         "type": "paragraph",
-        "text": "Die Verantwortung für die Inhalte. Das System findet und fasst zusammen, es prüft nicht, ob eine alte Anleitung noch stimmt. Wer eine Unterlage pflegt, ist festzulegen."
+        "text": "Die Verantwortung für die Inhalte. Das System findet und fasst zusammen, es prüft nicht, ob eine alte Anleitung noch stimmt. Wer eine Unterlage pflegt, legen wir fest."
       },
       {
         "type": "heading",
-        "text": "Voraussetzungen"
+        "text": "Du willst das für deine Firma?"
       },
       {
         "type": "paragraph",
-        "text": "Unterlagen in lesbarer Form und jemand, der entscheidet, was dazugehört. Ein Chaos in den Ordnern wird nicht von allein zu einer guten Wissensdatenbank."
+        "text": "Dann ruf uns an. In einem ersten Gespräch klären wir, wo bei dir der größte Hebel liegt, und sagen dir ehrlich, ob sich ein eigenes System lohnt."
       },
       {
-        "type": "heading",
-        "text": "Womit anfangen"
-      },
-      {
-        "type": "paragraph",
-        "text": "Mit einem Bereich, in dem viel gefragt wird, etwa Betriebsanleitungen oder interne Abläufe. Eine Messgröße: wie viele Fragen ohne Rückfrage beantwortet werden."
+        "type": "link",
+        "text": "Ruf uns an: Gespräch vereinbaren",
+        "href": "/kontakt"
       },
       {
         "type": "link",
@@ -3999,7 +4282,7 @@ export const blogPosts: BlogPost[] = [
       {
         "type": "faq",
         "text": "Bleiben unsere Daten bei uns?",
-        "answer": "Wo die Daten verarbeitet werden und wer Zugriff hat, wird vorab festgelegt."
+        "answer": "Wo die Daten verarbeitet werden und wer Zugriff hat, legen wir vorab fest."
       },
       {
         "type": "faq",
@@ -4009,7 +4292,12 @@ export const blogPosts: BlogPost[] = [
       {
         "type": "faq",
         "text": "Wer darf was fragen?",
-        "answer": "Das legt ihr über Rechte fest, zum Beispiel pro Rolle oder Team."
+        "answer": "Das legst du über Rechte fest, zum Beispiel pro Rolle oder Team."
+      },
+      {
+        "type": "faq",
+        "text": "Wie unterscheidet sich das von einer Suche im Ordner?",
+        "answer": "Eine Suche liefert Dateien, eine Wissensdatenbank liefert die Antwort aus den Dateien, mit Quelle. Gerade bei langen Handbüchern spart das das Durchlesen."
       }
     ]
   },
@@ -4021,7 +4309,7 @@ export const blogPosts: BlogPost[] = [
     "excerpt": "Wie neue Kontakte aus verschiedenen Quellen vorsortiert und kurz zusammengefasst werden, damit klar ist, wen man zuerst anruft.",
     "topicSlug": "ai-automation",
     "topic": "AI Automation",
-    "readTime": "5 Min. Lesezeit",
+    "readTime": "3 Min. Lesezeit",
     "featured": false,
     "publishedDate": "11. Dezember 2026",
     "author": "VentureLabs Team",
@@ -4035,39 +4323,74 @@ export const blogPosts: BlogPost[] = [
     "content": [
       {
         "type": "paragraph",
-        "text": "Neue Kontakte kommen von überall: Formular, Mail, Messe, Telefon. Bei der Lead-Qualifizierung werden sie vorsortiert und kurz zusammengefasst, damit klar ist, wer zuerst angerufen wird. Die Kriterien bestimmst du, das Gespräch führt dein Team."
+        "text": "Lead-Qualifizierung kostet Zeit, weil neue Kontakte von überall kommen: Formular, Mail, Messe, Telefon. Wir bauen dir ein System, das sie vorsortiert und kurz zusammenfasst, damit klar ist, wen du zuerst anrufst."
       },
       {
         "type": "heading",
-        "text": "Wo die Zeit heute bleibt"
+        "text": "Das Problem: Wo deine Zeit heute bleibt"
       },
       {
         "type": "paragraph",
-        "text": "Beim Sichten. Jemand schaut jeden Kontakt an, sucht die Firma im Netz, prüft, ob sie schon im CRM steht, und entscheidet nach Gefühl. Gute Kontakte warten, während ungeeignete Zeit kosten."
+        "text": "Jemand schaut jeden Kontakt an, sucht die Firma im Netz, prüft, ob sie schon im CRM steht, und entscheidet nach Gefühl. Gute Kontakte warten, während ungeeignete Zeit kosten."
+      },
+      {
+        "type": "paragraph",
+        "text": "Oft stehen dieselben Firmen zweimal in der Liste, einmal vom Messestand und einmal vom Formular."
       },
       {
         "type": "heading",
-        "text": "So läuft ein Kontakt danach"
+        "text": "Das kann eine KI übernehmen"
+      },
+      {
+        "type": "paragraph",
+        "text": "Eine KI führt Kontakte aus allen Quellen zusammen und erkennt Doppelte. Sie ergänzt öffentliche Angaben zur Firma, soweit du das willst, und fasst das Anliegen in zwei Sätzen zusammen. Dann ordnet sie den Kontakt nach deinen Kriterien ein, mit Begründung, und erinnert, wenn ein passender Kontakt unbeantwortet bleibt."
+      },
+      {
+        "type": "heading",
+        "text": "So gehen wir vor"
+      },
+      {
+        "type": "paragraph",
+        "text": "Was einen guten Kontakt ausmacht, weiß dein Vertrieb, aufgeschrieben ist es selten. Wir leiten die Kriterien deshalb mit dir aus echten guten und schlechten Aufträgen ab."
       },
       {
         "type": "step",
-        "text": "Zusammenführen",
-        "body": "Kontakte aus Formular, Mail und anderen Quellen kommen an einer Stelle an. Doppelte werden erkannt."
+        "text": "Check",
+        "body": "In ein bis zwei Tagen sammeln wir mit dir, woher deine Kontakte kommen und woran du einen guten erkennst, am besten an Beispielen aus früheren Aufträgen."
       },
       {
         "type": "step",
-        "text": "Anreichern",
-        "body": "Das System ergänzt öffentlich verfügbare Angaben zur Firma, soweit ihr das wollt, und fasst kurz zusammen, worum es geht."
+        "text": "Build",
+        "body": "In einem vierwöchigen Sprint bauen wir die Einordnung für die erste Quelle und binden sie in dein CRM ein, dort, wo dein Team ohnehin arbeitet."
       },
       {
         "type": "step",
-        "text": "Bewerten",
-        "body": "Nach euren Kriterien, etwa Branche, Größe, Anliegen, Region, entsteht eine Einordnung mit Begründung."
+        "text": "Care",
+        "body": "Danach prüfen wir gemeinsam, ob die Reihenfolge zu deinen Erfahrungen passt, und passen die Kriterien an."
       },
       {
-        "type": "step",
-        "text": "Vorlegen",
-        "body": "Dein Team sieht die passenden zuerst, mit Zusammenfassung und Vorschlag für den nächsten Schritt."
+        "type": "heading",
+        "text": "Dein System, deine Daten"
+      },
+      {
+        "type": "paragraph",
+        "text": "Kontakte und Kriterien bleiben bei deiner Firma. Wir greifen sie nicht ab, wir liefern dir das System. Dein Vertrieb lernt, die Kriterien selbst zu ändern und neue Quellen anzubinden."
+      },
+      {
+        "type": "heading",
+        "text": "So sieht deine Lösung danach aus"
+      },
+      {
+        "type": "paragraph",
+        "text": "Ein neuer Kontakt kommt an, und das System legt ihn mit einer kurzen Zusammenfassung und einer Einordnung ab: passt gut, passt eventuell, passt wohl nicht, jeweils mit Begründung in einem Satz. Dein Team sieht die passenden zuerst."
+      },
+      {
+        "type": "paragraph",
+        "text": "Wer unpassend aussieht, wird nicht gelöscht, sondern landet sichtbar in einer zweiten Liste."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ein typisches Szenario, kein Kundenprojekt: Ein Anbieter bekommt 30 Anfragen pro Woche aus Formular und Messe. Bisher sichtet der Vertrieb alle nacheinander. Nach der Umstellung stehen die fünf passendsten oben, mit Zusammenfassung."
       },
       {
         "type": "heading",
@@ -4075,7 +4398,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         "type": "paragraph",
-        "text": "Das Gespräch und die Entscheidung, wen man ernsthaft verfolgt. Eine Einordnung ist ein Hinweis. Wer unpassend aussieht, wird nicht gelöscht, sondern landet sichtbar in einer anderen Liste."
+        "text": "Das Gespräch und die Entscheidung, wen man ernsthaft verfolgt. Eine Einordnung ist ein Hinweis, kein Urteil."
       },
       {
         "type": "heading",
@@ -4083,23 +4406,20 @@ export const blogPosts: BlogPost[] = [
       },
       {
         "type": "paragraph",
-        "text": "Kontaktdaten sind personenbezogene Daten. Welche Quellen genutzt werden, was gespeichert wird und wie darüber informiert wird, klärt ihr mit dem Datenschutz, bevor das System Daten anreichert."
+        "text": "Kontaktdaten sind personenbezogene Daten. Welche Quellen genutzt werden, was gespeichert wird und wie darüber informiert wird, klärst du mit dem Datenschutz, bevor das System Daten anreichert."
       },
       {
         "type": "heading",
-        "text": "Voraussetzungen"
+        "text": "Du willst das für deine Firma?"
       },
       {
         "type": "paragraph",
-        "text": "Kriterien, die sich aufschreiben lassen. Wer nicht sagen kann, was einen guten Kontakt ausmacht, kann es auch dem System nicht beibringen. Hilfreich sind Beispiele aus früheren Aufträgen."
+        "text": "Dann ruf uns an. In einem ersten Gespräch klären wir, wo bei dir der größte Hebel liegt, und sagen dir ehrlich, ob sich ein eigenes System lohnt."
       },
       {
-        "type": "heading",
-        "text": "Womit anfangen"
-      },
-      {
-        "type": "paragraph",
-        "text": "Mit einer Quelle, etwa dem Kontaktformular. Eine Messgröße: wie schnell ein passender Kontakt zum ersten Gespräch kommt."
+        "type": "link",
+        "text": "Ruf uns an: Gespräch vereinbaren",
+        "href": "/kontakt"
       },
       {
         "type": "link",
@@ -4133,17 +4453,22 @@ export const blogPosts: BlogPost[] = [
       {
         "type": "faq",
         "text": "Welche Kriterien sind sinnvoll?",
-        "answer": "Die, die bei euch tatsächlich gute Aufträge von schlechten unterscheiden. Sie werden gemeinsam aus früheren Fällen abgeleitet und lassen sich später ändern."
+        "answer": "Die, die bei dir tatsächlich gute Aufträge von schlechten unterscheiden. Wir leiten sie gemeinsam aus früheren Fällen ab, und sie lassen sich später ändern."
       },
       {
         "type": "faq",
-        "text": "Können wir ein vorhandenes CRM weiter nutzen?",
-        "answer": "Ja, sofern es sich anbinden lässt. Die Einordnung kann dort erscheinen, wo euer Team ohnehin arbeitet."
+        "text": "Können wir unser CRM weiter nutzen?",
+        "answer": "Ja, sofern es sich anbinden lässt. Die Einordnung kann dort erscheinen, wo dein Team arbeitet."
       },
       {
         "type": "faq",
         "text": "Ist die Bewertung fair?",
         "answer": "Sie ist nur so gut wie die Kriterien. Deshalb sind sie sichtbar, und jede Einordnung nennt ihre Gründe."
+      },
+      {
+        "type": "faq",
+        "text": "Was, wenn wir nur wenige Kontakte im Monat haben?",
+        "answer": "Dann lohnt sich oft schon eine einfache Zusammenfassung pro Kontakt mehr als eine Bewertung."
       }
     ]
   },

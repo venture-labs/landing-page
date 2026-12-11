@@ -12,13 +12,6 @@ import { useBlogData, useBlogPreviewExtras } from "@/data/content";
 import { postPath } from "@/data/postKind";
 import { type BlogPost } from "@/data/de/blog";
 
-const topicAccent: Record<string, string> = {
-  "ai-automation": "#fda700",
-  "ai-products": "#a318f8",
-  "ai-experience": "#2b95f6",
-  "venture-building": "#ef4444",
-};
-
 const topicIcon: Record<string, React.ReactNode> = {
   "ai-automation": <Bot size={28} strokeWidth={1.5} className="text-white/80" />,
   "ai-products": <Code2 size={28} strokeWidth={1.5} className="text-white/80" />,
@@ -71,7 +64,7 @@ function BlogHero() {
 /* ─── cards ──────────────────────────────────────────────────────────── */
 
 function PostTile({ post, tall }: { post: BlogPost; tall: boolean }) {
-  const accent = topicAccent[post.topicSlug] ?? "#8129ff";
+  const accent = "#8129ff"; // one purple scheme for every article, whatever the topic
   return (
     <div
       className={`relative overflow-hidden flex items-center justify-center ${tall ? "h-[260px] lg:h-[340px]" : "h-[180px]"}`}
