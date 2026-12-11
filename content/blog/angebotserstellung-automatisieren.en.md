@@ -26,7 +26,7 @@ content:
   - type: "paragraph"
     text: "What costs time is rarely the writing itself, but the gathering: what was asked, which items fit, which price applies to this customer, where is the last template. If the request arrives incomplete, a follow-up question comes first."
   - type: "paragraph"
-    text: "A quote that once took three days is ready as a draft in minutes."
+    text: "Instead of starting from scratch, every request starts with a finished draft."
   - type: "heading"
     text: "What an AI can take over"
   - type: "paragraph"

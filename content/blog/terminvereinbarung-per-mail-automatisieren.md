@@ -55,7 +55,7 @@ content:
   - type: "paragraph"
     text: "Aus drei, vier Mails wird eine Runde. Wichtige Kontakte gehen immer an eine Person."
   - type: "paragraph"
-    text: "Ein typisches Szenario, kein Kundenprojekt: Ein Beratungsbetrieb vergibt Erstgespräche bisher per Mail-Pingpong. Nach der Umstellung bekommt jede Anfrage binnen Minuten einen Vorschlag, und das Team gibt nur noch frei."  # prüfen: Beispielszenario, kein Kundenprojekt
+    text: "Ein typisches Szenario, kein Kundenprojekt: Ein Beratungsbetrieb vergibt Erstgespräche bisher per Mail-Pingpong. Nach der Umstellung bekommt jede Anfrage einen vorbereiteten Vorschlag, und das Team gibt nur noch frei."  # prüfen: Beispielszenario, kein Kundenprojekt
   - type: "heading"
     text: "Was bei Menschen bleibt"
   - type: "paragraph"
