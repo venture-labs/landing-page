@@ -10,7 +10,7 @@ topicSlug: "ai-automation"
 topic: "AI Automation"
 readTime: "5 Min. Lesezeit"
 featured: false
-publishedDate: "14. Dezember 2026"  # prüfen: Veröffentlichungsdatum beim Go-live setzen
+publishedDate: "11. Dezember 2026"  # prüfen: Veröffentlichungsdatum beim Go-live setzen
 author: "VentureLabs Team"
 image: "/uploads/blog/terminvereinbarung-per-mail-automatisieren.svg"  # Grafik: Venture Labs, reduziert, Linien weiß auf dunkel
 imageAlt: "Reduzierte Grafik: Tagesraster mit einem freien, markierten Zeitfenster"
