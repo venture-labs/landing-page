@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from "react";
+import { Fragment, useEffect, useRef, useState } from "react";
 import { useParams, Link, Navigate } from "react-router";
 import { motion } from "motion/react";
 import { ArrowLeft, ArrowRight, ChevronDown, Code2, Building2, Palette, Bot } from "lucide-react";
@@ -14,13 +14,6 @@ import { ArticleExpertSection } from "@/app/components/ArticleExpertSection";
 import { PulseCheckModal } from "@/app/components/PulseCheckModal";
 import type { BlogContentBlock } from "@/data/de/blog";
 import { CTAS, EVENTS, PLACEMENTS, trackEvent } from "@/app/analytics";
-
-const topicAccent: Record<string, string> = {
-  "ai-automation": "#fda700",
-  "ai-products": "#a318f8",
-  "ai-experience": "#2b95f6",
-  "venture-building": "#ef4444",
-};
 
 const topicIcon: Record<string, React.ReactNode> = {
   "ai-automation": <Bot size={40} strokeWidth={1.5} className="text-white/80" />,
@@ -87,7 +80,7 @@ export function BlogDetail({ section = "blog" }: { section?: "blog" | "wissen" }
     );
   }
 
-  const accent = topicAccent[post.topicSlug] ?? "#8129ff";
+  const accent = "#8129ff"; // one purple scheme for every article, whatever the topic
   // Three more blog posts under every blog article: same topic first, then the list order (newest first).
   const related =
     section === "blog"
@@ -253,22 +246,6 @@ export function BlogDetail({ section = "blog" }: { section?: "blog" | "wissen" }
                 </div>
               )}
 
-              <aside className="flex max-w-3xl flex-col gap-3 rounded-xl border border-white/10 bg-white/[0.03] p-6" aria-label={t("blog.intro.label")}>
-                <span className="font-bold uppercase tracking-[0.18em] text-[#a26bff]" style={{ fontSize: "var(--text-small)" }}>
-                  {t("blog.intro.label")}
-                </span>
-                <p className="text-white/80 font-light leading-relaxed" style={{ fontSize: "var(--text-body)" }}>
-                  {t("blog.intro.text")}
-                </p>
-                <a
-                  href="#article-expert"
-                  className="inline-flex w-fit items-center gap-2 font-semibold text-[#a26bff] underline underline-offset-4 transition-opacity hover:opacity-80"
-                  style={{ fontSize: "var(--text-body)" }}
-                >
-                  {lang === "de" ? t("blog.intro.linkVideo") : t("blog.intro.linkSection")}
-                  <ArrowRight size={16} />
-                </a>
-              </aside>
 
               <div className="flex flex-col gap-6 max-w-3xl">
                 {groupBlocks(post.content).map((group, i) => {
@@ -337,13 +314,33 @@ export function BlogDetail({ section = "blog" }: { section?: "blog" | "wissen" }
                       {block.text} <ArrowRight size={16} />
                     </Link>
                   ) : (
-                    <p
-                      key={i}
-                      className="text-white/70 font-light leading-relaxed"
-                      style={{ fontSize: "var(--text-body)" }}
-                    >
-                      {block.text}
-                    </p>
+                    <Fragment key={i}>
+                      <p
+                        className="text-white/70 font-light leading-relaxed"
+                        style={{ fontSize: "var(--text-body)" }}
+                      >
+                        {block.text}
+                      </p>
+                      {/* "Wer wir sind" sits after the intro paragraph, not before it */}
+                      {i === 0 && (
+                        <aside className="flex max-w-3xl flex-col gap-3 rounded-xl border border-white/10 bg-white/[0.03] p-6" aria-label={t("blog.intro.label")}>
+                          <span className="font-bold uppercase tracking-[0.18em] text-[#a26bff]" style={{ fontSize: "var(--text-small)" }}>
+                            {t("blog.intro.label")}
+                          </span>
+                          <p className="text-white/80 font-light leading-relaxed" style={{ fontSize: "var(--text-body)" }}>
+                            {t("blog.intro.text")}
+                          </p>
+                          <a
+                            href="#article-expert"
+                            className="inline-flex w-fit items-center gap-2 font-semibold text-[#a26bff] underline underline-offset-4 transition-opacity hover:opacity-80"
+                            style={{ fontSize: "var(--text-body)" }}
+                          >
+                            {lang === "de" ? t("blog.intro.linkVideo") : t("blog.intro.linkSection")}
+                            <ArrowRight size={16} />
+                          </a>
+                        </aside>
+                      )}
+                    </Fragment>
                   );
                 })}
               </div>
@@ -359,7 +356,7 @@ export function BlogDetail({ section = "blog" }: { section?: "blog" | "wissen" }
                   to={localizedPath("/kontakt")}
                   onClick={() => trackEvent(EVENTS.contactSent, PLACEMENTS.blogDetailCta, CTAS.contact)}
                   className="inline-flex items-center gap-2 w-fit font-semibold px-5 py-3 rounded-full transition-colors"
-                  style={{ backgroundColor: accent, color: "#0e0d13" }}
+                  style={{ backgroundColor: accent, color: "#fff" }}
                 >
                   {t("blog.ctaButton")} <ArrowRight size={16} />
                 </Link>

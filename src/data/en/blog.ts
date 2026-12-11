@@ -2519,7 +2519,7 @@ export const blogPosts: BlogPost[] = [
     "excerpt": "How an enquiry by email becomes a draft quote, what runs automatically and where a person decides.",
     "topicSlug": "ai-automation",
     "topic": "AI Automation",
-    "readTime": "5 min read",
+    "readTime": "4 min read",
     "featured": false,
     "publishedDate": "December 11, 2026",
     "author": "VentureLabs Team",
@@ -2533,72 +2533,74 @@ export const blogPosts: BlogPost[] = [
     "content": [
       {
         "type": "paragraph",
-        "text": "Quote creation can be automated where it consists of recurring steps: reading the enquiry, recognising product and quantity, looking up prices, assembling the document. The decision whether the quote goes out like that stays with a person."
+        "text": "Quote creation can be automated where it consists of recurring steps: reading the request, recognising product and quantity, looking up prices, assembling the document. We build you a system that prepares this draft. Whether the quote goes out as it is, you decide."
       },
       {
         "type": "heading",
-        "text": "Where the time goes today"
+        "text": "The problem: where your time goes today"
       },
       {
         "type": "paragraph",
-        "text": "Rarely into the writing itself. What costs time is gathering: what was asked for, which items fit, which price applies to this customer, where the latest template is. If the enquiry arrives incomplete, a follow-up question comes first."
-      },
-      {
-        "type": "heading",
-        "text": "How the system comes about"
+        "text": "What costs time is rarely the writing itself, but the gathering: what was asked, which items fit, which price applies to this customer, where is the last template. If the request arrives incomplete, a follow-up question comes first."
       },
       {
         "type": "paragraph",
-        "text": "A quoting system does not start from a blank page. How quotes are created at your company is usually already in the mailbox: in the enquiries, the follow-up questions and the quotes you sent."
-      },
-      {
-        "type": "step",
-        "text": "Read past conversations",
-        "body": "Past enquiries, follow-up questions and the quotes sent in response are collected from the mailbox. You decide which mailboxes and periods are used."
-      },
-      {
-        "type": "step",
-        "text": "Recognise the pattern",
-        "body": "From this we derive how quotes have come about so far: which details were needed, which items and prices belong together, when someone asked back."
-      },
-      {
-        "type": "step",
-        "text": "Set up AI subagents",
-        "body": "Specialised agents are set up with these examples and rules, for instance one for reading the enquiry, one for items and prices and one for the text."
-      },
-      {
-        "type": "step",
-        "text": "Test against real cases",
-        "body": "The drafts are compared with quotes you actually sent. Differences show where rules are missing."
-      },
-      {
-        "type": "step",
-        "text": "Move into daily work",
-        "body": "The system prepares new quotes following this pattern. Whatever changes in daily work gets refined."
+        "text": "A quote that once took three days is ready as a draft in minutes."
       },
       {
         "type": "heading",
-        "text": "How a quote runs afterwards"
+        "text": "What an AI can take over"
+      },
+      {
+        "type": "paragraph",
+        "text": "An AI reads the request, pulls out product, quantity and requested date, and flags what is missing. It matches the items against your master data and price lists and assembles the draft in your CRM or template. Where discounts, special requests or delivery commitments are involved, it gives a hint rather than a decision."
+      },
+      {
+        "type": "heading",
+        "text": "How we work"
+      },
+      {
+        "type": "paragraph",
+        "text": "A quoting system does not start from a blank slate. How quotes come about at your company is usually already in the mailbox: in the requests, the follow-up questions and the quotes sent. We build the system from exactly that knowledge."
       },
       {
         "type": "step",
-        "text": "Read the enquiry",
-        "body": "Product, quantity and date are extracted, missing details are flagged."
+        "text": "Check",
+        "body": "In one to two days we read through past requests, follow-up questions and sent quotes from the mailbox with you and derive how quotes have come about: which details were needed, which items and prices belong together, when questions were asked. Which mailboxes and periods are used is for you to decide."
       },
       {
         "type": "step",
-        "text": "Match the items",
-        "body": "The line items are matched against your master data and price lists."
+        "text": "Build",
+        "body": "In a four-week sprint we set up specialised AI sub-agents with these examples and rules, for instance one for reading the request, one for items and prices and one for the text. We test the drafts against quotes you actually sent. Differences show where rules are missing."
       },
       {
         "type": "step",
-        "text": "Prepare the draft",
-        "body": "The quote is created in your CRM or your template."
+        "text": "Care",
+        "body": "After that the system prepares new quotes by this pattern. Together we look at how much of a draft is still changed before approval, and refine."
       },
       {
-        "type": "step",
-        "text": "Check and send",
-        "body": "You check, change and send it yourself. Nothing goes out without approval."
+        "type": "heading",
+        "text": "Your system, your data"
+      },
+      {
+        "type": "paragraph",
+        "text": "The system is tailored to your company and works with your company's data. We do not take it, we deliver you the system. And we show your team how to maintain prices, templates and rules themselves, without needing us for every change."
+      },
+      {
+        "type": "heading",
+        "text": "What your solution looks like afterwards"
+      },
+      {
+        "type": "paragraph",
+        "text": "A request arrives by email. The system reads it, pulls out product, quantity and date and flags what is missing. The items are matched against your prices, and the draft is created in your CRM or in your template."
+      },
+      {
+        "type": "paragraph",
+        "text": "You check, change and send yourself. Nothing goes out without approval."
+      },
+      {
+        "type": "paragraph",
+        "text": "A typical scenario, not a client project: A business writes 15 quotes a week, most of them by the same pattern. After the change a draft is ready for every standard request. The time goes into special cases and conversations."
       },
       {
         "type": "heading",
@@ -2606,23 +2608,20 @@ export const blogPosts: BlogPost[] = [
       },
       {
         "type": "paragraph",
-        "text": "Discounts, special requests, delivery commitments and the question whether you want the job at all. An agent can point things out, but it should not decide."
+        "text": "Discounts, special requests, delivery commitments and the question whether you want the job at all. An agent can give hints on these, but should not decide."
       },
       {
         "type": "heading",
-        "text": "Prerequisites"
+        "text": "Want this for your company?"
       },
       {
         "type": "paragraph",
-        "text": "Prices and items need to be up to date in one place. You need a template that is actually used and access to the mailbox or system where enquiries arrive. Contradictory price lists should be cleaned up first."
+        "text": "Then give us a call. In a first conversation we work out where your biggest lever is, and tell you honestly whether a system of your own is worth it."
       },
       {
-        "type": "heading",
-        "text": "Where to start"
-      },
-      {
-        "type": "paragraph",
-        "text": "With a type of quote that occurs often and has few special cases. Once the draft works reliably there, add the next. A simple measure is how much of a draft still gets changed before approval."
+        "type": "link",
+        "text": "Call us: arrange a conversation",
+        "href": "/kontakt"
       },
       {
         "type": "link",
@@ -2645,27 +2644,27 @@ export const blogPosts: BlogPost[] = [
       },
       {
         "type": "faq",
-        "text": "Do we need new quoting software?",
-        "answer": "Not necessarily. The draft can be created in the system you already use, provided it can be connected."
+        "text": "Do we need new quoting software for this?",
+        "answer": "Not necessarily. The draft can be created in the system you already use, as long as it can be connected."
       },
       {
         "type": "faq",
         "text": "Are quotes sent automatically?",
-        "answer": "Not in the workflow described here. A person approves every draft."
+        "answer": "Not in the flow described here. Every draft is approved by a person."
       },
       {
         "type": "faq",
         "text": "What happens to our emails?",
-        "answer": "Before starting, it is defined which mailboxes are read, where the data is processed and who has access. Personal data needs clear rules for this."
+        "answer": "Before the start we settle which mailboxes are read, where the data is processed and who has access. Personal data requires clear rules for that."
       },
       {
         "type": "faq",
-        "text": "How many old quotes does it take?",
-        "answer": "There is no fixed number. What matters more is that the examples cover your usual types of quotes and still match current prices and workflows."
+        "text": "How many old quotes does it need?",
+        "answer": "There is no fixed number. What matters more is that the examples cover the usual quote types and still fit today's prices and processes."
       },
       {
         "type": "faq",
-        "text": "What if an enquiry does not fit the pattern?",
+        "text": "What happens if a request does not fit the pattern?",
         "answer": "It is flagged as a special case and stays with a person. If such a case occurs more often, it can become a new rule."
       }
     ]
@@ -2678,7 +2677,7 @@ export const blogPosts: BlogPost[] = [
     "excerpt": "How a photo or an email becomes a recognised, assigned and filed receipt, and which decisions stay with accounting.",
     "topicSlug": "ai-automation",
     "topic": "AI Automation",
-    "readTime": "5 min read",
+    "readTime": "4 min read",
     "featured": false,
     "publishedDate": "December 11, 2026",
     "author": "VentureLabs Team",
@@ -2692,48 +2691,78 @@ export const blogPosts: BlogPost[] = [
     "content": [
       {
         "type": "paragraph",
-        "text": "Scanning and digitising receipts can be automated once a system recognises the type, amount, date and supplier itself, files the receipt and only raises what is unclear. The booking decision stays with people."
+        "text": "Scanning receipts is the easy part. A photo in a folder is just a digital stack of paper: someone still has to read, match, name and file it. We build you a system that takes over exactly that and only lets the unclear cases land with a person."
       },
       {
         "type": "heading",
-        "text": "Where the time goes today"
+        "text": "The problem: where your time goes today"
       },
       {
         "type": "paragraph",
-        "text": "Rarely in the scanning itself. The time goes into everything around it: receipts in the glove box, photos in a chat, invoices in an inbox. Someone collects them, renames files, sorts them into folders and asks what a receipt was for."
+        "text": "Receipts arrive in three ways: as a photo in a chat, as a PDF by email, as a slip from the glovebox. Someone collects them, renames files, sorts them and asks what the receipt was for. That follow-up question is the expensive part: the older the receipt, the worse the answer, and at month end people guess."
       },
       {
         "type": "paragraph",
-        "text": "A worked example, not a measurement: with 40 receipts a week and three minutes each, that is two hours a week spent only on collecting and filing."
+        "text": "The work is not hard, but it is endless and always the same. That is exactly why it gets left until accounting asks."
+      },
+      {
+        "type": "paragraph",
+        "text": "Worked example, not a measurement: 40 receipts a week at three minutes each for collecting and filing is two hours. If one in five needs a five-minute follow-up, that adds a little over 40 minutes."
       },
       {
         "type": "heading",
-        "text": "How a receipt moves afterwards"
+        "text": "What an AI can take over"
+      },
+      {
+        "type": "paragraph",
+        "text": "An AI reads supplier, date, amount, tax rate and receipt type from the photo or PDF and assigns the receipt to a cost centre or project by your rules. It checks whether the receipt is already on file, whether the totals add up and whether anything is missing. And it asks while the receipt is still in hand, not at the end of the month."
+      },
+      {
+        "type": "heading",
+        "text": "How we work"
+      },
+      {
+        "type": "paragraph",
+        "text": "With receipts, what decides success is not the text recognition but the order behind it. That is why we start with your filing and your matching rules, not with the technology."
       },
       {
         "type": "step",
-        "text": "Receive the receipt",
-        "body": "The receipt arrives as a photo, an email or an upload. There is one route for it instead of many."
+        "text": "Check",
+        "body": "In one to two days we look at how receipts reach you, where they end up and which rules live only in the accountant's head. You get a clear recommendation on which receipt type to automate first."
       },
       {
         "type": "step",
-        "text": "Recognise the content",
-        "body": "The system reads supplier, date, amount and type of receipt and flags anything it is not sure about."
+        "text": "Build",
+        "body": "In a four-week sprint we build the first case: intake by email or chat, reading, matching, plausibility checks, filing. Everything is connected to your accounting or document system."
       },
       {
         "type": "step",
-        "text": "Assign it",
-        "body": "It suggests a project or cost centre based on earlier assignments and your rules."
+        "text": "Care",
+        "body": "After the start we stay involved. Together we look at how many receipts pass through without a follow-up, and refine the rules."
       },
       {
-        "type": "step",
-        "text": "File it",
-        "body": "The receipt lands named and sorted in your accounting or document system, whichever you already use."
+        "type": "heading",
+        "text": "Your system, your data"
       },
       {
-        "type": "step",
-        "text": "Raise what is unclear",
-        "body": "If something is missing or does not fit, the receipt goes to a person with a note. Nothing is guessed silently."
+        "type": "paragraph",
+        "text": "The receipts and rules belong to your company. We do not collect data for ourselves, we deliver the system that works with it. Your accounting team learns how to add new receipt types and correct assignments, so the system fits you better every month."
+      },
+      {
+        "type": "heading",
+        "text": "What your solution looks like afterwards"
+      },
+      {
+        "type": "paragraph",
+        "text": "A receipt arrives, whether as a photo, email or upload. Whoever sends a photo learns at once whether it is readable. The system reads the receipt, proposes the cost centre, checks it for irregularities and files it. Anything unclear goes to a person with the reason."
+      },
+      {
+        "type": "paragraph",
+        "text": "Accounting no longer gets slips of paper, but an ordered filing and a short list of the cases that really need a decision."
+      },
+      {
+        "type": "paragraph",
+        "text": "A typical scenario, not a client project: A business with ten vehicles has so far collected fuel receipts in the glovebox. After the change the driver photographs the receipt at the petrol station, the system matches it to the vehicle and files it. Accounting sees only the receipts where something is off."
       },
       {
         "type": "heading",
@@ -2741,7 +2770,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         "type": "paragraph",
-        "text": "The booking decision, special cases and receipts with no visible purpose. Permissions belong here too: who may see receipts, who confirms, who corrects? That is set up front and not left to the system."
+        "text": "The booking decision, special cases such as entertainment or mixed receipts, and receipts with no recognisable purpose. Who may see, confirm and correct receipts we set up as permissions in advance."
       },
       {
         "type": "heading",
@@ -2749,23 +2778,20 @@ export const blogPosts: BlogPost[] = [
       },
       {
         "type": "paragraph",
-        "text": "Digital receipts have to be stored in a traceable and unaltered way. Whether the paper original may go after scanning is something you settle with your tax adviser before throwing it away."
+        "text": "Digital receipts must be kept traceable and unaltered, accounting vouchers for eight years. The paper original may be discarded after scanning only if the procedure is documented (a process description). You clarify that with your tax adviser before you throw anything away."
       },
       {
         "type": "heading",
-        "text": "Prerequisites"
+        "text": "Want this for your company?"
       },
       {
         "type": "paragraph",
-        "text": "A place where receipts should end up, and one person who can name the assignment rules. If filing today depends on mood, agree on a fixed structure first."
+        "text": "Then give us a call. In a first conversation we work out where your biggest lever is, and tell you honestly whether a system of your own is worth it."
       },
       {
-        "type": "heading",
-        "text": "Where to start"
-      },
-      {
-        "type": "paragraph",
-        "text": "With one type of receipt that comes up often, such as fuel receipts or supplier invoices by email. A simple measure is how many receipts pass through without a follow-up question."
+        "type": "link",
+        "text": "Call us: arrange a conversation",
+        "href": "/kontakt"
       },
       {
         "type": "link",
@@ -2789,22 +2815,22 @@ export const blogPosts: BlogPost[] = [
       {
         "type": "faq",
         "text": "Do I have to change my accounting software?",
-        "answer": "Not necessarily. Receipts can land in the system you already use, as long as it can be connected."
+        "answer": "No. Receipts land in the system you already use, as long as it can be connected."
       },
       {
         "type": "faq",
-        "text": "What happens with photos that are hard to read?",
-        "answer": "The system flags them and asks for a new photo or hands them to a person. It does not guess."
+        "text": "What happens to photos that are hard to read?",
+        "answer": "The system asks for a new photo straight away or passes the receipt to a person. It does not guess."
       },
       {
         "type": "faq",
         "text": "Can the system book receipts itself?",
-        "answer": "Not in the process described here. It prepares and files, and accounting confirms the booking."
+        "answer": "Not in the flow described here. It prepares and files, and accounting confirms the booking."
       },
       {
         "type": "faq",
-        "text": "Where are the receipts processed?",
-        "answer": "That is decided before the start: where data is processed, who has access and how long it is kept."
+        "text": "How do I know whether this is worth it for us?",
+        "answer": "Count how many receipts arrive per month and how many of them need a follow-up. If few arrive by one route, a fixed filing structure is often enough. If they come by several routes and follow-ups are routine, automation pays off."
       }
     ]
   },
@@ -2816,7 +2842,7 @@ export const blogPosts: BlogPost[] = [
     "excerpt": "How a system matches invoice and purchase order, flags differences and puts them in front of the team for approval, instead of every invoice being compared by hand.",
     "topicSlug": "ai-automation",
     "topic": "AI Automation",
-    "readTime": "5 min read",
+    "readTime": "3 min read",
     "featured": false,
     "publishedDate": "December 11, 2026",
     "author": "VentureLabs Team",
@@ -2830,44 +2856,74 @@ export const blogPosts: BlogPost[] = [
     "content": [
       {
         "type": "paragraph",
-        "text": "In digital invoice processing, a system reads the invoice, matches it to the purchase order and flags differences. People approve. The gain is that differences show up early and uneventful invoices move through quickly."
+        "text": "Digital invoice processing means more than filing incoming invoices as PDFs. We build you a system that reads every invoice, matches it against order and delivery note and shows you exactly what differs. Approval stays with you."
       },
       {
         "type": "heading",
-        "text": "Where the time goes today"
+        "text": "The problem: where your time goes today"
       },
       {
         "type": "paragraph",
-        "text": "Every invoice is opened on its own, compared with the order, sent round for approval and filed. Differences in quantity or price often only show up when the payment deadline is almost over."
+        "text": "Every invoice is opened individually, compared with the order, sent to the responsible person for approval and filed. The comparison is the smaller part. A lot of time goes on chasing: who ordered this? Did the goods arrive?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Differences in quantity or price often surface only when the payment deadline is almost up. And every invoice that slips through costs real money."
       },
       {
         "type": "heading",
-        "text": "How an invoice moves afterwards"
+        "text": "What an AI can take over"
+      },
+      {
+        "type": "paragraph",
+        "text": "An AI reads supplier, invoice number, line items, amounts, payment terms and bank details, even for suppliers with their own layout. It spots duplicate invoices, matches quantities and prices against order and delivery note and flags every difference. It reminds about approval and discount deadlines. Changed bank details or an unusual amount always go to a person."
+      },
+      {
+        "type": "heading",
+        "text": "How we work"
+      },
+      {
+        "type": "paragraph",
+        "text": "Invoice checking is only as good as the order data behind it. So we first clarify where your orders are recorded and who may approve what, and only then build."
       },
       {
         "type": "step",
-        "text": "Read the invoice",
-        "body": "The invoice arrives by email or upload. The system reads supplier, line items, amounts and payment terms."
+        "text": "Check",
+        "body": "In one to two days we look at where your invoices come from, where the orders are kept and who approves when. You get a recommendation on which suppliers to start with."
       },
       {
         "type": "step",
-        "text": "Match it to the order",
-        "body": "It looks for the matching purchase order and compares items, quantities and prices."
+        "text": "Build",
+        "body": "In a four-week sprint we build the first case: reading, duplicate detection, matching with the order, flagging differences, approval. Everything is connected to your ordering and accounting system."
       },
       {
         "type": "step",
-        "text": "Flag differences",
-        "body": "If something does not fit, it says exactly what differs: quantity, price or a missing item."
+        "text": "Care",
+        "body": "After that we stay involved. Together we measure how many invoices are approved without a follow-up, and add more suppliers."
       },
       {
-        "type": "step",
-        "text": "Put it up for approval",
-        "body": "Matching invoices go to the responsible person with a note, differing ones with a flag. Nothing is waved through silently."
+        "type": "heading",
+        "text": "Your system, your data"
       },
       {
-        "type": "step",
-        "text": "File and hand over",
-        "body": "After approval the invoice is filed and passed to accounting."
+        "type": "paragraph",
+        "text": "Invoices, orders and supplier data stay with your company. We do not take them, we deliver you the system. Your accounting team learns to set tolerances and approval limits and add new suppliers themselves, without needing us every time."
+      },
+      {
+        "type": "heading",
+        "text": "What your solution looks like afterwards"
+      },
+      {
+        "type": "paragraph",
+        "text": "An invoice arrives by email. The system reads it, finds the order and checks items, quantities and prices. If everything fits, it goes to approval with a note. If something differs, it says exactly what, and the person decides."
+      },
+      {
+        "type": "paragraph",
+        "text": "Nothing is paid without a person approving it. But nobody has to recalculate every invoice themselves any more."
+      },
+      {
+        "type": "paragraph",
+        "text": "A typical scenario, not a client project: A dealer receives ten invoices a day from the same five suppliers. Eight match the order and pass with one click. On two the price differs, and the system shows the line. Your team negotiates only those two."
       },
       {
         "type": "heading",
@@ -2875,7 +2931,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         "type": "paragraph",
-        "text": "The approval, negotiating price differences and deciding whether a partial delivery gets paid. The system presents and reminds, it does not pay."
+        "text": "Approval, negotiation over price differences and the decision whether a partial delivery is paid. The system presents and reminds, it does not pay."
       },
       {
         "type": "heading",
@@ -2883,23 +2939,20 @@ export const blogPosts: BlogPost[] = [
       },
       {
         "type": "paragraph",
-        "text": "Companies in Germany have to be able to receive electronic invoices. An invoice processing system should therefore read structured invoices as well as PDFs."
+        "text": "Companies in Germany have had to be able to receive electronic invoices since 1 January 2025. For issuing them, transition periods run until 2027 and 2028. The system therefore reads structured invoices as well as PDFs."
       },
       {
         "type": "heading",
-        "text": "Prerequisites"
+        "text": "Want this for your company?"
       },
       {
         "type": "paragraph",
-        "text": "Purchase orders have to be findable in one place, otherwise there is nothing to match against. A rule on who approves from which amount saves discussions later."
+        "text": "Then give us a call. In a first conversation we work out where your biggest lever is, and tell you honestly whether a system of your own is worth it."
       },
       {
-        "type": "heading",
-        "text": "Where to start"
-      },
-      {
-        "type": "paragraph",
-        "text": "With the suppliers that send most invoices and whose orders are well documented. A simple measure is the share of invoices approved without a follow-up question."
+        "type": "link",
+        "text": "Call us: arrange a conversation",
+        "href": "/kontakt"
       },
       {
         "type": "link",
@@ -2922,23 +2975,23 @@ export const blogPosts: BlogPost[] = [
       },
       {
         "type": "faq",
-        "text": "What if there is no purchase order for an invoice?",
-        "answer": "Then it is flagged as a special case and put in front of a person. That happens, for example with contracts or small amounts."
+        "text": "What if there is no order for the invoice?",
+        "answer": "Then it is flagged as a special case and passed to a person. Where that is frequent, a separate rule is worthwhile."
       },
       {
         "type": "faq",
         "text": "Does the system pay invoices itself?",
-        "answer": "No. Payments are made by accounting after approval."
+        "answer": "No. Accounting initiates payments after approval."
       },
       {
         "type": "faq",
-        "text": "Does it work with many suppliers who each have their own layout?",
-        "answer": "Yes, reading invoices is built for that. Rare layouts go to a person for review more often at the start."
+        "text": "Does it work with many suppliers who have their own layouts?",
+        "answer": "Yes. Rare layouts go to a person more often at first, and over time there are fewer."
       },
       {
         "type": "faq",
-        "text": "How reliable is the matching?",
-        "answer": "It is only as good as the order data behind it. Uncertain cases are presented, not decided."
+        "text": "Does the system detect forged invoices?",
+        "answer": "It detects irregularities such as changed bank details, an unknown supplier or an unusual amount and presents them. It is no guarantee against fraud, which is why approval stays with people."
       }
     ]
   },
@@ -2950,7 +3003,7 @@ export const blogPosts: BlogPost[] = [
     "excerpt": "How hours are captured by chat or voice message and assigned to the right project, and what needs to be set up for it.",
     "topicSlug": "ai-automation",
     "topic": "AI Automation",
-    "readTime": "5 min read",
+    "readTime": "4 min read",
     "featured": false,
     "publishedDate": "December 11, 2026",
     "author": "VentureLabs Team",
@@ -2964,48 +3017,74 @@ export const blogPosts: BlogPost[] = [
     "content": [
       {
         "type": "paragraph",
-        "text": "People who work in the trades or on construction sites rarely have time for an app with many fields. Time tracking by chat or voice message lowers the barrier: the team reports hours, the system assigns them to the project and asks when something is unclear."
+        "text": "Time tracking in the trades rarely fails for lack of will, but because of an app with too many fields. We build you time tracking where your team reports hours in one sentence, by chat or voice message. The system does the rest."
       },
       {
         "type": "heading",
-        "text": "Where the time goes today"
+        "text": "The problem: where your time goes today"
       },
       {
         "type": "paragraph",
-        "text": "Hours are filled in from memory on Friday, collected on slips of paper or chased by the office manager. That costs time in the office, and the numbers end up imprecise."
+        "text": "Hours are filled in from memory on Friday, collected on slips of paper or chased by the office manager over the phone. That costs time in the office, and the figures end up imprecise. For job costing and invoicing, imprecise hours are a real problem."
       },
       {
         "type": "paragraph",
-        "text": "A worked example, not a measurement: if ten people each catch up for 15 minutes a week and the office manager needs another hour to consolidate, that is a little over three and a half hours a week."
+        "text": "Worked example, not a measurement: if ten people each catch up for 15 minutes a week and the office manager needs another hour to consolidate, that comes to a good three and a half hours a week."
       },
       {
         "type": "heading",
-        "text": "How a report moves afterwards"
+        "text": "What an AI can take over"
+      },
+      {
+        "type": "paragraph",
+        "text": "An AI understands reports such as “Today 8 hours at Müller, bathroom”, also spoken and with site noise in the background. It assigns person, date and project and asks when two projects fit or the report does not match the schedule. In the evening it reminds whoever has not reported yet, and prepares the hours for payroll, invoicing and job costing."
+      },
+      {
+        "type": "heading",
+        "text": "How we work"
+      },
+      {
+        "type": "paragraph",
+        "text": "Time tracking the team does not use is worthless. So we build it into the channel your people already have on their phones, and by the rules that apply in your business."
       },
       {
         "type": "step",
-        "text": "Report",
-        "body": "The team writes or speaks into the chat they already use: “8 hours at Müller’s today, bathroom.”"
+        "text": "Check",
+        "body": "In one to two days we clarify which channel your team uses, what your projects are called and which rules apply to breaks, travel time and approvals."
       },
       {
         "type": "step",
-        "text": "Understand",
-        "body": "The system picks out person, date, hours and project, including from voice messages."
+        "text": "Build",
+        "body": "In a four-week sprint we build the first case: reporting by chat or voice, assigning to the project, follow-up questions, evaluation. The hours land in the system you already use."
       },
       {
         "type": "step",
-        "text": "Ask back",
-        "body": "If something is missing or does not fit the schedule, it asks briefly instead of guessing."
+        "text": "Care",
+        "body": "After that we stay involved. Together we look at how many hours are reported on the same day, and refine."
       },
       {
-        "type": "step",
-        "text": "Assign",
-        "body": "The hours are assigned to the project or cost centre."
+        "type": "heading",
+        "text": "Your system, your data"
       },
       {
-        "type": "step",
-        "text": "Evaluate",
-        "body": "They are evaluated by your rules, for example for payroll, invoicing or post-calculation."
+        "type": "paragraph",
+        "text": "Your people's hours stay with your company. We do not take them, we deliver you the system. Your office manager learns to create projects and adjust rules for breaks and travel time themselves when something changes in the business."
+      },
+      {
+        "type": "heading",
+        "text": "What your solution looks like afterwards"
+      },
+      {
+        "type": "paragraph",
+        "text": "In the evening your team reports in one sentence where they were. The system understands the report, asks when something is unclear and assigns the hours to the project. The next morning the office manager sees the current status instead of collecting slips on Friday."
+      },
+      {
+        "type": "paragraph",
+        "text": "For every entry it stays visible who reported or changed it and when. A report is a proposal the office manager can check."
+      },
+      {
+        "type": "paragraph",
+        "text": "A typical scenario, not a client project: A plumbing business with twelve people has so far reported hours on slips of paper. After the change everyone writes one sentence in the team chat in the evening. The office manager corrects only the cases the system has flagged as unclear."
       },
       {
         "type": "heading",
@@ -3013,7 +3092,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         "type": "paragraph",
-        "text": "Corrections, approval of hours and anything touching pay or billing. A report is a suggestion that can be checked."
+        "text": "Corrections, approval of hours and everything that touches payroll or billing. Who may see the times we set up as permissions in advance."
       },
       {
         "type": "heading",
@@ -3021,23 +3100,20 @@ export const blogPosts: BlogPost[] = [
       },
       {
         "type": "paragraph",
-        "text": "Working time has to be recorded in Germany. How exactly is set by law, collective agreements and, where there is one, a works council. Data protection needs clearing too, because working hours are personal data."
+        "text": "Working time must be recorded in Germany. How exactly is governed by law, collective agreement and, where there is one, a works council. Data protection also has to be clarified, because working hours are personal data."
       },
       {
         "type": "heading",
-        "text": "Prerequisites"
+        "text": "Want this for your company?"
       },
       {
         "type": "paragraph",
-        "text": "A list of projects with unambiguous names, a channel the team already uses and a rule for when hours have to be reported."
+        "text": "Then give us a call. In a first conversation we work out where your biggest lever is, and tell you honestly whether a system of your own is worth it."
       },
       {
-        "type": "heading",
-        "text": "Where to start"
-      },
-      {
-        "type": "paragraph",
-        "text": "With one team or one site that is ready to try it. A simple measure is the share of hours reported on the same day."
+        "type": "link",
+        "text": "Call us: arrange a conversation",
+        "href": "/kontakt"
       },
       {
         "type": "link",
@@ -3060,23 +3136,23 @@ export const blogPosts: BlogPost[] = [
       },
       {
         "type": "faq",
-        "text": "Does everyone need a smartphone?",
-        "answer": "For this route, yes. Anyone who does not want one can report through a trusted colleague or keep using paper, and the system can take in both."
+        "text": "Do all employees need a smartphone?",
+        "answer": "For this route, yes. Anyone who does not want to use one can report through a trusted colleague or keep using paper, and the system can take in both."
       },
       {
         "type": "faq",
         "text": "What happens to voice messages?",
-        "answer": "They are converted to text and evaluated like a chat message. Where processing runs and how long recordings are kept is decided in advance."
+        "answer": "They are converted to text and handled like a chat message. Where processing takes place and how long the recording is kept we settle in advance."
       },
       {
         "type": "faq",
-        "text": "Does this replace our time tracking software?",
-        "answer": "Not necessarily. Hours can land in the system you already use."
+        "text": "Does this replace our time-tracking software?",
+        "answer": "Not necessarily. The hours can land in the system you already use."
       },
       {
         "type": "faq",
-        "text": "Who sees the times?",
-        "answer": "You set that through permissions, for example per person, project or role."
+        "text": "Is this a monitoring tool?",
+        "answer": "No. Irregularities such as being on two sites at the same time are flagged and clarified with the person, not corrected automatically."
       }
     ]
   },
@@ -3088,7 +3164,7 @@ export const blogPosts: BlogPost[] = [
     "excerpt": "How request, cover check, approval and calendar entry run as one process, instead of requests being scattered over emails, slips of paper and chats.",
     "topicSlug": "ai-automation",
     "topic": "AI Automation",
-    "readTime": "5 min read",
+    "readTime": "4 min read",
     "featured": false,
     "publishedDate": "December 11, 2026",
     "author": "VentureLabs Team",
@@ -3102,39 +3178,74 @@ export const blogPosts: BlogPost[] = [
     "content": [
       {
         "type": "paragraph",
-        "text": "People searching for a leave request usually want a template. This article is for anyone who wants to replace the template: a digital leave request joins request, cover check, approval and calendar into one process, so nobody compares slips of paper and chat messages any more."
+        "text": "Digitising the leave request means more than sending the form as a PDF. We build you a flow in which request, cover check, approval and calendar come together, without anyone reconciling slips of paper and chat messages."
       },
       {
         "type": "heading",
-        "text": "Where the time goes today"
+        "text": "The problem: where your time goes today"
       },
       {
         "type": "paragraph",
-        "text": "Requests arrive by email, on paper or in a chat. Someone checks that cover is arranged, asks the manager, enters the leave in the calendar and confirms to the team. Each step is small, but together they cost time and patience."
+        "text": "Requests arrive by email, on paper or in chat. Someone checks whether cover is in place, asks the manager, enters the leave in the calendar and confirms to the team. Each step is small, together they cost nerves."
+      },
+      {
+        "type": "paragraph",
+        "text": "Especially expensive are the cases where two requests for the same period are approved one after the other because nobody had the first in view."
       },
       {
         "type": "heading",
-        "text": "How a request moves afterwards"
+        "text": "What an AI can take over"
+      },
+      {
+        "type": "paragraph",
+        "text": "An AI takes the request in the channel your team already uses, even as a free-form message. It checks deadlines, remaining leave, blackout periods and whether the cover person is free themselves, and shows who else is away in the same period. After approval it enters the leave in the calendar and lets the person know."
+      },
+      {
+        "type": "heading",
+        "text": "How we work"
+      },
+      {
+        "type": "paragraph",
+        "text": "In most companies leave rules are written down nowhere, they live in the office manager's head. So our first step is to write them down with you."
       },
       {
         "type": "step",
-        "text": "Submit the request",
-        "body": "The person gives dates and cover, in the channel the team already uses."
+        "text": "Check",
+        "body": "In one to two days we write down with you the rules that live in the office manager's head today: deadlines, blackout periods, cover, approval, different models such as part-time or shifts."
       },
       {
         "type": "step",
-        "text": "Check the rules",
-        "body": "The system checks deadlines, remaining leave, blocked periods and whether the cover is free themselves."
+        "text": "Build",
+        "body": "In a four-week sprint we build the flow in the channel your team uses, and connect the calendar and, where relevant, your HR software."
       },
       {
         "type": "step",
-        "text": "Put it up for approval",
-        "body": "The responsible person gets the request with all details and decides."
+        "text": "Care",
+        "body": "After that we stay involved. Together we look at how many requests pass without a follow-up, and adjust rules when something changes."
       },
       {
-        "type": "step",
-        "text": "Enter and confirm",
-        "body": "After approval the leave is in the calendar and the person is told."
+        "type": "heading",
+        "text": "Your system, your data"
+      },
+      {
+        "type": "paragraph",
+        "text": "Absences and leave balances stay with your company. We do not take them, we deliver you the system. Your HR people learn to change blackout periods, cover and rules themselves, for example when a new team joins."
+      },
+      {
+        "type": "heading",
+        "text": "What your solution looks like afterwards"
+      },
+      {
+        "type": "paragraph",
+        "text": "A request arrives as a message: “Leave from 4 to 15 August, Anna covers.” The system checks the rules and shows the approver who else is away. With one click the leave is approved, entered in the calendar and the remaining leave updated."
+      },
+      {
+        "type": "paragraph",
+        "text": "Nobody looks for the slip of paper any more, and double-booked periods are caught before approval."
+      },
+      {
+        "type": "paragraph",
+        "text": "A typical scenario, not a client project: A business with 25 people and three teams has so far managed leave by email and a wall calendar. After the change everyone submits the request in the team chat, the team lead sees at once who is away in that period, and the calendar updates itself."
       },
       {
         "type": "heading",
@@ -3142,31 +3253,28 @@ export const blogPosts: BlogPost[] = [
       },
       {
         "type": "paragraph",
-        "text": "The decision. The system can show that three people would be away at once, but it does not decide who gets leave first. Special cases such as parental leave or unpaid leave belong in human hands as well."
+        "text": "The decision. The system can show that three people would be away at the same time, it does not decide who gets leave first. Special cases such as parental leave or unpaid leave stay in human hands."
       },
       {
         "type": "heading",
-        "text": "What to clear up front"
+        "text": "What to clarify beforehand"
       },
       {
         "type": "paragraph",
-        "text": "Leave data is personal data. Who sees what is set through permissions, and where there is a works council it should be involved early."
+        "text": "Leave data is personal data. Who may see what we set through permissions, and where there is a works council it should be involved early. For the team it is often enough to see that someone is away, without the reason."
       },
       {
         "type": "heading",
-        "text": "Prerequisites"
+        "text": "Want this for your company?"
       },
       {
         "type": "paragraph",
-        "text": "Clear rules that can be written down: deadlines, blocked periods, cover, who approves. What today lives only in the office manager’s head has to go on paper first."
+        "text": "Then give us a call. In a first conversation we work out where your biggest lever is, and tell you honestly whether a system of your own is worth it."
       },
       {
-        "type": "heading",
-        "text": "Where to start"
-      },
-      {
-        "type": "paragraph",
-        "text": "With one team whose rules are simple. One measure: how many requests pass through without a follow-up question."
+        "type": "link",
+        "text": "Call us: arrange a conversation",
+        "href": "/kontakt"
       },
       {
         "type": "link",
@@ -3190,12 +3298,12 @@ export const blogPosts: BlogPost[] = [
       {
         "type": "faq",
         "text": "Do we need HR software for this?",
-        "answer": "Not necessarily. The process can run in the calendar and chat you already use, or connect to existing software."
+        "answer": "Not necessarily. The flow can run in the calendar and chat you already use, or connect to existing software."
       },
       {
         "type": "faq",
         "text": "Can the system approve requests itself?",
-        "answer": "Only if you set that for clear cases, for example one day of leave with no overlap. When in doubt the request goes to a person."
+        "answer": "Only if you set that for clear cases, for example one day of leave with no overlap. In case of doubt the request goes to a person."
       },
       {
         "type": "faq",
@@ -3204,8 +3312,13 @@ export const blogPosts: BlogPost[] = [
       },
       {
         "type": "faq",
-        "text": "Where do I find a template?",
-        "answer": "This article is not a template. If all you need is a form, trade associations and chambers publish samples."
+        "text": "How does the system deal with remaining leave and carry-over?",
+        "answer": "It calculates by the rules you store and shows the balance when a request is made. Which rules apply is set by your employment contract or works agreement, not by the system."
+      },
+      {
+        "type": "faq",
+        "text": "Where can I find a template?",
+        "answer": "This article is not a template. Anyone who just needs a form will find samples from associations and chambers."
       }
     ]
   },
@@ -3217,7 +3330,7 @@ export const blogPosts: BlogPost[] = [
     "excerpt": "How requests are sorted and replies drafted in your tone, and why nothing is sent until a person agrees.",
     "topicSlug": "ai-automation",
     "topic": "AI Automation",
-    "readTime": "6 min read",
+    "readTime": "3 min read",
     "featured": false,
     "publishedDate": "December 11, 2026",
     "author": "VentureLabs Team",
@@ -3231,39 +3344,74 @@ export const blogPosts: BlogPost[] = [
     "content": [
       {
         "type": "paragraph",
-        "text": "In mid-sized companies, AI in customer service helps most with the requests that keep repeating: they are sorted, the reply is drafted in your tone, and a person approves. That saves rewriting the same answers without leaving customers alone with a machine."
+        "text": "In a mid-sized company, AI in customer service pays off where you write the same answers anew every day. We build you a system that sorts requests and prepares the reply in your tone. A person approves, and customers are never left alone with a machine."
       },
       {
         "type": "heading",
-        "text": "Where the time goes today"
+        "text": "The problem: where your time goes today"
       },
       {
         "type": "paragraph",
-        "text": "Requests pile up in the inbox. A large part asks the same things: delivery status, opening hours, a copy of an invoice, the status of a quote. Every reply is written from scratch, and the urgent cases sit somewhere in the middle."
+        "text": "Requests pile up in the inbox. A large share ask the same thing: delivery status, opening hours, a copy of an invoice, the status of a quote. Every reply is written from scratch, and the urgent cases sit somewhere in the middle."
+      },
+      {
+        "type": "paragraph",
+        "text": "Anyone replying in a hurry writes shorter and less precisely than they would like."
       },
       {
         "type": "heading",
-        "text": "How a request moves afterwards"
+        "text": "What an AI can take over"
+      },
+      {
+        "type": "paragraph",
+        "text": "An AI recognises topic, urgency and customer and looks up what you already know: order status, delivery date, earlier emails. It separates routine questions from cases that need review and from those that are never prepared, such as complaints. For the routine it writes a draft in your tone and learns from what you change in it."
+      },
+      {
+        "type": "heading",
+        "text": "How we work"
+      },
+      {
+        "type": "paragraph",
+        "text": "A draft is only good if it sounds like you and contains the right data. So we build it from your real earlier replies and connect the systems that hold your data."
       },
       {
         "type": "step",
-        "text": "Read the request",
-        "body": "The system recognises topic, urgency and the customer."
+        "text": "Check",
+        "body": "In one to two days we look at your requests: which come most often, where do the answers live, what must never be prepared automatically, such as complaints or legal matters?"
       },
       {
         "type": "step",
-        "text": "Sort",
-        "body": "The request goes to the right team, urgent ones first."
+        "text": "Build",
+        "body": "In a four-week sprint we build the flow for the first request type and connect the mailbox and the system holding the data. Data in the draft comes from your systems, not from the model's memory."
       },
       {
         "type": "step",
-        "text": "Draft a reply",
-        "body": "From your earlier replies and documents a draft is written in your tone, with the data it needs."
+        "text": "Care",
+        "body": "After that we look together at your edits to the draft and refine templates and rules."
       },
       {
-        "type": "step",
-        "text": "Approve",
-        "body": "A person checks, edits and sends. Nothing goes out without agreement."
+        "type": "heading",
+        "text": "Your system, your data"
+      },
+      {
+        "type": "paragraph",
+        "text": "Customer requests and replies stay with your company. We do not take them, we deliver you the system. Your team learns to adjust templates, tone and the list of off-limits cases themselves."
+      },
+      {
+        "type": "heading",
+        "text": "What your solution looks like afterwards"
+      },
+      {
+        "type": "paragraph",
+        "text": "A request arrives, the system classifies it and proposes a reply, with the current delivery status from your system. You read, change if needed and send. Nothing goes out without your approval."
+      },
+      {
+        "type": "paragraph",
+        "text": "What you change in the draft shows the system where it is still off. Over time you have to change less."
+      },
+      {
+        "type": "paragraph",
+        "text": "A typical scenario, not a client project: A dealer answers 40 emails a day, most about delivery status and invoice copies. After the change, ready drafts wait for those cases. The team takes the time for complaints and advice."
       },
       {
         "type": "heading",
@@ -3271,31 +3419,20 @@ export const blogPosts: BlogPost[] = [
       },
       {
         "type": "paragraph",
-        "text": "Complaints, goodwill, prices, legal matters and anything that needs a relationship. Requests the system cannot place with confidence also go to a person."
+        "text": "Complaints, goodwill, prices, legal matters and everything that needs a relationship. Requests the system cannot place with confidence also go to a person."
       },
       {
         "type": "heading",
-        "text": "Chatbot or agent?"
+        "text": "Want this for your company?"
       },
       {
         "type": "paragraph",
-        "text": "A chatbot answers questions directly. An agent that prepares drafts and looks up data can do more but needs clear limits. The difference is covered in the article on AI agents and chatbots."
+        "text": "Then give us a call. In a first conversation we work out where your biggest lever is, and tell you honestly whether a system of your own is worth it."
       },
       {
-        "type": "heading",
-        "text": "Prerequisites"
-      },
-      {
-        "type": "paragraph",
-        "text": "A store of your previous replies, a list of the most common types of request and a rule for what is never answered automatically."
-      },
-      {
-        "type": "heading",
-        "text": "Where to start"
-      },
-      {
-        "type": "paragraph",
-        "text": "With the type of request that comes up most often and has few special cases. A simple measure is how much of a draft is still changed before sending."
+        "type": "link",
+        "text": "Call us: arrange a conversation",
+        "href": "/kontakt"
       },
       {
         "type": "link",
@@ -3323,23 +3460,28 @@ export const blogPosts: BlogPost[] = [
       },
       {
         "type": "faq",
-        "text": "Will customers notice that an AI helped write the reply?",
-        "answer": "The draft is prepared in your tone and checked and sent by a person. Whether and how you mention the use is your decision."
+        "text": "Will customers notice that an AI helped write?",
+        "answer": "The draft is prepared in your tone and checked and sent by a person. Whether and how you mention the use is up to you."
       },
       {
         "type": "faq",
         "text": "Are replies sent automatically?",
-        "answer": "Not in the process described here. Nothing is sent before approval."
+        "answer": "Not in the flow described here. Sending happens only after approval."
       },
       {
         "type": "faq",
-        "text": "Which systems can be connected?",
-        "answer": "That depends on your inbox, ticketing or CRM system and is clarified beforehand."
+        "text": "How is this different from a chatbot?",
+        "answer": "A chatbot answers directly. Here a system prepares drafts that a person approves. More in the piece on AI agent versus chatbot."
       },
       {
         "type": "faq",
-        "text": "How many requests do you need for it to be worth it?",
+        "text": "How many requests are needed for it to be worthwhile?",
         "answer": "There is no fixed number. What matters more is that a large share of requests repeat."
+      },
+      {
+        "type": "faq",
+        "text": "What if the system writes something wrong?",
+        "answer": "That is what approval is for: a person reads before anything goes out. Mistakes caught there show which rule or source needs adding."
       }
     ]
   },
@@ -3351,7 +3493,7 @@ export const blogPosts: BlogPost[] = [
     "excerpt": "How overdue invoices are found and reminders prepared, with your team confirming before anything goes out.",
     "topicSlug": "ai-automation",
     "topic": "AI Automation",
-    "readTime": "5 min read",
+    "readTime": "3 min read",
     "featured": false,
     "publishedDate": "December 11, 2026",
     "author": "VentureLabs Team",
@@ -3365,48 +3507,74 @@ export const blogPosts: BlogPost[] = [
     "content": [
       {
         "type": "paragraph",
-        "text": "In automated dunning, a system finds overdue invoices and prepares the right reminder. Your team confirms before it goes out. You set the levels and the tone."
+        "text": "In dunning, overdue invoices often get noticed only when someone happens to look at the list. We build you a system that spots overdue items daily and prepares the matching reminder. Your team confirms before it goes out."
       },
       {
         "type": "heading",
-        "text": "Where the time goes today"
+        "text": "The problem: where your time goes today"
       },
       {
         "type": "paragraph",
-        "text": "Overdue invoices are noticed when someone happens to look at the list. Then the incoming payment is checked, the contact found, a text written and a follow-up set. The later this happens, the longer the money stays out."
+        "text": "First the incoming payment is checked, then the contact is found, a text is written and followed up. The later that happens, the longer the money stays out. And the more irregular the dunning, the more awkward it gets: one customer receives an email after three days, another after three months."
       },
       {
         "type": "paragraph",
-        "text": "If you only need a template for a payment reminder, chambers and associations publish them. This article is about the process behind it."
+        "text": "Anyone who only needs a template for a payment reminder will find one from chambers and associations. This is about the process behind it."
       },
       {
         "type": "heading",
-        "text": "How a reminder moves afterwards"
+        "text": "What an AI can take over"
+      },
+      {
+        "type": "paragraph",
+        "text": "Every day an AI compares invoices with incoming payments and spots overdue items, partial payments and disputed invoices. It sets the stage from age and history and prepares the reminder in the agreed tone, with invoice number, amount and payment route. Afterwards it tracks the deadline and speaks up if nothing happens."
+      },
+      {
+        "type": "heading",
+        "text": "How we work"
+      },
+      {
+        "type": "paragraph",
+        "text": "A wrong reminder to a good customer costs more than a late one. So we start with clean payment data and the friendliest stage, not with all stages at once."
       },
       {
         "type": "step",
-        "text": "Spot what is overdue",
-        "body": "The system compares invoices with incoming payments and reports what is past the payment date."
+        "text": "Check",
+        "body": "In one to two days we clarify where your invoices and incoming payments are kept, how dunning works today and which customer groups there are."
       },
       {
         "type": "step",
-        "text": "Check the case",
-        "body": "It shows contact, history and earlier reminders, for example whether a part payment has already arrived."
+        "text": "Build",
+        "body": "In a four-week sprint we build the first stage, the friendly reminder, and connect accounting and mailbox. Further stages follow once the first runs reliably."
       },
       {
         "type": "step",
-        "text": "Prepare the reminder",
-        "body": "Depending on the level, a draft is written in the agreed tone: friendly reminder, first dunning letter, further steps."
+        "text": "Care",
+        "body": "After that we stay involved. Together we measure how quickly the first reminder goes out after the due date, and adjust stages and tone."
       },
       {
-        "type": "step",
-        "text": "Confirm",
-        "body": "Your team checks and confirms. Only then is it sent."
+        "type": "heading",
+        "text": "Your system, your data"
       },
       {
-        "type": "step",
-        "text": "Follow up",
-        "body": "The system remembers deadlines and speaks up if nothing happens."
+        "type": "paragraph",
+        "text": "Invoices, payments and customer data stay with your company. We do not take them, we deliver you the system. Your accounting team learns to maintain stages, deadlines and the tone per customer group themselves."
+      },
+      {
+        "type": "heading",
+        "text": "What your solution looks like afterwards"
+      },
+      {
+        "type": "paragraph",
+        "text": "Every morning a short list is ready: these invoices are overdue, here are the prepared reminders. Your team checks, confirms or skips one. Only then is it sent, and the system remembers the next deadline."
+      },
+      {
+        "type": "paragraph",
+        "text": "Disputed invoices and cases with a partial payment are not chased but stay with a person."
+      },
+      {
+        "type": "paragraph",
+        "text": "A typical scenario, not a client project: A service provider with 150 open invoices has so far chased when time allowed. After the change the first friendly reminder goes out evenly a few days after the due date, once the team has confirmed."
       },
       {
         "type": "heading",
@@ -3414,7 +3582,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         "type": "paragraph",
-        "text": "Dealing with regular customers, payment plans, disputes and the step to debt collection. A friendly reminder to a long-standing customer is different from a third dunning letter to a new one."
+        "text": "Dealing with regular customers, payment plans, disputes and the step to debt collection. A friendly reminder to a long-standing customer is different from the third letter to a new one."
       },
       {
         "type": "heading",
@@ -3422,23 +3590,20 @@ export const blogPosts: BlogPost[] = [
       },
       {
         "type": "paragraph",
-        "text": "Default, deadlines and dunning fees follow legal rules. Levels and deadlines should be agreed with your tax or legal adviser before they go into the system."
+        "text": "Towards businesses, a debtor is in default at the latest 30 days after the due date and receipt of the invoice, even without a reminder. Towards consumers that applies only if the invoice points it out. You agree stages, deadlines and dunning fees with your tax or legal adviser before the start."
       },
       {
         "type": "heading",
-        "text": "Prerequisites"
+        "text": "Want this for your company?"
       },
       {
         "type": "paragraph",
-        "text": "A list of invoices with payment dates and a source for incoming payments, such as accounting or a bank connection. Without reliable payment data there is a risk of wrong reminders."
+        "text": "Then give us a call. In a first conversation we work out where your biggest lever is, and tell you honestly whether a system of your own is worth it."
       },
       {
-        "type": "heading",
-        "text": "Where to start"
-      },
-      {
-        "type": "paragraph",
-        "text": "With the first level, the friendly reminder. It carries the least risk, and the benefit shows quickly."
+        "type": "link",
+        "text": "Call us: arrange a conversation",
+        "href": "/kontakt"
       },
       {
         "type": "link",
@@ -3462,22 +3627,27 @@ export const blogPosts: BlogPost[] = [
       {
         "type": "faq",
         "text": "Are reminders sent automatically?",
-        "answer": "Not in the process described here. Your team confirms every reminder."
+        "answer": "Not in the flow described here. Your team confirms every reminder."
       },
       {
         "type": "faq",
         "text": "What if a payment is not yet booked?",
-        "answer": "Then a wrong reminder could go out. That is why the check runs against current payment data, and a person is asked when in doubt."
+        "answer": "Then a wrong reminder would go out. That is why the check runs against current payment data, and in case of doubt a person is asked."
       },
       {
         "type": "faq",
         "text": "Can the tone be adjusted?",
-        "answer": "Yes, you set levels and tone, also per customer group."
+        "answer": "Yes, you set stages and tone, also per customer group."
       },
       {
         "type": "faq",
         "text": "Does this replace our accounting software?",
-        "answer": "No. The system works with the data that sits there."
+        "answer": "No. The system works with the data held there."
+      },
+      {
+        "type": "faq",
+        "text": "What happens with a disputed invoice?",
+        "answer": "If it is flagged as disputed, no reminder is prepared. The case stays with a person until it is resolved."
       }
     ]
   },
@@ -3489,7 +3659,7 @@ export const blogPosts: BlogPost[] = [
     "excerpt": "How emails are recognised, assigned to the right team and marked by urgency, so that not everyone reads everything in the shared inbox.",
     "topicSlug": "ai-automation",
     "topic": "AI Automation",
-    "readTime": "5 min read",
+    "readTime": "3 min read",
     "featured": false,
     "publishedDate": "December 11, 2026",
     "author": "VentureLabs Team",
@@ -3503,39 +3673,74 @@ export const blogPosts: BlogPost[] = [
     "content": [
       {
         "type": "paragraph",
-        "text": "In a shared inbox nobody often knows who deals with which email. With AI email management, each message is recognised, assigned to a team or person and marked by urgency. Routing follows your own responsibilities."
+        "text": "Email management with AI starts with the shared inbox, where it is often unclear who is dealing with which email. We build you a system that recognises every email, assigns it to the responsible person and makes urgent items visible."
       },
       {
         "type": "heading",
-        "text": "Where the time goes today"
+        "text": "The problem: where your time goes today"
       },
       {
         "type": "paragraph",
-        "text": "Every new email is read by several people, who then decide whether they are responsible. Some of it sits because everyone assumes someone else is on it. Other messages are answered twice."
+        "text": "Every new email is read by several people who then decide whether they are responsible. Some things sit because everyone assumes someone else is on it. Others are answered twice."
+      },
+      {
+        "type": "paragraph",
+        "text": "Most expensive is the email that goes unnoticed for three days although it was urgent."
       },
       {
         "type": "heading",
-        "text": "How an email moves afterwards"
+        "text": "What an AI can take over"
+      },
+      {
+        "type": "paragraph",
+        "text": "An AI reads topic, sender and urgency of each email and recognises whether it belongs to a running case. It assigns it by your responsibility list, sorts out advertising and automated mail and shows who has taken an email over. If something sits too long, it reminds the person and then the cover."
+      },
+      {
+        "type": "heading",
+        "text": "How we work"
+      },
+      {
+        "type": "paragraph",
+        "text": "The hardest part of a sorted inbox is the list of who is responsible for what. We write that down with you first, the technology comes after."
       },
       {
         "type": "step",
-        "text": "Read the email",
-        "body": "The system recognises topic, sender and urgency."
+        "text": "Check",
+        "body": "In one to two days we write down your responsibilities with you and look at what actually arrives in the inbox. That list is often half the gain already."
       },
       {
         "type": "step",
-        "text": "Assign it",
-        "body": "The email goes to the responsible team or person, following the list of responsibilities you set."
+        "text": "Build",
+        "body": "In a four-week sprint we build the assignment for the first inbox and connect it to your mail system. The assignment is visible where your team works."
       },
       {
         "type": "step",
-        "text": "Mark it",
-        "body": "Urgent items become visible, ads and automated messages sort themselves out."
+        "text": "Care",
+        "body": "After that we look together at how often emails still have to be redirected, and refine the rules."
       },
       {
-        "type": "step",
-        "text": "Take it on",
-        "body": "Whoever takes the email on is visible in the inbox, so it is not handled twice."
+        "type": "heading",
+        "text": "Your system, your data"
+      },
+      {
+        "type": "paragraph",
+        "text": "Your emails stay with your company. We do not take them, we deliver you the system. Your team learns to change responsibilities themselves, for example during holidays or when someone changes role."
+      },
+      {
+        "type": "heading",
+        "text": "What your solution looks like afterwards"
+      },
+      {
+        "type": "paragraph",
+        "text": "An email arrives and shortly afterwards sits with the right person, with urgency and a short summary. Whoever takes it over becomes visible. If it sits, the system contacts the cover."
+      },
+      {
+        "type": "paragraph",
+        "text": "The system sorts and marks. It deletes nothing and answers nothing without approval."
+      },
+      {
+        "type": "paragraph",
+        "text": "A typical scenario, not a client project: A business with an info@ inbox and four people responsible has so far distributed emails by calling out. After the change every email goes to the right team, and urgent ones are on top."
       },
       {
         "type": "heading",
@@ -3543,31 +3748,28 @@ export const blogPosts: BlogPost[] = [
       },
       {
         "type": "paragraph",
-        "text": "The reply and the decision. The system sorts, it does not delete anything and does not answer without approval. Emails it cannot place go to a fixed contact person."
+        "text": "The reply and the decision. Emails the system cannot place go to a fixed contact person."
       },
       {
         "type": "heading",
-        "text": "What to clear up front"
+        "text": "What to clarify beforehand"
       },
       {
         "type": "paragraph",
-        "text": "Who may read which emails? Assigning by topic is also an access question, for example with HR matters or contracts. That is handled through permissions, not through trust."
+        "text": "Who may read which emails? Assigning by topic is also a question of access, for example for personnel matters or contracts. We regulate that through permissions, not through trust."
       },
       {
         "type": "heading",
-        "text": "Prerequisites"
+        "text": "Want this for your company?"
       },
       {
         "type": "paragraph",
-        "text": "A list of responsibilities that can be written down, and an inbox the system can be connected to."
+        "text": "Then give us a call. In a first conversation we work out where your biggest lever is, and tell you honestly whether a system of your own is worth it."
       },
       {
-        "type": "heading",
-        "text": "Where to start"
-      },
-      {
-        "type": "paragraph",
-        "text": "With one shared inbox, such as info@ or the orders inbox. One measure is how often emails still have to be rerouted."
+        "type": "link",
+        "text": "Call us: arrange a conversation",
+        "href": "/kontakt"
       },
       {
         "type": "link",
@@ -3596,7 +3798,7 @@ export const blogPosts: BlogPost[] = [
       {
         "type": "faq",
         "text": "Does this work with Outlook and Gmail?",
-        "answer": "That depends on the connection and is clarified beforehand. Common mailboxes can usually be connected."
+        "answer": "That depends on the connection and is clarified in advance. Common mailboxes can usually be connected."
       },
       {
         "type": "faq",
@@ -3606,7 +3808,7 @@ export const blogPosts: BlogPost[] = [
       {
         "type": "faq",
         "text": "What if an email is assigned wrongly?",
-        "answer": "It can be rerouted, and the correction feeds into the rules."
+        "answer": "It can be redirected, and the correction feeds into the rules."
       },
       {
         "type": "faq",
@@ -3623,7 +3825,7 @@ export const blogPosts: BlogPost[] = [
     "excerpt": "How meeting requests are read from emails, free slots proposed and confirmed appointments entered, without anyone typing them in by hand.",
     "topicSlug": "ai-automation",
     "topic": "AI Automation",
-    "readTime": "5 min read",
+    "readTime": "3 min read",
     "featured": false,
     "publishedDate": "December 11, 2026",
     "author": "VentureLabs Team",
@@ -3637,39 +3839,74 @@ export const blogPosts: BlogPost[] = [
     "content": [
       {
         "type": "paragraph",
-        "text": "Appointment requests often arrive as an email: “Do you have time next week?” In automated scheduling, a system reads the request, proposes free slots and enters the appointment in the calendar after confirmation. Whom to commit to stays a decision for your people."
+        "text": "Scheduling by email can be automated without introducing a booking tool. The request arrives as always: “Do you have time next week?” We build you a system that reads it, proposes free times and enters the appointment in the calendar after confirmation."
       },
       {
         "type": "heading",
-        "text": "Where the time goes today"
+        "text": "The problem: where your time goes today"
       },
       {
         "type": "paragraph",
-        "text": "The request is in one email, the calendar in another program. Someone checks, writes back, waits for the answer, proposes a new date and finally types the result into the calendar. Three or four emails for one appointment is normal."
+        "text": "The request is in an email, the calendar in another program. Someone checks, writes back, waits for the answer, proposes a new time and finally types the result into the calendar. Three or four emails for one appointment are normal."
+      },
+      {
+        "type": "paragraph",
+        "text": "Then there is the waiting: every round takes half a day, and a request on Monday becomes an appointment on Thursday."
       },
       {
         "type": "heading",
-        "text": "How an appointment moves afterwards"
+        "text": "What an AI can take over"
+      },
+      {
+        "type": "paragraph",
+        "text": "An AI recognises that an email wants an appointment and reads out purpose, duration and preferred time window. It checks your calendar by your rules, such as buffers and travel time, and proposes two or three suitable times. After confirmation it enters the appointment, and rescheduling or cancelling runs the same way."
+      },
+      {
+        "type": "heading",
+        "text": "How we work"
+      },
+      {
+        "type": "paragraph",
+        "text": "An appointment is quickly proposed once it is clear how long it takes and when it fits. We set these rules with you before the system makes its first proposal."
       },
       {
         "type": "step",
-        "text": "Read the request",
-        "body": "The system recognises that the email wants an appointment and what is asked for: occasion, length, time window."
+        "text": "Check",
+        "body": "In one to two days we clarify which appointment types you have, how long they take and by which rules you allocate them."
       },
       {
         "type": "step",
-        "text": "Find free slots",
-        "body": "It checks the calendar of the responsible person and your rules, such as buffers and travel time."
+        "text": "Build",
+        "body": "In a four-week sprint we build the flow for the first appointment type and connect mailbox and calendar. Proposals go out after your approval or, in clear cases, by your rules."
       },
       {
         "type": "step",
-        "text": "Send a proposal",
-        "body": "Two or three fitting slots go back as a draft. It is sent after approval or, in clear cases, by your rules."
+        "text": "Care",
+        "body": "After that we check together how many emails an appointment still takes, and add further appointment types."
       },
       {
-        "type": "step",
-        "text": "Enter it",
-        "body": "Once the other side confirms, the appointment is in the calendar with the key details from the email."
+        "type": "heading",
+        "text": "Your system, your data"
+      },
+      {
+        "type": "paragraph",
+        "text": "Calendar and emails stay with your company. We do not take them, we deliver you the system. Your team learns to adjust appointment types, buffers and possible times themselves."
+      },
+      {
+        "type": "heading",
+        "text": "What your solution looks like afterwards"
+      },
+      {
+        "type": "paragraph",
+        "text": "An email arrives, and shortly afterwards the proposal with two or three free times is ready for approval. Once the other side confirms, the appointment is in the calendar, with the key details from the email."
+      },
+      {
+        "type": "paragraph",
+        "text": "Three or four emails become one round. Important contacts always go to a person."
+      },
+      {
+        "type": "paragraph",
+        "text": "A typical scenario, not a client project: A consultancy has so far arranged first meetings by email ping-pong. After the change every request gets a proposal within minutes, and the team only approves."
       },
       {
         "type": "heading",
@@ -3677,23 +3914,20 @@ export const blogPosts: BlogPost[] = [
       },
       {
         "type": "paragraph",
-        "text": "Special requests, rescheduling with important contacts and the question of whom to offer which appointment at all. Commitments that need preparation belong here too."
+        "text": "Special requests, rescheduling for important contacts and the question of who is offered which appointment at all."
       },
       {
         "type": "heading",
-        "text": "Prerequisites"
+        "text": "Want this for your company?"
       },
       {
         "type": "paragraph",
-        "text": "A well-kept calendar where appointments really are, and rules for length, buffer and the times when appointments are possible. If you plan by feel today, set that down first."
+        "text": "Then give us a call. In a first conversation we work out where your biggest lever is, and tell you honestly whether a system of your own is worth it."
       },
       {
-        "type": "heading",
-        "text": "Where to start"
-      },
-      {
-        "type": "paragraph",
-        "text": "With one type of appointment that comes up often, such as first meetings or site visits. One measure is how many back-and-forth emails an appointment takes."
+        "type": "link",
+        "text": "Call us: arrange a conversation",
+        "href": "/kontakt"
       },
       {
         "type": "link",
@@ -3717,22 +3951,27 @@ export const blogPosts: BlogPost[] = [
       {
         "type": "faq",
         "text": "Do I need a booking tool for this?",
-        "answer": "Not necessarily. The system works with the emails that arrive anyway and with your calendar. A booking link remains an alternative."
+        "answer": "Not necessarily. The system works with the emails that arrive anyway and your calendar. A booking link remains an alternative."
       },
       {
         "type": "faq",
         "text": "Which calendars can be connected?",
-        "answer": "That depends on your system and is clarified beforehand."
+        "answer": "That depends on your system and is clarified in advance."
       },
       {
         "type": "faq",
         "text": "Are appointments confirmed automatically?",
-        "answer": "Only in cases you define. When in doubt the proposal goes to a person."
+        "answer": "Only in cases you define for that. In case of doubt the proposal goes to a person."
       },
       {
         "type": "faq",
-        "text": "What about double bookings?",
+        "text": "What happens with double bookings?",
         "answer": "The system checks the calendar before every proposal. If a conflict remains, it reports it."
+      },
+      {
+        "type": "faq",
+        "text": "When is a booking link better?",
+        "answer": "When appointments always look the same and the other side likes to book themselves. The email route fits when requests arrive in free wording and you want to keep the tone of a personal reply."
       }
     ]
   },
@@ -3744,7 +3983,7 @@ export const blogPosts: BlogPost[] = [
     "excerpt": "What guided onboarding with a checklist and an assistant looks like, one that answers questions from your knowledge and only shows what the role may see.",
     "topicSlug": "ai-automation",
     "topic": "AI Automation",
-    "readTime": "6 min read",
+    "readTime": "3 min read",
     "featured": false,
     "publishedDate": "December 11, 2026",
     "author": "VentureLabs Team",
@@ -3758,39 +3997,74 @@ export const blogPosts: BlogPost[] = [
     "content": [
       {
         "type": "paragraph",
-        "text": "New colleagues search through folders and keep asking the same questions. Digital onboarding combines a checklist for the first weeks with an assistant that answers questions from your knowledge. Each person only gets access to what their role may see."
+        "text": "Digital onboarding helps new employees who would otherwise search through folders and keep asking the same things. We build you a checklist for the first weeks and an assistant that answers questions from your documents. Each person sees only what their role may see."
       },
       {
         "type": "heading",
-        "text": "Where the time goes today"
+        "text": "The problem: where your time goes today"
       },
       {
         "type": "paragraph",
-        "text": "With the long-standing colleagues: where is the form, who handles travel expenses, how does leave work? The same questions are answered again for every new person, and onboarding depends on who has time right now."
+        "text": "With the long-standing staff: where is the form, who handles travel expenses, how does leave work? The same questions are answered anew for every newcomer, and onboarding depends on who happens to have time."
+      },
+      {
+        "type": "paragraph",
+        "text": "Before the first day, access, laptop or keys are often missing because nobody had the list."
       },
       {
         "type": "heading",
-        "text": "How onboarding runs afterwards"
+        "text": "What an AI can take over"
+      },
+      {
+        "type": "paragraph",
+        "text": "With the acceptance, an AI creates a checklist for the role, with owners and dates, and reminds of open items, for the new person and for those responsible. It answers questions such as “How do I submit travel expenses?” from your documents and names the source. After two and six weeks it briefly asks what was missing."
+      },
+      {
+        "type": "heading",
+        "text": "How we work"
+      },
+      {
+        "type": "paragraph",
+        "text": "Good onboarding depends on two things: a list someone maintains, and documents that are correct. We clarify both with you before we build the assistant."
       },
       {
         "type": "step",
-        "text": "Prepare",
-        "body": "Before the first day a checklist for the role is set up: access, appointments, documents, contacts."
+        "text": "Check",
+        "body": "In one to two days we gather with you what new people need, who is responsible for what and which documents exist. You get a recommendation on which role to start with."
       },
       {
         "type": "step",
-        "text": "Guide",
-        "body": "On the first day and after, the new person gets what comes next, with reminders of what is open."
+        "text": "Build",
+        "body": "In a four-week sprint we build checklist and assistant for the first role and connect them to the channel your team uses. We set up access as permissions, not as an instruction to the assistant."
       },
       {
         "type": "step",
-        "text": "Answer questions",
-        "body": "An assistant answers questions from your documents, saying where each answer comes from."
+        "text": "Care",
+        "body": "After that we maintain it together. We look at which questions still go to colleagues, and fill the gaps."
       },
       {
-        "type": "step",
-        "text": "Follow up",
-        "body": "Whoever is responsible for HR sees what is done and where it is stuck."
+        "type": "heading",
+        "text": "Your system, your data"
+      },
+      {
+        "type": "paragraph",
+        "text": "Documents and personnel data stay with your company. We do not take them, we deliver you the system. Your HR people learn to add checklists and roles themselves and replace outdated documents."
+      },
+      {
+        "type": "heading",
+        "text": "What your solution looks like afterwards"
+      },
+      {
+        "type": "paragraph",
+        "text": "With the acceptance the checklist starts: who sets up the laptop, who sorts the access, who meets the new person. On the first day they know what is coming, and get answers without disturbing anyone."
+      },
+      {
+        "type": "paragraph",
+        "text": "HR sees at a glance what is done and what is stuck."
+      },
+      {
+        "type": "paragraph",
+        "text": "A typical scenario, not a client project: A business hires two to three people every quarter. So far the office manager explains the same things every time. After the change the assistant answers the routine questions, and the office manager makes time for the conversation."
       },
       {
         "type": "heading",
@@ -3798,35 +4072,20 @@ export const blogPosts: BlogPost[] = [
       },
       {
         "type": "paragraph",
-        "text": "Getting to know each other, the conversation about expectations and anything that needs a relationship. The checklist takes administration off the table, not the first day in the team."
+        "text": "Getting to know each other, the conversation about expectations and everything that needs a relationship. The checklist takes over admin, it does not take over the first day with the team."
       },
       {
         "type": "heading",
-        "text": "Access by role"
+        "text": "Want this for your company?"
       },
       {
         "type": "paragraph",
-        "text": "Not every new person may read everything. The assistant only shows what belongs to the role, such as sales documents for sales. That is set up as permissions, not left to the assistant through an instruction."
+        "text": "Then give us a call. In a first conversation we work out where your biggest lever is, and tell you honestly whether a system of your own is worth it."
       },
       {
-        "type": "paragraph",
-        "text": "Why this makes the difference is explained in the piece on permissions instead of prompts."
-      },
-      {
-        "type": "heading",
-        "text": "Prerequisites"
-      },
-      {
-        "type": "paragraph",
-        "text": "Documents that are reasonably up to date and a person who maintains the checklist. An assistant can only answer as well as its sources are."
-      },
-      {
-        "type": "heading",
-        "text": "Where to start"
-      },
-      {
-        "type": "paragraph",
-        "text": "With a role you hire for often. One measure: how many questions still go to colleagues instead of the assistant."
+        "type": "link",
+        "text": "Call us: arrange a conversation",
+        "href": "/kontakt"
       },
       {
         "type": "link",
@@ -3855,7 +4114,7 @@ export const blogPosts: BlogPost[] = [
       {
         "type": "faq",
         "text": "Where do the answers come from?",
-        "answer": "From your own documents. Every answer says where it comes from, so it can be checked."
+        "answer": "From your own documents. Every answer names where it comes from, so it can be checked."
       },
       {
         "type": "faq",
@@ -3864,13 +4123,18 @@ export const blogPosts: BlogPost[] = [
       },
       {
         "type": "faq",
-        "text": "Does this replace the HR department?",
-        "answer": "No. It takes over recurring questions and administration."
+        "text": "Does this replace HR?",
+        "answer": "No. It takes over recurring questions and admin."
+      },
+      {
+        "type": "faq",
+        "text": "What about sensitive documents?",
+        "answer": "They are visible only to the roles allowed to read them. Access is set up as a permission and not governed by the assistant's wording."
       },
       {
         "type": "faq",
         "text": "Do we need a learning portal for this?",
-        "answer": "Not necessarily. Checklist and assistant can run in the channel the team already uses."
+        "answer": "Not necessarily. Checklist and assistant can run in the channel the team uses."
       }
     ]
   },
@@ -3882,7 +4146,7 @@ export const blogPosts: BlogPost[] = [
     "excerpt": "How knowledge from folders, emails and people’s heads becomes searchable, answers name a source and permissions decide who may read what.",
     "topicSlug": "ai-automation",
     "topic": "AI Automation",
-    "readTime": "6 min read",
+    "readTime": "3 min read",
     "featured": false,
     "publishedDate": "December 11, 2026",
     "author": "VentureLabs Team",
@@ -3896,52 +4160,74 @@ export const blogPosts: BlogPost[] = [
     "content": [
       {
         "type": "paragraph",
-        "text": "In many companies knowledge sits in folders, emails and people’s heads. A knowledge base with AI makes it searchable by question: the answer comes from your documents and names its source. You set who may read what through permissions."
+        "text": "Building a knowledge base does not mean writing everything down anew. Your company's knowledge already sits in folders, emails and manuals. We build you a system where your team asks questions and gets answers from exactly these documents, with the source."
       },
       {
         "type": "heading",
-        "text": "Where the time goes today"
+        "text": "The problem: where your time goes today"
       },
       {
         "type": "paragraph",
-        "text": "In searching and in asking around. Anyone who wants to know something searches folders, asks in the chat and waits for the colleague who knows. When she retires or changes jobs, part of the knowledge goes with her."
-      },
-      {
-        "type": "heading",
-        "text": "How a knowledge base is built"
-      },
-      {
-        "type": "step",
-        "text": "Collect sources",
-        "body": "You decide which folders, mailboxes or systems are included and which are not."
-      },
-      {
-        "type": "step",
-        "text": "Prepare them",
-        "body": "The documents are read and stored so that questions can refer to them."
-      },
-      {
-        "type": "step",
-        "text": "Set up permissions",
-        "body": "Who may read which sources is set in advance."
-      },
-      {
-        "type": "step",
-        "text": "Test",
-        "body": "Everyday questions are asked and the answers compared with the documents."
-      },
-      {
-        "type": "step",
-        "text": "Maintain",
-        "body": "New documents are added, outdated ones are marked or removed."
-      },
-      {
-        "type": "heading",
-        "text": "Answers with a source"
+        "text": "Anyone who wants to know something searches folders, asks in a chat and waits for the colleague who knows. When she retires or changes role, part of the knowledge goes with her."
       },
       {
         "type": "paragraph",
-        "text": "An answer without a source cannot be checked. That is why the system says which document it comes from, and says so when it finds no answer. The method behind it is called retrieval-augmented generation and is explained in the glossary."
+        "text": "It gets especially costly when two people answer the same question with two different answers."
+      },
+      {
+        "type": "heading",
+        "text": "What an AI can take over"
+      },
+      {
+        "type": "paragraph",
+        "text": "An AI reads your documents and answers questions in plain language, with a reference to the document and the passage. If it finds nothing, it says so instead of guessing and notes the question as a gap. Along the way it shows duplicates and contradictions nobody had noticed."
+      },
+      {
+        "type": "heading",
+        "text": "How we work"
+      },
+      {
+        "type": "paragraph",
+        "text": "A knowledge base is as good as its sources. So we choose an area with you and the documents that actually apply there, and set the permissions before the first question is asked."
+      },
+      {
+        "type": "step",
+        "text": "Check",
+        "body": "In one to two days we look at where your knowledge lives, who maintains it and which questions come most often. You get a recommendation on which area to start with."
+      },
+      {
+        "type": "step",
+        "text": "Build",
+        "body": "In a four-week sprint we build the knowledge base for one area, with source references and permissions. The permissions are in place before the first question is asked."
+      },
+      {
+        "type": "step",
+        "text": "Care",
+        "body": "After that we go through the open questions together, fill gaps deliberately and define who maintains which source."
+      },
+      {
+        "type": "heading",
+        "text": "Your system, your data"
+      },
+      {
+        "type": "paragraph",
+        "text": "Your documents stay with your company. We do not take them, we deliver you the system. Your team learns to add new sources, grant permissions and sort out outdated documents."
+      },
+      {
+        "type": "heading",
+        "text": "What your solution looks like afterwards"
+      },
+      {
+        "type": "paragraph",
+        "text": "Your team asks: “How is press 3 maintained?” and gets the answer from the operating manual, with page and document. If the system finds nothing, it says so and notes the question as a gap."
+      },
+      {
+        "type": "paragraph",
+        "text": "Over time the list of unanswered questions shows which knowledge needs to be written down."
+      },
+      {
+        "type": "paragraph",
+        "text": "A typical scenario, not a client project: A business with many machines and long manuals loses time searching. After the change the team asks its question and gets the passage in the manual, instead of paging through it."
       },
       {
         "type": "heading",
@@ -3949,23 +4235,20 @@ export const blogPosts: BlogPost[] = [
       },
       {
         "type": "paragraph",
-        "text": "Responsibility for the content. The system finds and summarises, it does not check whether an old manual is still right. Who maintains a document has to be set."
+        "text": "Responsibility for the content. The system finds and summarises, it does not check whether an old manual is still correct. We define who maintains a document."
       },
       {
         "type": "heading",
-        "text": "Prerequisites"
+        "text": "Want this for your company?"
       },
       {
         "type": "paragraph",
-        "text": "Documents in a readable form and someone who decides what belongs in. A mess in the folders does not turn into a good knowledge base by itself."
+        "text": "Then give us a call. In a first conversation we work out where your biggest lever is, and tell you honestly whether a system of your own is worth it."
       },
       {
-        "type": "heading",
-        "text": "Where to start"
-      },
-      {
-        "type": "paragraph",
-        "text": "With one area where a lot is asked, such as operating manuals or internal processes. One measure: how many questions are answered without a follow-up."
+        "type": "link",
+        "text": "Call us: arrange a conversation",
+        "href": "/kontakt"
       },
       {
         "type": "link",
@@ -3994,12 +4277,12 @@ export const blogPosts: BlogPost[] = [
       {
         "type": "faq",
         "text": "Does all knowledge have to be written down first?",
-        "answer": "No. It starts with what already exists as documents, emails or manuals. Gaps show up later and can be filled on purpose."
+        "answer": "No. It starts with what already exists as a document, email or manual. Gaps show up later and can be filled deliberately."
       },
       {
         "type": "faq",
         "text": "Does our data stay with us?",
-        "answer": "Where data is processed and who has access is decided in advance."
+        "answer": "Where the data is processed and who has access we settle in advance."
       },
       {
         "type": "faq",
@@ -4010,6 +4293,11 @@ export const blogPosts: BlogPost[] = [
         "type": "faq",
         "text": "Who may ask what?",
         "answer": "You set that through permissions, for example per role or team."
+      },
+      {
+        "type": "faq",
+        "text": "How is this different from searching a folder?",
+        "answer": "A search returns files, a knowledge base returns the answer from the files, with its source. With long manuals in particular that saves reading through."
       }
     ]
   },
@@ -4021,7 +4309,7 @@ export const blogPosts: BlogPost[] = [
     "excerpt": "How new contacts from different sources are pre-sorted and briefly summarised, so it is clear whom to call first.",
     "topicSlug": "ai-automation",
     "topic": "AI Automation",
-    "readTime": "5 min read",
+    "readTime": "3 min read",
     "featured": false,
     "publishedDate": "December 11, 2026",
     "author": "VentureLabs Team",
@@ -4035,39 +4323,74 @@ export const blogPosts: BlogPost[] = [
     "content": [
       {
         "type": "paragraph",
-        "text": "New contacts come from everywhere: form, email, trade fair, phone. In lead qualification they are pre-sorted and briefly summarised, so it is clear who gets called first. You set the criteria, your team has the conversation."
+        "text": "Lead qualification takes time because new contacts come from everywhere: form, email, trade fair, phone. We build you a system that pre-sorts and briefly summarises them, so it is clear whom you call first."
       },
       {
         "type": "heading",
-        "text": "Where the time goes today"
+        "text": "The problem: where your time goes today"
       },
       {
         "type": "paragraph",
-        "text": "In reviewing. Someone looks at every contact, searches for the company online, checks whether it is already in the CRM and decides by feel. Good contacts wait while unsuitable ones cost time."
+        "text": "Someone looks at every contact, searches for the company online, checks whether it is already in the CRM and decides by gut feeling. Good contacts wait while unsuitable ones cost time."
+      },
+      {
+        "type": "paragraph",
+        "text": "Often the same companies appear twice in the list, once from the trade fair stand and once from the form."
       },
       {
         "type": "heading",
-        "text": "How a contact moves afterwards"
+        "text": "What an AI can take over"
+      },
+      {
+        "type": "paragraph",
+        "text": "An AI brings together contacts from all sources and spots duplicates. It adds public details about the company, as far as you want, and sums up the request in two sentences. Then it rates the contact by your criteria, with a reason, and reminds you when a suitable contact goes unanswered."
+      },
+      {
+        "type": "heading",
+        "text": "How we work"
+      },
+      {
+        "type": "paragraph",
+        "text": "Your sales team knows what makes a good contact, but it is rarely written down. So we derive the criteria with you from real good and bad deals."
       },
       {
         "type": "step",
-        "text": "Bring together",
-        "body": "Contacts from forms, email and other sources arrive in one place. Duplicates are recognised."
+        "text": "Check",
+        "body": "In one to two days we gather with you where your contacts come from and how you recognise a good one, ideally by examples from earlier deals."
       },
       {
         "type": "step",
-        "text": "Enrich",
-        "body": "The system adds publicly available details about the company, as far as you want that, and briefly summarises what it is about."
+        "text": "Build",
+        "body": "In a four-week sprint we build the rating for the first source and integrate it into your CRM, where your team already works."
       },
       {
         "type": "step",
-        "text": "Rate",
-        "body": "By your criteria, such as industry, size, request and region, a rating with reasons is produced."
+        "text": "Care",
+        "body": "After that we check together whether the order matches your experience, and adjust the criteria."
       },
       {
-        "type": "step",
-        "text": "Present",
-        "body": "Your team sees the suitable ones first, with a summary and a suggested next step."
+        "type": "heading",
+        "text": "Your system, your data"
+      },
+      {
+        "type": "paragraph",
+        "text": "Contacts and criteria stay with your company. We do not take them, we deliver you the system. Your sales team learns to change the criteria themselves and connect new sources."
+      },
+      {
+        "type": "heading",
+        "text": "What your solution looks like afterwards"
+      },
+      {
+        "type": "paragraph",
+        "text": "A new contact arrives, and the system files it with a short summary and a rating: fits well, may fit, probably does not fit, each with a one-sentence reason. Your team sees the suitable ones first."
+      },
+      {
+        "type": "paragraph",
+        "text": "Someone who looks unsuitable is not deleted but ends up visibly on a second list."
+      },
+      {
+        "type": "paragraph",
+        "text": "A typical scenario, not a client project: A provider receives 30 enquiries a week from the form and trade fairs. So far sales reviews them all in turn. After the change the five most suitable are on top, with a summary."
       },
       {
         "type": "heading",
@@ -4075,31 +4398,28 @@ export const blogPosts: BlogPost[] = [
       },
       {
         "type": "paragraph",
-        "text": "The conversation and the decision on whom to pursue seriously. A rating is a hint. Anyone who looks unsuitable is not deleted but lands visibly in another list."
+        "text": "The conversation and the decision about whom to pursue seriously. A rating is a hint, not a verdict."
       },
       {
         "type": "heading",
-        "text": "What to clear up front"
+        "text": "What to clarify beforehand"
       },
       {
         "type": "paragraph",
-        "text": "Contact details are personal data. Which sources are used, what is stored and how people are informed is settled with data protection before the system enriches any data."
+        "text": "Contact details are personal data. Which sources are used, what is stored and how people are informed is something you clarify with data protection before the system enriches data."
       },
       {
         "type": "heading",
-        "text": "Prerequisites"
+        "text": "Want this for your company?"
       },
       {
         "type": "paragraph",
-        "text": "Criteria that can be written down. If you cannot say what makes a good contact, you cannot teach it to a system either. Examples from past orders help."
+        "text": "Then give us a call. In a first conversation we work out where your biggest lever is, and tell you honestly whether a system of your own is worth it."
       },
       {
-        "type": "heading",
-        "text": "Where to start"
-      },
-      {
-        "type": "paragraph",
-        "text": "With one source, such as the contact form. One measure: how quickly a suitable contact gets to a first conversation."
+        "type": "link",
+        "text": "Call us: arrange a conversation",
+        "href": "/kontakt"
       },
       {
         "type": "link",
@@ -4128,22 +4448,27 @@ export const blogPosts: BlogPost[] = [
       {
         "type": "faq",
         "text": "Does the system decide whom we call?",
-        "answer": "It suggests an order and gives reasons. Your team decides."
+        "answer": "It proposes an order and gives its reasons. Your team decides."
       },
       {
         "type": "faq",
         "text": "Which criteria make sense?",
-        "answer": "Those that really separate good orders from bad ones at your company. They are derived together from past cases and can be changed later."
+        "answer": "Those that actually separate good deals from bad ones at your company. We derive them together from earlier cases, and they can be changed later."
       },
       {
         "type": "faq",
-        "text": "Can we keep using our existing CRM?",
-        "answer": "Yes, as long as it can be connected. The rating can appear where your team already works."
+        "text": "Can we keep using our CRM?",
+        "answer": "Yes, as long as it can be connected. The rating can appear where your team works."
       },
       {
         "type": "faq",
         "text": "Is the rating fair?",
         "answer": "It is only as good as the criteria. That is why they are visible, and every rating gives its reasons."
+      },
+      {
+        "type": "faq",
+        "text": "What if we only have a few contacts a month?",
+        "answer": "Then a simple summary per contact is often worth more than a rating."
       }
     ]
   },
