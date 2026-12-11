@@ -12,6 +12,8 @@ readTime: "6 min read"
 featured: false
 publishedDate: "December 7, 2026"  # prüfen: publication date is set by Christian at go-live; follows the SEO plan's weekly schedule
 author: "VentureLabs Team"
+image: "/uploads/blog/ki-agenten-freigabe-regeln.svg"  # Grafik: Venture Labs, reduziert, Linien weiß auf dunkel
+imageAlt: "Minimal graphic: a letter before an approval gate"
 draft: true
 kind: "blog"
 plannedUrl: "/en/blog/ki-agenten-freigabe-regeln/"

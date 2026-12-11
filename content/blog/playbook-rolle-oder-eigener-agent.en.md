@@ -3,7 +3,7 @@ slug: "playbook-rolle-oder-eigener-agent"
 language: "en"
 seoTitle: 'Playbook or AI agent: what pays off when? – Venture Labs'
 seoDescription: 'Playbook, role, base agent or custom AI agent? What the terms mean, why rights beat a new start text, and how the decision falls.'
-order: 7
+order: 207
 title: "Playbook, role or custom AI agent: what pays off when?"
 excerpt: "Playbook, role, base agent, custom agent: what the terms mean, why rights beat a new start text, and how to tell what is actually needed."
 topicSlug: "ai-automation"
@@ -12,6 +12,8 @@ readTime: "9 min read"
 featured: false
 publishedDate: "November 6, 2026"
 author: "VentureLabs Team"
+image: "/uploads/blog/playbook-rolle-oder-eigener-agent.svg"  # Grafik: Venture Labs, reduziert, Linien weiß auf dunkel
+imageAlt: "Minimal graphic: an open playbook with a role dot"
 content:
   - type: "paragraph"
     text: "A playbook is a text that tells an AI agent how to proceed. A role is the starting configuration an agent begins with, and the playbook is its core. An own AI agent additionally has its own folders, tools, model and keys, and the system enforces those boundaries. The rule of thumb: a text asks, permissions enforce. A playbook is usually enough at the start; separation comes only when it starts to hurt."

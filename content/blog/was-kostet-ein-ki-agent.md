@@ -12,6 +12,8 @@ readTime: "6 Min. Lesezeit"
 featured: false
 publishedDate: "30. November 2026"  # prüfen: Veröffentlichungsdatum setzt Christian beim Go-live; so steht der Wochenplan des SEO-Plans
 author: "VentureLabs Team"
+image: "/uploads/blog/was-kostet-ein-ki-agent.svg"  # Grafik: Venture Labs, reduziert, Linien weiß auf dunkel
+imageAlt: "Reduzierte Grafik: Waage im Gleichgewicht"
 draft: true
 kind: "blog"
 plannedUrl: "/de/blog/was-kostet-ein-ki-agent/"

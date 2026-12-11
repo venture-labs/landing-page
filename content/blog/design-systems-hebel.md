@@ -3,7 +3,7 @@ slug: "design-systems-hebel"
 language: "de"
 seoTitle: 'Design Systems: Der unterschätzte Hebel – Venture Labs'
 seoDescription: 'Ein gutes Design System spart nicht nur Zeit im Design – es beschleunigt auch die Entwicklung. So baust du eins, das wirklich genutzt wird.'
-order: 3
+order: 203
 title: "Design Systems: Der unterschätzte Hebel für schnelleres Wachstum"
 excerpt: "Ein gutes Design System spart nicht nur Zeit im Design – es beschleunigt auch die Entwicklung. So baust du eins, das wirklich genutzt wird."
 topicSlug: "ai-experience"
@@ -12,6 +12,8 @@ readTime: "5 Min. Lesezeit"
 featured: false
 publishedDate: "9. Februar 2026"
 author: "VentureLabs Team"
+image: "/uploads/blog/design-systems-hebel.svg"  # Grafik: Venture Labs, reduziert, Linien weiß auf dunkel
+imageAlt: "Reduzierte Grafik: Raster aus Bausteinen, einer hervorgehoben"
 content:
   - type: "paragraph"
     text: "Ein Design System wird oft als Aufgabe des Designteams behandelt – ein Nice-to-have für Konsistenz. Dabei ist sein größter Effekt oft gar nicht im Design sichtbar, sondern in der Geschwindigkeit, mit der ein Team überhaupt etwas bauen kann."

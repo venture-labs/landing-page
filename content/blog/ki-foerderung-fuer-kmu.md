@@ -12,6 +12,8 @@ readTime: "6 Min. Lesezeit"
 featured: false
 publishedDate: "28. Dezember 2026"  # prüfen: Veröffentlichungsdatum setzt Christian beim Go-live; so steht der Wochenplan des SEO-Plans. Förderangaben vor dem Go-live erneut gegen die Quellen prüfen, sie ändern sich
 author: "VentureLabs Team"
+image: "/uploads/blog/ki-foerderung-fuer-kmu.svg"  # Grafik: Venture Labs, reduziert, Linien weiß auf dunkel
+imageAlt: "Reduzierte Grafik: gestapelte Münzen mit Pfeil nach oben"
 draft: true
 kind: "blog"
 plannedUrl: "/de/blog/ki-foerderung-fuer-kmu/"

@@ -12,6 +12,8 @@ readTime: "6 min read"
 featured: false
 publishedDate: "December 28, 2026"  # prüfen: publication date is set by Christian at go-live; follows the SEO plan's weekly schedule. Re-check all funding details against the sources before go-live, they change
 author: "VentureLabs Team"
+image: "/uploads/blog/ki-foerderung-fuer-kmu.svg"  # Grafik: Venture Labs, reduziert, Linien weiß auf dunkel
+imageAlt: "Minimal graphic: stacked coins with an upward arrow"
 draft: true
 kind: "blog"
 plannedUrl: "/en/blog/ki-foerderung-fuer-kmu/"

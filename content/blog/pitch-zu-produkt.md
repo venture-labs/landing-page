@@ -3,7 +3,7 @@ slug: "pitch-zu-produkt"
 language: "de"
 seoTitle: 'Vom Pitch zum Produkt: MVP in 12 Wochen – Venture Labs'
 seoDescription: 'Ein Blick hinter die Kulissen unseres Company-Building-Prozesses – von der ersten Idee bis zum ersten zahlenden Kunden in 12 Wochen.'
-order: 4
+order: 204
 title: "Vom Pitch zum Produkt: Wie wir in 12 Wochen ein MVP bauen"
 excerpt: "Ein Blick hinter die Kulissen unseres Company-Building-Prozesses – von der ersten Idee bis zum ersten zahlenden Kunden."
 topicSlug: "venture-building"
@@ -12,6 +12,8 @@ readTime: "7 Min. Lesezeit"
 featured: false
 publishedDate: "15. Januar 2026"
 author: "VentureLabs Team"
+image: "/uploads/blog/pitch-zu-produkt.svg"  # Grafik: Venture Labs, reduziert, Linien weiß auf dunkel
+imageAlt: "Reduzierte Grafik: Folie wird zur App"
 content:
   - type: "paragraph"
     text: "Zwölf Wochen klingen ambitioniert für ein vollständiges Produkt – und das sind sie auch. Aber mit dem richtigen Prozess ist es machbar, planbar und wiederholbar. Ein Blick hinter die Kulissen unseres Company-Building-Ansatzes."

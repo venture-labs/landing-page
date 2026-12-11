@@ -5,6 +5,7 @@ import { Link, useLocation } from "react-router";
 import { useTranslation } from "react-i18next";
 import { Navbar } from "@/app/components/Navbar";
 import { Footer } from "@/app/components/Footer";
+import { BlogTeaser } from "@/app/components/BlogTeaser";
 import { PulseJourney } from "@/app/components/PulseJourney";
 import { ClusterStorySection } from "@/app/components/ClusterStorySection";
 import { UseCasesSection } from "@/app/components/UseCasesSection";
@@ -301,6 +302,7 @@ export function Leistungen() {
       <ClusterStorySection />
       <FaqSection />
       <ResourcesSection />
+      <BlogTeaser />
       <PulseCallout onQuizOpen={() => setQuizPlacement(PLACEMENTS.leistungenPulseCallout)} />
       <ContactStrip />
       <Footer />

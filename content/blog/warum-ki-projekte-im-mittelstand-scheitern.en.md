@@ -3,7 +3,7 @@ slug: "warum-ki-projekte-im-mittelstand-scheitern"
 language: "en"
 seoTitle: 'Why AI projects in mid-sized companies fail – Venture Labs'
 seoDescription: 'Most AI projects fail not because of technology but because of selection, data and handover. Five reasons and how a check makes them visible beforehand.'
-order: 1
+order: 201
 title: "Why AI projects in mid-sized companies fail, and how a check prevents it"
 excerpt: "Most AI projects fail not because of technology but because of selection, data and handover. Five reasons and how a check makes them visible beforehand."
 topicSlug: "ai-automation"
@@ -12,6 +12,8 @@ readTime: "6 min read"
 featured: false
 publishedDate: "November 16, 2026"  # prüfen: publication date is set by Christian at go-live; this follows the SEO plan's weekly schedule
 author: "VentureLabs Team"
+image: "/uploads/blog/warum-ki-projekte-im-mittelstand-scheitern.svg"  # Grafik: Venture Labs, reduziert, Linien weiß auf dunkel
+imageAlt: "Minimal graphic: a rising line with a break"
 content:
   - type: "paragraph"
     text: "An AI project in a mid-sized company usually starts with enthusiasm and ends quietly: the prototype worked in the demo, nobody uses it in daily work, and at some point nobody asks about it any more. This rarely comes down to technology. In our work we keep seeing the same five reasons."

@@ -12,6 +12,8 @@ readTime: "6 Min. Lesezeit"
 featured: false
 publishedDate: "25. Januar 2027"  # prüfen: Christian setzt das Datum beim Go-live; Plandatum laut SEO-Plan, Woche 11 · 25.01.
 author: "VentureLabs Team"
+image: "/uploads/blog/ki-automatisierung-belege-mails.svg"  # Grafik: Venture Labs, reduziert, Linien weiß auf dunkel
+imageAlt: "Reduzierte Grafik: Brief und Beleg wandern in eine Ablage"
 draft: true
 kind: "blog"
 plannedUrl: "/de/blog/ki-automatisierung-belege-mails/"

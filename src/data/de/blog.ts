@@ -39,729 +39,6 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
-    "slug": "warum-ki-projekte-im-mittelstand-scheitern",
-    "title": "Warum KI-Projekte im Mittelstand scheitern und wie ein Check das verhindert",
-    "seoTitle": "Warum KI-Projekte im Mittelstand scheitern – Venture Labs",
-    "seoDescription": "Die meisten KI-Projekte scheitern nicht an der Technik, sondern an Auswahl, Daten und Übergabe. Fünf Gründe und wie ein Check das vorher sichtbar macht.",
-    "excerpt": "Die meisten KI-Projekte scheitern nicht an der Technik, sondern an Auswahl, Daten und Übergabe. Fünf Gründe und wie ein Check das vorher sichtbar macht.",
-    "topicSlug": "ai-automation",
-    "topic": "AI Automation",
-    "readTime": "6 Min. Lesezeit",
-    "featured": false,
-    "publishedDate": "16. November 2026",
-    "author": "VentureLabs Team",
-    "image": "",
-    "imageAlt": "",
-    "draft": false,
-    "kind": "",
-    "plannedUrl": "",
-    "week": "",
-    "keyword": "",
-    "content": [
-      {
-        "type": "paragraph",
-        "text": "Ein KI-Projekt im Mittelstand beginnt meistens mit Begeisterung und endet leise: Der Prototyp lief in der Demo, im Alltag nutzt ihn niemand, und irgendwann fragt keiner mehr danach. Das liegt selten an der Technik. In unserer Arbeit sehen wir immer wieder dieselben fünf Gründe."
-      },
-      {
-        "type": "heading",
-        "text": "1. Es wurde mit dem Werkzeug angefangen, nicht mit dem Problem"
-      },
-      {
-        "type": "paragraph",
-        "text": "«Wir brauchen etwas mit KI» ist ein Auftrag, aber kein Anwendungsfall. Wer mit dem Werkzeug startet, sucht danach ein Problem, das dazu passt. Besser ist die umgekehrte Reihenfolge: erst aufschreiben, welcher Arbeitsschritt heute Zeit frisst oder Fehler macht, und dann prüfen, ob KI dafür das richtige Mittel ist. Manchmal ist es das nicht, und auch das ist ein gutes Ergebnis."
-      },
-      {
-        "type": "heading",
-        "text": "2. Der erste Anwendungsfall war zu groß"
-      },
-      {
-        "type": "paragraph",
-        "text": "Ein Projekt, das gleich den ganzen Vertrieb oder die ganze Verwaltung verändern soll, braucht Monate, bevor jemand etwas sieht. Bleibt der sichtbare Nutzen aus, kippt die Stimmung. Ein gut abgegrenzter Prozess mit klaren Ein- und Ausgaben und überschaubarem Risiko liefert dagegen in Wochen ein Ergebnis und das Vertrauen für den nächsten Schritt."
-      },
-      {
-        "type": "heading",
-        "text": "3. Die Datenbasis wurde nicht geprüft"
-      },
-      {
-        "type": "paragraph",
-        "text": "Ein Agent, der aus verstreuten, veralteten oder gar nicht digitalen Unterlagen antworten soll, kann nur so gut sein wie diese Unterlagen. Wer das erst im Projekt merkt, hat Budget für etwas ausgegeben, das auf wackligem Grund steht. Deshalb gehört die Frage «Wo liegen die Daten, und in welchem Zustand?» an den Anfang."
-      },
-      {
-        "type": "heading",
-        "text": "4. Niemand hat die Verantwortung für den Betrieb"
-      },
-      {
-        "type": "paragraph",
-        "text": "Wir hatten ein gutes Konzept. Umgesetzt hat es dann niemand: Diesen Satz hören wir oft. Ein System, das lebt, muss gepflegt werden: Fehler erkennen, Regeln anpassen, Nutzung sichtbar machen. Wenn nicht klar ist, wer das tut, veraltet die Lösung still."
-      },
-      {
-        "type": "heading",
-        "text": "5. Das Team wurde nicht mitgenommen"
-      },
-      {
-        "type": "paragraph",
-        "text": "Eine Lösung, die im Alltag nicht benutzt wird, ist wertlos, egal wie gut sie gebaut ist. Wer den Ablauf kennt, den die Lösung verändert, sollte von Anfang an mitreden. Das kostet am Anfang etwas Zeit und spart am Ende die Einführung gegen Widerstand."
-      },
-      {
-        "type": "heading",
-        "text": "Was ein Check vorher sichtbar macht"
-      },
-      {
-        "type": "paragraph",
-        "text": "Genau an diesen fünf Stellen setzt der AI Pulse Check an. In 1 bis 2 Tagen schauen wir uns an, wie im Betrieb tatsächlich gearbeitet wird: Prozesse, Daten, Tools und Team. Am Ende steht keine Präsentation, sondern eine sortierte Liste mit den Anwendungsfällen, die sich zuerst lohnen, und eine ehrliche Empfehlung: umsetzen, warten oder lassen."
-      },
-      {
-        "type": "paragraph",
-        "text": "So wird aus «Wir sollten mal was mit KI machen» eine Entscheidung, die sich begründen lässt, bevor Geld fließt."
-      },
-      {
-        "type": "link",
-        "text": "Mehr zur KI-Potenzialanalyse und zum Readiness-Check",
-        "href": "/leistungen/ki-potenzialanalyse"
-      }
-    ]
-  },
-  {
-    "slug": "warum-mvps-floppen",
-    "title": "Warum die meisten MVPs floppen – und wie du es besser machst",
-    "seoTitle": "Warum MVPs floppen – wie du es besser machst – Venture Labs",
-    "seoDescription": "Ein MVP ist kein halbfertiges Produkt – es ist ein Test. Wir zeigen, welche Fehler Teams am häufigsten machen und wie du mit weniger Aufwand mehr lernst.",
-    "excerpt": "Ein MVP ist kein halbfertiges Produkt – es ist ein Test. Wir zeigen, welche Fehler Teams am häufigsten machen und wie du mit weniger Aufwand mehr lernst.",
-    "topicSlug": "ai-products",
-    "topic": "AI Products",
-    "readTime": "6 Min. Lesezeit",
-    "featured": true,
-    "publishedDate": "12. März 2026",
-    "author": "VentureLabs Team",
-    "image": "",
-    "imageAlt": "",
-    "draft": false,
-    "kind": "",
-    "plannedUrl": "",
-    "week": "",
-    "keyword": "",
-    "content": [
-      {
-        "type": "paragraph",
-        "text": "Ein MVP soll eine Annahme testen, kein halbfertiges Produkt sein. Trotzdem sehen wir in fast jedem Projekt dieselben Muster: zu viele Features, zu wenig Fokus, und ein Launch, der niemanden überrascht – weil niemand vorher gefragt wurde."
-      },
-      {
-        "type": "heading",
-        "text": "Das Missverständnis: MVP als kleines Produkt"
-      },
-      {
-        "type": "paragraph",
-        "text": "Viele Teams verstehen ein MVP als Version 1.0 mit weniger Funktionen. Das ist der erste Fehler. Ein MVP ist kein verkleinertes Produkt, sondern ein Experiment mit einer klaren Hypothese. Die Frage lautet nicht „Was können wir bis zum Launch schaffen?“, sondern „Was müssen wir wissen, bevor wir weiterbauen?“"
-      },
-      {
-        "type": "heading",
-        "text": "Was ein MVP wirklich testen soll"
-      },
-      {
-        "type": "paragraph",
-        "text": "Ein gutes MVP testet genau eine riskante Annahme – meist die, ob jemand für das Problem überhaupt eine Lösung bezahlen würde. Alles, was diese Frage nicht direkt beantwortet, ist Ballast. Das gilt auch für Polish, Onboarding-Flows und Admin-Dashboards, so verlockend sie auch sind."
-      },
-      {
-        "type": "heading",
-        "text": "Die drei häufigsten Fehler"
-      },
-      {
-        "type": "paragraph",
-        "text": "Erstens: zu breit bauen, weil man Angst hat, etwas zu vergessen. Zweitens: zu lange bauen, weil „fertig“ wichtiger erscheint als „gelernt“. Drittens: ohne Nutzer bauen und erst nach dem Launch echtes Feedback einholen – dann ist es teuer, etwas zu ändern."
-      },
-      {
-        "type": "heading",
-        "text": "Wie wir bei VentureLabs vorgehen"
-      },
-      {
-        "type": "paragraph",
-        "text": "Wir starten mit einem klaren Satz: „Wir glauben, dass X, weil Y. Das wissen wir, wenn Z passiert.“ Daraus leiten wir den kleinsten Funktionsumfang ab, der Z überhaupt sichtbar machen kann. Meist ist das deutlich weniger, als Gründer:innen ursprünglich für nötig halten – und genau das macht den Unterschied zwischen einem MVP, das etwas lernt, und einem, das einfach nur klein ist."
-      }
-    ]
-  },
-  {
-    "slug": "ki-agenten-use-cases",
-    "title": "KI-Agenten im Unternehmensalltag: 5 Use Cases, die wirklich funktionieren",
-    "seoTitle": "KI-Agenten im Unternehmen: 5 Use Cases – Venture Labs",
-    "seoDescription": "Von automatisierten Support-Workflows bis zu internen Wissens-Assistenten: fünf KI-Anwendungen, die heute schon echten Mehrwert liefern – ohne Hype.",
-    "excerpt": "Von automatisierten Support-Workflows bis zu internen Wissens-Assistenten: fünf KI-Anwendungen, die heute schon echten Mehrwert liefern – ohne Hype.",
-    "topicSlug": "ai-automation",
-    "topic": "AI Automation",
-    "readTime": "8 Min. Lesezeit",
-    "featured": true,
-    "publishedDate": "28. April 2026",
-    "author": "VentureLabs Team",
-    "image": "",
-    "imageAlt": "",
-    "draft": false,
-    "kind": "",
-    "plannedUrl": "",
-    "week": "",
-    "keyword": "",
-    "content": [
-      {
-        "type": "paragraph",
-        "text": "KI-Agenten sind längst mehr als Chatbots mit besserem Marketing. Richtig eingesetzt, übernehmen sie ganze Arbeitsschritte – nicht nur einzelne Antworten. Hier sind fünf Anwendungen, die in Unternehmen heute schon zuverlässig laufen."
-      },
-      {
-        "type": "heading",
-        "text": "Warum der Hype die falschen Fragen stellt"
-      },
-      {
-        "type": "paragraph",
-        "text": "Die meiste KI-Diskussion dreht sich um Modelle, nicht um Prozesse. Dabei ist die eigentliche Frage: Welcher Arbeitsschritt lässt sich zuverlässig automatisieren, ohne dass ein Fehler teuer wird? Genau da trennt sich sinnvoller Einsatz von Spielerei."
-      },
-      {
-        "type": "heading",
-        "text": "Fünf Use Cases mit echtem Mehrwert"
-      },
-      {
-        "type": "paragraph",
-        "text": "Support-Agenten, die Tickets vorqualifizieren und nur die komplizierten Fälle an Menschen weiterreichen. Interne Wissens-Assistenten, die aus verstreuten Dokumenten sofort Antworten liefern. Agenten, die Angebote und Rechnungen aus E-Mails extrahieren und ins ERP schreiben. Recherche-Agenten, die Wettbewerbsdaten strukturiert zusammenfassen. Und Code-Review-Agenten, die wiederkehrende Fehler erkennen, bevor sie in Produktion landen."
-      },
-      {
-        "type": "heading",
-        "text": "Was diese Use Cases gemeinsam haben"
-      },
-      {
-        "type": "paragraph",
-        "text": "Alle fünf haben einen klar abgegrenzten Aufgabenbereich, ein überprüfbares Ergebnis und einen Menschen, der bei Unsicherheit übernimmt. Keiner von ihnen ersetzt eine ganze Rolle – sie nehmen Routineaufwand ab und schaffen Zeit für die Entscheidungen, die wirklich Urteilsvermögen brauchen."
-      },
-      {
-        "type": "heading",
-        "text": "Womit Teams anfangen sollten"
-      },
-      {
-        "type": "paragraph",
-        "text": "Nicht mit dem größten Problem, sondern mit dem am besten abgrenzbaren. Ein Prozess mit klaren Ein- und Ausgaben, wiederkehrendem Muster und überschaubarem Risiko liefert in Wochen ein Ergebnis – und das Vertrauen, den nächsten Schritt zu gehen."
-      },
-      {
-        "type": "link",
-        "text": "KI-Agenten für Unternehmen: Einsatz, Kontrolle und Kosten",
-        "href": "/leistungen/ki-agenten-unternehmen"
-      },
-      {
-        "type": "link",
-        "text": "AI Pulse Check: KI-Potenzialanalyse und Readiness-Check",
-        "href": "/leistungen/ki-potenzialanalyse"
-      }
-    ]
-  },
-  {
-    "slug": "wartungswissen-sichern",
-    "title": "Wartungswissen sichern: Was passiert, wenn der erfahrene Instandhalter geht?",
-    "seoTitle": "Wartungswissen sichern: Wenn der Experte geht – Venture Labs",
-    "seoDescription": "Was passiert mit dem Erfahrungswissen, wenn der erfahrene Instandhalter geht? Wo Wissen verloren geht und drei Wege, es festzuhalten, bevor es fehlt.",
-    "excerpt": "Was passiert mit dem Erfahrungswissen, wenn der erfahrene Instandhalter geht? Wo Wissen verloren geht und drei Wege, es festzuhalten, bevor es fehlt.",
-    "topicSlug": "ai-automation",
-    "topic": "AI Automation",
-    "readTime": "5 Min. Lesezeit",
-    "featured": false,
-    "publishedDate": "23. November 2026",
-    "author": "VentureLabs Team",
-    "image": "",
-    "imageAlt": "",
-    "draft": false,
-    "kind": "",
-    "plannedUrl": "",
-    "week": "",
-    "keyword": "",
-    "content": [
-      {
-        "type": "paragraph",
-        "text": "In jedem Betrieb mit Maschinen gibt es jemanden, der alles weiß: warum diese Anlage bei Kälte anders läuft, welche Schraube man nie nach Handbuch anzieht, wo der Ersatzteil-Lieferant eigentlich sitzt. Solange diese Person da ist, fällt das kaum auf. Wenn sie geht, fehlt auf einmal ein Stück Betrieb."
-      },
-      {
-        "type": "heading",
-        "text": "Wo Wissen in einem Betrieb verloren geht"
-      },
-      {
-        "type": "paragraph",
-        "text": "Es sind meist drei Orte. Erstens in Köpfen: Erfahrung, die nie aufgeschrieben wurde. Zweitens in Ordnern: Handbücher und Serviceberichte, die irgendwo liegen, aber nicht dort, wo der Techniker gerade steht. Drittens in Mails und Zetteln: Hinweise zu einer einzelnen Maschine, die niemand wiederfindet."
-      },
-      {
-        "type": "heading",
-        "text": "Weg 1: Ein Logbuch pro Maschine"
-      },
-      {
-        "type": "paragraph",
-        "text": "Wer eine Störung behebt oder etwas Auffälliges bemerkt, hält es kurz fest, am besten direkt an der Maschine und ohne Formularaufwand: ein Satz, ein Foto oder ein Diktat. Der Wert entsteht, weil es an dieser einen Maschine hängt und nicht in einem allgemeinen Dokument."
-      },
-      {
-        "type": "heading",
-        "text": "Weg 2: Dokumente an die Maschine binden"
-      },
-      {
-        "type": "paragraph",
-        "text": "Handbuch, Schaltplan und Serviceberichte nützen nur, wenn sie dort auffindbar sind, wo man sie braucht. Ein QR- oder NFC-Etikett an der Maschine, das auf deren eigene Seite führt, löst genau das: Der Techniker scannt und hat alles zu dieser Maschine."
-      },
-      {
-        "type": "heading",
-        "text": "Weg 3: Ein Assistent, der aus diesen Dokumenten antwortet"
-      },
-      {
-        "type": "paragraph",
-        "text": "Sind Dokumente und Logbuch erst an einer Stelle gesammelt, kann ein Assistent daraus Fragen beantworten, mit Quelle und mit dem ehrlichen Hinweis, wenn er etwas nicht findet. Er ersetzt keinen Techniker, er spart die Suche. Voraussetzung ist, dass das Wissen vorher aufgeschrieben wurde."
-      },
-      {
-        "type": "heading",
-        "text": "Womit sich anfangen lässt"
-      },
-      {
-        "type": "paragraph",
-        "text": "Nicht mit allen Maschinen auf einmal. Sinnvoll ist eine Maschine, deren Wissen an wenigen Personen hängt: Für sie werden Dokumente und die wichtigsten Erfahrungen an einem Ort gesammelt. Was das für die eigenen Maschinen bedeuten würde, besprechen wir gern."
-      },
-      {
-        "type": "link",
-        "text": "So funktioniert die digitale Maschinenakte",
-        "href": "/leistungen/digitale-maschinenakte"
-      }
-    ]
-  },
-  {
-    "slug": "design-systems-hebel",
-    "title": "Design Systems: Der unterschätzte Hebel für schnelleres Wachstum",
-    "seoTitle": "Design Systems: Der unterschätzte Hebel – Venture Labs",
-    "seoDescription": "Ein gutes Design System spart nicht nur Zeit im Design – es beschleunigt auch die Entwicklung. So baust du eins, das wirklich genutzt wird.",
-    "excerpt": "Ein gutes Design System spart nicht nur Zeit im Design – es beschleunigt auch die Entwicklung. So baust du eins, das wirklich genutzt wird.",
-    "topicSlug": "ai-experience",
-    "topic": "AI Experience",
-    "readTime": "5 Min. Lesezeit",
-    "featured": false,
-    "publishedDate": "9. Februar 2026",
-    "author": "VentureLabs Team",
-    "image": "",
-    "imageAlt": "",
-    "draft": false,
-    "kind": "",
-    "plannedUrl": "",
-    "week": "",
-    "keyword": "",
-    "content": [
-      {
-        "type": "paragraph",
-        "text": "Ein Design System wird oft als Aufgabe des Designteams behandelt – ein Nice-to-have für Konsistenz. Dabei ist sein größter Effekt oft gar nicht im Design sichtbar, sondern in der Geschwindigkeit, mit der ein Team überhaupt etwas bauen kann."
-      },
-      {
-        "type": "heading",
-        "text": "Mehr als eine Farbpalette"
-      },
-      {
-        "type": "paragraph",
-        "text": "Ein Design System ist keine Sammlung von Farben und Schriftgrößen. Es ist eine gemeinsame Sprache zwischen Design und Entwicklung – Komponenten, die einmal richtig gebaut werden und danach überall funktionieren, statt in jedem Feature neu erfunden zu werden."
-      },
-      {
-        "type": "heading",
-        "text": "Der Effekt auf die Entwicklungsgeschwindigkeit"
-      },
-      {
-        "type": "paragraph",
-        "text": "Sobald Buttons, Formulare und Layout-Bausteine als wiederverwendbare Komponenten existieren, verschiebt sich die Arbeit von „Wie baue ich das?“ zu „Wo setze ich das ein?“. Teams, die das konsequent durchziehen, berichten von neuen Features in Tagen statt Wochen – nicht weil einzelne Aufgaben schneller werden, sondern weil ein großer Teil der Arbeit gar nicht mehr neu anfällt."
-      },
-      {
-        "type": "heading",
-        "text": "Woran Design Systems in der Praxis scheitern"
-      },
-      {
-        "type": "paragraph",
-        "text": "Meistens nicht an der Technik, sondern an der Pflege. Ein System, das nach dem ersten Release nicht mehr weiterentwickelt wird, veraltet schnell – und Entwickler:innen bauen wieder an ihm vorbei. Das zweite häufige Problem: Es wird für einen Idealzustand designt, nicht für die echten, unordentlichen Anforderungen, die im Alltag auftauchen."
-      },
-      {
-        "type": "heading",
-        "text": "So baust du eins, das wirklich genutzt wird"
-      },
-      {
-        "type": "paragraph",
-        "text": "Fang klein an – mit den Komponenten, die am häufigsten gebraucht werden, nicht mit einem vollständigen Katalog. Baue es zusammen mit den Leuten, die es täglich nutzen sollen. Und behandle es als Produkt mit eigenem Owner, nicht als einmaliges Projekt, das irgendwann fertig ist."
-      }
-    ]
-  },
-  {
-    "slug": "pitch-zu-produkt",
-    "title": "Vom Pitch zum Produkt: Wie wir in 12 Wochen ein MVP bauen",
-    "seoTitle": "Vom Pitch zum Produkt: MVP in 12 Wochen – Venture Labs",
-    "seoDescription": "Ein Blick hinter die Kulissen unseres Company-Building-Prozesses – von der ersten Idee bis zum ersten zahlenden Kunden in 12 Wochen.",
-    "excerpt": "Ein Blick hinter die Kulissen unseres Company-Building-Prozesses – von der ersten Idee bis zum ersten zahlenden Kunden.",
-    "topicSlug": "venture-building",
-    "topic": "Venture Building",
-    "readTime": "7 Min. Lesezeit",
-    "featured": false,
-    "publishedDate": "15. Januar 2026",
-    "author": "VentureLabs Team",
-    "image": "",
-    "imageAlt": "",
-    "draft": false,
-    "kind": "",
-    "plannedUrl": "",
-    "week": "",
-    "keyword": "",
-    "content": [
-      {
-        "type": "paragraph",
-        "text": "Zwölf Wochen klingen ambitioniert für ein vollständiges Produkt – und das sind sie auch. Aber mit dem richtigen Prozess ist es machbar, planbar und wiederholbar. Ein Blick hinter die Kulissen unseres Company-Building-Ansatzes."
-      },
-      {
-        "type": "heading",
-        "text": "Woche 1 bis 2: Validierung vor Code"
-      },
-      {
-        "type": "paragraph",
-        "text": "Bevor eine Zeile Code geschrieben wird, sprechen wir mit potenziellen Kund:innen. Ziel ist nicht Bestätigung, sondern Widerspruch – wir wollen möglichst früh erfahren, wo die Idee nicht trägt. Erst wenn ein klares Problem und eine zahlungsbereite Zielgruppe erkennbar sind, geht es weiter."
-      },
-      {
-        "type": "heading",
-        "text": "Woche 3 bis 8: Bauen im Kernteam"
-      },
-      {
-        "type": "paragraph",
-        "text": "Ein kleines, interdisziplinäres Team aus Produkt, Design und Entwicklung baut den Kern der Lösung – bewusst ohne alles, was „später auch noch wichtig wird“. Wöchentliche Reviews mit echten Nutzer:innen sorgen dafür, dass Kurskorrekturen früh passieren, nicht erst am Ende."
-      },
-      {
-        "type": "heading",
-        "text": "Woche 9 bis 12: Der erste zahlende Kunde"
-      },
-      {
-        "type": "paragraph",
-        "text": "In dieser Phase geht es nicht mehr um Features, sondern um den ersten echten Vertragsabschluss. Das Produkt muss nicht vollständig sein – es muss das eine Problem lösen, für das jemand bereit ist zu zahlen. Dieser erste Kunde ist der eigentliche Beweis, dass die Idee trägt."
-      },
-      {
-        "type": "heading",
-        "text": "Was diesen Prozess planbar macht"
-      },
-      {
-        "type": "paragraph",
-        "text": "Klare Entscheidungspunkte am Ende jeder Phase, an denen wir ehrlich fragen: weitermachen, anpassen oder stoppen? Das nimmt dem Prozess die Beliebigkeit – und macht aus „wir bauen mal was“ ein Vorgehen, das sich wiederholen lässt, Projekt für Projekt."
-      }
-    ]
-  },
-  {
-    "slug": "no-code-vs-custom",
-    "title": "No-Code vs. Custom Development: Wann sich was lohnt",
-    "seoTitle": "No-Code vs. Custom: Wann sich was lohnt – Venture Labs",
-    "seoDescription": "No-Code-Tools werden immer mächtiger – aber sie sind nicht immer die richtige Wahl. Eine ehrliche Einordnung, wann No-Code zur Sackgasse wird.",
-    "excerpt": "No-Code-Tools werden immer mächtiger – aber sie sind nicht immer die richtige Wahl. Eine ehrliche Einordnung.",
-    "topicSlug": "ai-products",
-    "topic": "AI Products",
-    "readTime": "4 Min. Lesezeit",
-    "featured": false,
-    "publishedDate": "3. Juni 2026",
-    "author": "VentureLabs Team",
-    "image": "",
-    "imageAlt": "",
-    "draft": false,
-    "kind": "",
-    "plannedUrl": "",
-    "week": "",
-    "keyword": "",
-    "content": [
-      {
-        "type": "paragraph",
-        "text": "No-Code-Tools sind heute mächtig genug, um ganze Produkte zu bauen – zumindest auf den ersten Blick. Die eigentliche Frage ist nicht, ob No-Code funktioniert, sondern wann es die richtige Wahl ist und wann es zur Sackgasse wird."
-      },
-      {
-        "type": "heading",
-        "text": "Was No-Code wirklich gut kann"
-      },
-      {
-        "type": "paragraph",
-        "text": "Für interne Tools, einfache Workflows und frühe Validierung ist No-Code unschlagbar schnell. Ein funktionierender Prototyp in Tagen statt Wochen, ohne Entwicklerressourcen zu binden – genau dafür wurde es gebaut, und genau da spielt es seine Stärke aus."
-      },
-      {
-        "type": "heading",
-        "text": "Wo No-Code an seine Grenzen stößt"
-      },
-      {
-        "type": "paragraph",
-        "text": "Sobald individuelle Logik, hohe Skalierung oder tiefe Integrationen gefragt sind, wird es eng. Viele No-Code-Plattformen verlangen dann Workarounds, die selbst komplizierter sind als eigener Code – nur ohne die Kontrolle, die eigener Code bietet."
-      },
-      {
-        "type": "heading",
-        "text": "Die Kostenrechnung über die Zeit"
-      },
-      {
-        "type": "paragraph",
-        "text": "No-Code ist am Anfang günstiger, custom Development ist es meist über die Zeit. Lizenzkosten steigen mit Nutzerzahlen, und Workarounds summieren sich zu technischer Schuld, die später aufwendiger zu beheben ist als ein sauberer Rebuild von Anfang an."
-      },
-      {
-        "type": "heading",
-        "text": "Eine ehrliche Entscheidungshilfe"
-      },
-      {
-        "type": "paragraph",
-        "text": "Frag dich, ob du in zwei Jahren noch dieselbe Plattform nutzen willst – und ob die Anforderungen bis dahin einfach oder komplex werden. Für Validierung und interne Tools: No-Code. Für alles, was zum Kernprodukt wird: früh in custom Development investieren."
-      }
-    ]
-  },
-  {
-    "slug": "user-research-schnell",
-    "title": "User Research auf die Schnelle: 3 Methoden für enge Timelines",
-    "seoTitle": "User Research auf die Schnelle: 3 Methoden – Venture Labs",
-    "seoDescription": "Auch mit wenig Zeit und Budget lässt sich fundiertes Nutzerfeedback einholen. Drei Methoden, die sich in der Praxis bewährt haben.",
-    "excerpt": "Auch mit wenig Zeit und Budget lässt sich fundiertes Nutzerfeedback einholen. Drei Methoden, die sich in der Praxis bewährt haben.",
-    "topicSlug": "ai-experience",
-    "topic": "AI Experience",
-    "readTime": "5 Min. Lesezeit",
-    "featured": false,
-    "publishedDate": "22. Juni 2026",
-    "author": "VentureLabs Team",
-    "image": "",
-    "imageAlt": "",
-    "draft": false,
-    "kind": "",
-    "plannedUrl": "",
-    "week": "",
-    "keyword": "",
-    "content": [
-      {
-        "type": "paragraph",
-        "text": "„Dafür haben wir keine Zeit“ ist der häufigste Grund, warum User Research ausfällt. Dabei braucht fundiertes Feedback weder Wochen noch ein großes Budget – mit den richtigen Methoden reichen oft ein paar Tage."
-      },
-      {
-        "type": "heading",
-        "text": "Warum „keine Zeit“ keine Ausrede ist"
-      },
-      {
-        "type": "paragraph",
-        "text": "Der größte Zeitfresser bei User Research ist meist nicht die Durchführung, sondern die Planung. Wer feste, wiederholbare Formate nutzt, kann Research parallel zur Entwicklung laufen lassen, statt sie davor zu schalten."
-      },
-      {
-        "type": "heading",
-        "text": "Methode 1: Guerrilla-Interviews"
-      },
-      {
-        "type": "paragraph",
-        "text": "Fünf kurze Gespräche mit echten Nutzer:innen – im Café, beim Kunden vor Ort oder per Video-Call – liefern oft mehr Erkenntnis als eine große, aufwendig geplante Studie. Wichtig ist nur eine klare Frage pro Gespräch, nicht ein ganzer Fragebogen."
-      },
-      {
-        "type": "heading",
-        "text": "Methode 2: Schnelle Umfragen mit Fokus"
-      },
-      {
-        "type": "paragraph",
-        "text": "Eine einzelne, gut formulierte Frage an bestehende Nutzer:innen schlägt jede Umfrage mit zwanzig Fragen. Die Rücklaufquote steigt, die Auswertung dauert Minuten statt Tage – und die Antworten sind konkreter."
-      },
-      {
-        "type": "heading",
-        "text": "Methode 3: 5-Sekunden-Tests"
-      },
-      {
-        "type": "paragraph",
-        "text": "Ein Screenshot, fünf Sekunden Betrachtungszeit, eine Frage: „Was macht dieses Produkt?“ Diese Methode zeigt in Minuten, ob eine Botschaft ankommt – lange bevor ein aufwendiger Usability-Test überhaupt geplant wäre."
-      }
-    ]
-  },
-  {
-    "slug": "playbook-rolle-oder-eigener-agent",
-    "title": "Playbook, Rolle oder eigener KI-Agent: Was lohnt wann?",
-    "seoTitle": "Playbook oder KI-Agent: Was lohnt wann? – Venture Labs",
-    "seoDescription": "Playbook, Rolle, Basis-Agent oder eigener KI-Agent? Was die Begriffe bedeuten, warum Rechte mehr taugen als ein neuer Starttext und wie die Entscheidung fällt.",
-    "excerpt": "Playbook, Rolle, Basis-Agent, eigener Agent: Was die Begriffe bedeuten, warum Rechte mehr taugen als ein neuer Starttext und woran sich zeigt, was wirklich nötig ist.",
-    "topicSlug": "ai-automation",
-    "topic": "AI Automation",
-    "readTime": "9 Min. Lesezeit",
-    "featured": false,
-    "publishedDate": "6. November 2026",
-    "author": "VentureLabs Team",
-    "image": "",
-    "imageAlt": "",
-    "draft": false,
-    "kind": "",
-    "plannedUrl": "",
-    "week": "",
-    "keyword": "",
-    "content": [
-      {
-        "type": "paragraph",
-        "text": "Ein Playbook ist ein Text, der einem KI-Agenten sagt, wie er vorgehen soll. Eine Rolle ist die Startkonfiguration, mit der ein Agent loslegt; das Playbook bildet deren Kern. Ein eigener KI-Agent hat zusätzlich eigene Ordner, Werkzeuge, ein eigenes Modell und eigene Schlüssel, und das System erzwingt diese Grenzen. Die Faustregel dazu: Text bittet, Rechte erzwingen. Am Anfang genügt meist das Playbook; getrennt wird erst, wenn es wehtut."
-      },
-      {
-        "type": "heading",
-        "text": "Warum diese Sortierung nötig ist"
-      },
-      {
-        "type": "paragraph",
-        "text": "In Netzwerken kursieren zwei Parolen: keine vielen Agenten mehr bauen, nur noch Playbooks, und das Gegenteil davon. Beide klingen gut, beide sind Parolen und kein Fachwissen."
-      },
-      {
-        "type": "paragraph",
-        "text": "Venture Labs betreibt selbst einen Cluster aus KI-Agenten für das eigene Unternehmen und nutzt dort alle drei Varianten: Playbooks, Rollen und eigene Agenten. Die folgende Sortierung stammt aus diesem Betrieb, mit Beispielen daraus."
-      },
-      {
-        "type": "heading",
-        "text": "Die Begriffe in einer Minute"
-      },
-      {
-        "type": "paragraph",
-        "text": "Playbook: ein Text, der beschreibt, wie in einer Lage vorgegangen wird, mit Ziel, Schritten, Grenzen und dem gewünschten Ergebnis. Anleitung, Runbook oder Handbuch sind andere Namen für dasselbe. Technisch kommt das Playbook als System-Prompt beim Agenten an, also als der Text, der vor jeder Frage steht."
-      },
-      {
-        "type": "paragraph",
-        "text": "Rolle: die Konfiguration, in der ein Agent startet. Dazu gehören das Playbook, Skills, das Modell und eine Obergrenze für Arbeitsschritte oder Kosten. Wer «Rolle» sagt, meint oft nur einen Satz am Anfang des Prompts; eine ordentlich gebaute Rolle ist mehr. Die Persona, also Tonfall und Auftreten, ist ein Teil davon."
-      },
-      {
-        "type": "paragraph",
-        "text": "Eigener Agent: ein Agent in einer eigenen kleinen Welt, mit eigenem Ordner, eigenen Werkzeugen, eigenen Schlüsseln, eigenem Modell und einem Protokoll. Hier setzt das System die Grenzen durch, nicht der Text."
-      },
-      {
-        "type": "paragraph",
-        "text": "Dazu kommen Skills (Pakete mit Können, die ein Agent bei Bedarf lädt) und Quellen (Dokumente, Wissensdatenbank, Listen, die sagen, was gilt). Beide geben dem Agenten Wissen, aber keine Rechte."
-      },
-      {
-        "type": "link",
-        "text": "Die Einzelbegriffe im Glossar: KI-Playbook",
-        "href": "/wissen/ki-playbook"
-      },
-      {
-        "type": "link",
-        "text": "Rolle, Persona und System-Prompt",
-        "href": "/wissen/rolle-system-prompt"
-      },
-      {
-        "type": "link",
-        "text": "Was ist ein KI-Skill?",
-        "href": "/wissen/ki-skill"
-      },
-      {
-        "type": "heading",
-        "text": "Der Unterschied, der alles entscheidet"
-      },
-      {
-        "type": "paragraph",
-        "text": "Ein Playbook ist eine Bitte, keine Sperre. Steht darin «schreibe nie in den Kundenordner», hält sich ein Agent in den meisten Fällen daran. Ob er es kann, entscheiden die Rechte. Eine Rolle, die nur aus Text besteht, ändert die Anweisung und sonst nichts. Gehören zur Rolle auch Ordner, Werkzeuge, Schlüssel und Sperren, die das System durchsetzt, ist es ein eigener Agent."
-      },
-      {
-        "type": "paragraph",
-        "text": "Der Text sagt, was der Agent tun soll. Die Rechte bestimmen, was er tun kann."
-      },
-      {
-        "type": "heading",
-        "text": "Wann ein Playbook oder eine Rolle reicht"
-      },
-      {
-        "type": "paragraph",
-        "text": "Wenn der Agent alles hat, was er braucht, und nur Know-how fehlt: ein Ablauf, ein Tonfall, eine Checkliste, ein Format. Und wenn ein Fehler billig ist und sich leicht zurückdrehen lässt."
-      },
-      {
-        "type": "paragraph",
-        "text": "Ein Beispiel sind zwei Tester im selben Projekt. Der eine prüft Schnittstellen und Datenbank, der andere Klickwege und Barrierefreiheit. Beide brauchen dieselben Rechte: Ordner lesen, Tests starten, einen Bericht schreiben. Beide bekommen nur unterschiedliche Anleitungen und Skills. Ein eigener Container oder Prozess wäre hier nur Mehraufwand."
-      },
-      {
-        "type": "paragraph",
-        "text": "Ein Beispiel für ein gutes Playbook aus dem eigenen Betrieb: Am 6. November 2026 bekam die Rolle, die Entwicklungsaufgaben koordiniert, einen Ablauf namens «Teil streichen». Er beschreibt, wie ein abgelehnter Teil einer Aufgabe überall verschwindet, damit nichts mehr an ihm hängen bleibt. Anlass war, dass dieselben Bildschirme zweimal gebaut worden waren. Ein neuer Agent war dafür nicht nötig."
-      },
-      {
-        "type": "paragraph",
-        "text": "Ein gutes Playbook enthält das Ziel in einem Satz, die Schritte in der richtigen Reihenfolge mit Entscheidungen («wenn X, dann Y»), die Grenzen («was wird nie getan?») und das Format, am besten mit einem guten und einem schlechten Beispiel."
-      },
-      {
-        "type": "heading",
-        "text": "Wann ein eigener KI-Agent sinnvoll ist: vier Fragen"
-      },
-      {
-        "type": "paragraph",
-        "text": "Einmal «Ja», und die Trennung lohnt sich meistens. Viermal «Nein», dann genügt ein Playbook."
-      },
-      {
-        "type": "paragraph",
-        "text": "Erstens: Braucht die Aufgabe andere Rechte, andere Werkzeuge oder einen anderen Ordner, etwa Schreibzugriff, ein Konto oder einen Kundenordner? Zweitens: Kann ein Fehler teuer werden oder nach außen gehen, zum Kunden, zur Zahlung, in eine Veröffentlichung oder in ein Live-System? Dann braucht es eine Sperre und die Freigabe durch einen Menschen. Drittens: Braucht die Aufgabe ein anderes Modell, weil es günstiger, stärker oder lokal sein muss, damit Daten das Haus nicht verlassen? Viertens: Läuft die Arbeit täglich und braucht sie ein eigenes Gedächtnis?"
-      },
-      {
-        "type": "paragraph",
-        "text": "Wechselt nur der Blickwinkel bei gleichen Rechten, etwa Backend testen oder Frontend testen, Texter oder Lektor, reicht eine Rolle. Fehlt nur Wissen oder ein Ablauf, reicht ein Playbook, gegebenenfalls mit einer Quelle."
-      },
-      {
-        "type": "heading",
-        "text": "Warum Rechte mehr taugen als ein neuer Starttext"
-      },
-      {
-        "type": "paragraph",
-        "text": "Der bequeme Weg: neue Aufgabe, neuer Starttext, fertig. Dann hat der Agent alles, was der vorige auch hatte, plus eine Bitte. Der bessere Weg ist ein Start mit angepassten Rechten: nur der erlaubte Ordner ist sichtbar, nur die nötigen Werkzeuge sind da, es gibt einen eigenen Schlüssel mit eigenem Budget. Ein «Geht nicht» steht dann im Protokoll, und im Fehlerfall greift die Sperre, egal was der Agent verstanden hat."
-      },
-      {
-        "type": "paragraph",
-        "text": "Ein Fall aus dem eigenen Betrieb, vom 6. November 2026: Ein Agent, der Kundeninstallationen betreut, sollte eine neue Version der Software freigeben und konnte es nicht, weil es für ihn kein Werkzeug «Version freigeben» gab. Ein Satz im Prompt wie «alles ist erlaubt» hätte daran nichts geändert. Die Lösung war kein neuer Satz, sondern das fehlende Werkzeug, mit einer Protokollzeile bei jeder Freigabe."
-      },
-      {
-        "type": "link",
-        "text": "Vertiefung: Rechte statt Text als eigener Artikel",
-        "href": "/wissen/rechte-statt-text"
-      },
-      {
-        "type": "heading",
-        "text": "Was ein eigener Agent an Mehraufwand bedeutet"
-      },
-      {
-        "type": "paragraph",
-        "text": "Das soll nicht schöngeredet werden. Ein eigener Agent kostet Einrichtung (Rechte, Schlüssel, Überwachung), Übergaben (was der eine weiß, muss er dem anderen mitteilen), Betrieb (jeder Agent kann ausfallen, veralten oder Geld kosten) und Pflege (eine Regel muss in jeder Kopie ankommen). Im eigenen Betrieb hat eine lange Kette aus vielen einzelnen Rollen-Sitzungen mehr gekostet als ein einzelner Agent mit eigenem Ordner. Das ist eine Erfahrung, keine Messung gegen Playbooks als Ganzes."
-      },
-      {
-        "type": "paragraph",
-        "text": "Und ein Modellwechsel kann eine Anleitung zerlegen. Ein Prüf-Agent lief einmal kurz auf einem anderen Modell mit derselben Anleitung. Das neue Modell schrieb das Urteil mit Sternchen, der Parser erwartete es ohne. Aus einer Freigabe wurde «Mensch nötig», wegen eines Formatunterschieds von einer Zeile. Darum wird nach jedem Modellwechsel mit echten Testfällen geprüft."
-      },
-      {
-        "type": "heading",
-        "text": "Der Basis-Agent: nie bei null anfangen"
-      },
-      {
-        "type": "paragraph",
-        "text": "Wer mehrere ähnliche Agenten braucht, schreibt nicht jeden neu. Ein Basis-Agent, auch Blaupause oder Vorlage genannt, ist der fertige Rohbau: Grundcode, Sperren, Protokoll, Wiederholungen bei kurzen Netzfehlern, Schlüsselverwaltung, Modellwahl aus einem Katalog und ein Halt vor allem, was nach außen geht. Obendrauf kommt nur, was den Agenten besonders macht: Rolle, Skills, Ordner, Werkzeuge. Wird die Basis verbessert, profitieren alle. Der Preis: Ein Fehler in der Basis trifft ebenfalls alle, deshalb wird sie nur mit Tests geändert. Lohnend ist das ab dem zweiten ähnlichen Agenten."
-      },
-      {
-        "type": "link",
-        "text": "Mehr dazu: Multi-Agent-System und Basis-Agent",
-        "href": "/wissen/multi-agent-system"
-      },
-      {
-        "type": "heading",
-        "text": "Die Grundregel: erst fragen, was das Schlimmste wäre"
-      },
-      {
-        "type": "paragraph",
-        "text": "Vorab steht eine Frage: Was ist das Schlimmste, das passieren kann? Geht es nach außen oder wird es teuer, braucht es Sperre und Freigabe, also einen eigenen Agenten. Wechselt nur der Blickwinkel, genügt eine Rolle. Fehlt nur Wissen, genügt ein Playbook mit Quelle. Gibt es mehrere ähnliche Agenten, wird auf einer Blaupause gebaut statt kopiert. Und es wird klein angefangen: erst das Playbook, getrennt wird, wenn es wehtut. Kein Dogma, immer das kleinste Werkzeug, das reicht."
-      },
-      {
-        "type": "heading",
-        "text": "Häufige Fragen"
-      },
-      {
-        "type": "paragraph",
-        "text": "Ist ein Playbook dasselbe wie ein System-Prompt? Nicht ganz. Der System-Prompt ist der Weg, auf dem das Playbook beim Agenten ankommt, nämlich der Text, der beim Start vor jeder Frage steht. Das Playbook ist der Inhalt: Ziel, Schritte, Grenzen, Format."
-      },
-      {
-        "type": "paragraph",
-        "text": "Brauchen kleine Unternehmen überhaupt eigene KI-Agenten? Am Anfang meistens nicht. Ein gutes Playbook mit klaren Quellen reicht für viele Aufgaben. Sobald etwas nach außen geht, etwa eine Kundenmail, eine Zahlung oder eine Veröffentlichung, braucht es Freigaben, die kein Text ersetzt."
-      },
-      {
-        "type": "paragraph",
-        "text": "Wie lässt sich ohne eigene IT-Abteilung herausfinden, welche Abläufe sich für einen Agenten eignen? Dafür gibt es den Pulse Check: Gemeinsam wird angesehen, welche Abläufe sich überhaupt eignen und was dort jeweils das Schlimmste wäre, das passieren kann."
-      },
-      {
-        "type": "heading",
-        "text": "Weiterlesen"
-      },
-      {
-        "type": "link",
-        "text": "Wie der Unterschied zwischen KI-Agent und Chatbot aussieht",
-        "href": "/wissen/ki-agent-oder-chatbot"
-      },
-      {
-        "type": "link",
-        "text": "KI-Agenten für Unternehmen: Einsatz, Kontrolle und Kosten",
-        "href": "/leistungen/ki-agenten-unternehmen"
-      },
-      {
-        "type": "link",
-        "text": "Alle Begriffe im Wissensbereich",
-        "href": "/wissen"
-      },
-      {
-        "type": "link",
-        "text": "Mit dem Pulse Check klären, welche Abläufe ein Playbook und welche einen eigenen Agenten brauchen",
-        "href": "/leistungen/ki-potenzialanalyse"
-      }
-    ]
-  },
-  {
     "slug": "ki-agent",
     "title": "Was ist ein KI-Agent? Einfach erklärt",
     "seoTitle": "Was ist ein KI-Agent? Einfach erklärt – Venture Labs",
@@ -993,8 +270,8 @@ export const blogPosts: BlogPost[] = [
     "featured": false,
     "publishedDate": "30. November 2026",
     "author": "VentureLabs Team",
-    "image": "",
-    "imageAlt": "",
+    "image": "/uploads/blog/was-kostet-ein-ki-agent.svg",
+    "imageAlt": "Reduzierte Grafik: Waage im Gleichgewicht",
     "draft": true,
     "kind": "blog",
     "plannedUrl": "/de/blog/was-kostet-ein-ki-agent/",
@@ -1122,8 +399,8 @@ export const blogPosts: BlogPost[] = [
     "featured": false,
     "publishedDate": "7. Dezember 2026",
     "author": "VentureLabs Team",
-    "image": "",
-    "imageAlt": "",
+    "image": "/uploads/blog/ki-agenten-freigabe-regeln.svg",
+    "imageAlt": "Reduzierte Grafik: Brief vor einer Freigabeschranke",
     "draft": true,
     "kind": "blog",
     "plannedUrl": "/de/blog/ki-agenten-freigabe-regeln/",
@@ -1419,8 +696,8 @@ export const blogPosts: BlogPost[] = [
     "featured": false,
     "publishedDate": "21. Dezember 2026",
     "author": "VentureLabs Team",
-    "image": "",
-    "imageAlt": "",
+    "image": "/uploads/blog/digitale-maschinenakte-qr-code.svg",
+    "imageAlt": "Reduzierte Grafik: QR-Code und Maschinenakte",
     "draft": true,
     "kind": "blog",
     "plannedUrl": "/de/blog/digitale-maschinenakte-qr-code/",
@@ -1552,8 +829,8 @@ export const blogPosts: BlogPost[] = [
     "featured": false,
     "publishedDate": "28. Dezember 2026",
     "author": "VentureLabs Team",
-    "image": "",
-    "imageAlt": "",
+    "image": "/uploads/blog/ki-foerderung-fuer-kmu.svg",
+    "imageAlt": "Reduzierte Grafik: gestapelte Münzen mit Pfeil nach oben",
     "draft": true,
     "kind": "blog",
     "plannedUrl": "/de/blog/ki-foerderung-fuer-kmu/",
@@ -1681,8 +958,8 @@ export const blogPosts: BlogPost[] = [
     "featured": false,
     "publishedDate": "4. Januar 2027",
     "author": "VentureLabs Team",
-    "image": "",
-    "imageAlt": "",
+    "image": "/uploads/blog/ki-assistent-betriebsanleitung-quellenangabe.svg",
+    "imageAlt": "Reduzierte Grafik: Dokument und Antwortblase mit Quellenverweis",
     "draft": true,
     "kind": "blog",
     "plannedUrl": "/de/blog/ki-assistent-betriebsanleitung-quellenangabe/",
@@ -1822,8 +1099,8 @@ export const blogPosts: BlogPost[] = [
     "featured": false,
     "publishedDate": "11. Januar 2027",
     "author": "VentureLabs Team",
-    "image": "",
-    "imageAlt": "",
+    "image": "/uploads/blog/ki-agenten-ueberwachen.svg",
+    "imageAlt": "Reduzierte Grafik: Bildschirm mit Verlaufslinie",
     "draft": true,
     "kind": "blog",
     "plannedUrl": "/de/blog/ki-agenten-ueberwachen/",
@@ -1959,8 +1236,8 @@ export const blogPosts: BlogPost[] = [
     "featured": false,
     "publishedDate": "18. Januar 2027",
     "author": "VentureLabs Team",
-    "image": "",
-    "imageAlt": "",
+    "image": "/uploads/blog/ki-anwendungsfaelle-finden.svg",
+    "imageAlt": "Reduzierte Grafik: Lupe über einem Punktraster",
     "draft": true,
     "kind": "blog",
     "plannedUrl": "/de/blog/ki-anwendungsfaelle-finden/",
@@ -2104,8 +1381,8 @@ export const blogPosts: BlogPost[] = [
     "featured": false,
     "publishedDate": "25. Januar 2027",
     "author": "VentureLabs Team",
-    "image": "",
-    "imageAlt": "",
+    "image": "/uploads/blog/ki-automatisierung-belege-mails.svg",
+    "imageAlt": "Reduzierte Grafik: Brief und Beleg wandern in eine Ablage",
     "draft": true,
     "kind": "blog",
     "plannedUrl": "/de/blog/ki-automatisierung-belege-mails/",
@@ -3246,9 +2523,9 @@ export const blogPosts: BlogPost[] = [
     "featured": false,
     "publishedDate": "14. Dezember 2026",
     "author": "VentureLabs Team",
-    "image": "/uploads/blog/angebotserstellung.jpg",
-    "imageAlt": "Mann macht Notizen neben seinem Laptop",
-    "draft": true,
+    "image": "/uploads/blog/angebotserstellung-automatisieren.svg",
+    "imageAlt": "Reduzierte Grafik: Anfrage per Brief wird zum geprüften Angebot",
+    "draft": false,
     "kind": "blog",
     "plannedUrl": "/de/blog/angebotserstellung-automatisieren/",
     "week": "Runde 1",
@@ -3390,6 +2667,2206 @@ export const blogPosts: BlogPost[] = [
         "type": "faq",
         "text": "Was passiert, wenn eine Anfrage nicht ins Schema passt?",
         "answer": "Sie wird als Sonderfall markiert und bleibt bei einem Menschen. Kommt so ein Fall häufiger vor, kann daraus eine neue Regel werden."
+      }
+    ]
+  },
+  {
+    "slug": "belege-scannen-digitalisieren",
+    "title": "Belege scannen und digitalisieren: Vom Foto zur geordneten Ablage",
+    "seoTitle": "Belege scannen und digitalisieren mit KI – Venture Labs",
+    "seoDescription": "Belege scannen und digitalisieren: Wie ein Foto oder eine Mail automatisch erkannt, zugeordnet und abgelegt wird und was die Buchhaltung weiter prüft.",
+    "excerpt": "Wie aus einem Foto oder einer Mail ein erkannter, zugeordneter und abgelegter Beleg wird, und welche Entscheidungen bei der Buchhaltung bleiben.",
+    "topicSlug": "ai-automation",
+    "topic": "AI Automation",
+    "readTime": "5 Min. Lesezeit",
+    "featured": false,
+    "publishedDate": "14. Dezember 2026",
+    "author": "VentureLabs Team",
+    "image": "/uploads/blog/belege-scannen-digitalisieren.svg",
+    "imageAlt": "Reduzierte Grafik: Stapel von Belegen mit Scan-Rahmen",
+    "draft": false,
+    "kind": "blog",
+    "plannedUrl": "/de/blog/belege-scannen-digitalisieren/",
+    "week": "Runde 2",
+    "keyword": "belege scannen",
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "Belege scannen und digitalisieren lässt sich automatisieren, sobald ein System Art, Betrag, Datum und Lieferant selbst erkennt, den Beleg ablegt und nur Unklares vorlegt. Die Buchungsentscheidung bleibt bei Menschen."
+      },
+      {
+        "type": "heading",
+        "text": "Wo die Zeit heute bleibt"
+      },
+      {
+        "type": "paragraph",
+        "text": "Selten beim Scannen selbst. Zeit kostet das Drumherum: Quittungen im Handschuhfach, Fotos im Chat, Rechnungen im Postfach. Jemand sammelt, benennt Dateien, sortiert in Ordner und fragt nach, wofür ein Beleg war."
+      },
+      {
+        "type": "paragraph",
+        "text": "Rechenbeispiel, keine Messung: Bei 40 Belegen pro Woche und drei Minuten je Beleg sind es zwei Stunden pro Woche, nur für Sammeln und Ablegen."
+      },
+      {
+        "type": "heading",
+        "text": "So läuft ein Beleg danach"
+      },
+      {
+        "type": "step",
+        "text": "Beleg annehmen",
+        "body": "Der Beleg kommt als Foto, als Mail oder als Upload an. Es gibt einen Weg dafür statt vieler."
+      },
+      {
+        "type": "step",
+        "text": "Inhalt erkennen",
+        "body": "Das System liest Lieferant, Datum, Betrag und Belegart und markiert, was es nicht sicher erkennt."
+      },
+      {
+        "type": "step",
+        "text": "Zuordnen",
+        "body": "Es schlägt Projekt oder Kostenstelle vor, anhand früherer Zuordnungen und deiner Regeln."
+      },
+      {
+        "type": "step",
+        "text": "Ablegen",
+        "body": "Der Beleg landet benannt und sortiert in der Buchhaltung oder im Dokumentenablagesystem, das ihr ohnehin nutzt."
+      },
+      {
+        "type": "step",
+        "text": "Unklares vorlegen",
+        "body": "Fehlt etwas oder passt etwas nicht, geht der Beleg mit Hinweis an eine Person. Nichts wird still geraten."
+      },
+      {
+        "type": "heading",
+        "text": "Was bei Menschen bleibt"
+      },
+      {
+        "type": "paragraph",
+        "text": "Die Buchungsentscheidung, Sonderfälle und Belege ohne erkennbaren Zweck. Dazu gehören Rechte: Wer darf Belege sehen, wer bestätigen, wer korrigieren? Das wird vorab festgelegt und nicht dem System überlassen."
+      },
+      {
+        "type": "heading",
+        "text": "Was rechtlich zu klären ist"
+      },
+      {
+        "type": "paragraph",
+        "text": "Digitale Belege müssen nachvollziehbar und unveränderbar aufbewahrt werden. Ob das Papieroriginal nach dem Scannen entfallen darf, klärt ihr mit eurer Steuerberatung, bevor ihr es wegwerft."
+      },
+      {
+        "type": "heading",
+        "text": "Voraussetzungen"
+      },
+      {
+        "type": "paragraph",
+        "text": "Eine Ablage, in der die Belege am Ende liegen sollen, und eine Person, die Zuordnungsregeln benennen kann. Wer heute je nach Stimmung ablegt, sollte zuerst eine feste Struktur festlegen."
+      },
+      {
+        "type": "heading",
+        "text": "Womit anfangen"
+      },
+      {
+        "type": "paragraph",
+        "text": "Mit einer Belegart, die oft vorkommt, etwa Tankquittungen oder Lieferantenrechnungen per Mail. Eine einfache Messgröße ist, wie viele Belege ohne Rückfrage durchlaufen."
+      },
+      {
+        "type": "link",
+        "text": "Was KI-Automatisierung übernehmen kann",
+        "href": "/leistungen"
+      },
+      {
+        "type": "link",
+        "text": "KI-Potenzialanalyse: den passenden ersten Fall finden",
+        "href": "/leistungen/ki-potenzialanalyse"
+      },
+      {
+        "type": "link",
+        "text": "Weiterlesen: Belege und Mails automatisieren",
+        "href": "/blog/ki-automatisierung-belege-mails"
+      },
+      {
+        "type": "heading",
+        "text": "Häufige Fragen"
+      },
+      {
+        "type": "faq",
+        "text": "Muss ich meine Buchhaltungssoftware wechseln?",
+        "answer": "Nicht unbedingt. Die Belege können in dem System landen, das ihr schon nutzt, sofern es sich anbinden lässt."
+      },
+      {
+        "type": "faq",
+        "text": "Was passiert mit schlecht lesbaren Fotos?",
+        "answer": "Das System markiert sie und bittet um ein neues Foto oder legt sie einer Person vor. Geraten wird nicht."
+      },
+      {
+        "type": "faq",
+        "text": "Kann das System Belege selbst verbuchen?",
+        "answer": "In dem hier beschriebenen Ablauf nicht. Es bereitet vor und legt ab, die Buchung bestätigt die Buchhaltung."
+      },
+      {
+        "type": "faq",
+        "text": "Wo werden die Belege verarbeitet?",
+        "answer": "Das wird vor dem Start festgelegt: Wo die Daten verarbeitet werden, wer Zugriff hat und wie lange sie gespeichert bleiben."
+      }
+    ]
+  },
+  {
+    "slug": "eingangsrechnungen-pruefen-bestellung-abgleich",
+    "title": "Eingangsrechnungen prüfen: Abgleich mit der Bestellung ohne Handarbeit",
+    "seoTitle": "Eingangsrechnungen prüfen und automatisieren – Venture Labs",
+    "seoDescription": "Eingangsrechnungen prüfen: Wie ein System Rechnung und Bestellung abgleicht, Abweichungen markiert und nur zur Freigabe vorlegt, was geprüft werden muss.",
+    "excerpt": "Wie ein System Rechnung und Bestellung abgleicht, Abweichungen markiert und dem Team zur Freigabe vorlegt, statt jede Rechnung von Hand zu vergleichen.",
+    "topicSlug": "ai-automation",
+    "topic": "AI Automation",
+    "readTime": "5 Min. Lesezeit",
+    "featured": false,
+    "publishedDate": "14. Dezember 2026",
+    "author": "VentureLabs Team",
+    "image": "/uploads/blog/eingangsrechnungen-pruefen-bestellung-abgleich.svg",
+    "imageAlt": "Reduzierte Grafik: Rechnung und Bestellung nebeneinander, eine Zeile weicht ab",
+    "draft": false,
+    "kind": "blog",
+    "plannedUrl": "/de/blog/eingangsrechnungen-pruefen-bestellung-abgleich/",
+    "week": "Runde 2",
+    "keyword": "rechnungsverarbeitung",
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "Bei der digitalen Rechnungsverarbeitung liest ein System die Rechnung, gleicht sie mit der Bestellung ab und markiert Abweichungen. Freigegeben wird von Menschen. Der Gewinn liegt darin, dass Abweichungen früh auffallen und unauffällige Rechnungen schnell durchlaufen."
+      },
+      {
+        "type": "heading",
+        "text": "Wo die Zeit heute bleibt"
+      },
+      {
+        "type": "paragraph",
+        "text": "Jede Rechnung wird einzeln geöffnet, mit der Bestellung verglichen, nach der Freigabe gefragt und abgelegt. Abweichungen bei Menge oder Preis fallen oft erst auf, wenn die Zahlungsfrist fast abgelaufen ist."
+      },
+      {
+        "type": "heading",
+        "text": "So läuft eine Rechnung danach"
+      },
+      {
+        "type": "step",
+        "text": "Rechnung einlesen",
+        "body": "Die Rechnung kommt per Mail oder Upload an. Das System liest Lieferant, Positionen, Beträge und Zahlungsziel."
+      },
+      {
+        "type": "step",
+        "text": "Mit der Bestellung abgleichen",
+        "body": "Es sucht die passende Bestellung und vergleicht Positionen, Mengen und Preise."
+      },
+      {
+        "type": "step",
+        "text": "Abweichungen markieren",
+        "body": "Stimmt etwas nicht, steht genau da, was abweicht: Menge, Preis oder fehlende Position."
+      },
+      {
+        "type": "step",
+        "text": "Zur Freigabe vorlegen",
+        "body": "Passende Rechnungen gehen mit Hinweis an die zuständige Person, abweichende mit Markierung. Nichts wird stillschweigend durchgewunken."
+      },
+      {
+        "type": "step",
+        "text": "Ablegen und weitergeben",
+        "body": "Nach der Freigabe wird die Rechnung abgelegt und an die Buchhaltung übergeben."
+      },
+      {
+        "type": "heading",
+        "text": "Was bei Menschen bleibt"
+      },
+      {
+        "type": "paragraph",
+        "text": "Die Freigabe, Verhandlungen bei Preisabweichungen und die Entscheidung, ob eine Teillieferung bezahlt wird. Das System legt vor und erinnert, es zahlt nicht."
+      },
+      {
+        "type": "heading",
+        "text": "E-Rechnung"
+      },
+      {
+        "type": "paragraph",
+        "text": "Unternehmen in Deutschland müssen elektronische Rechnungen empfangen können. Ein System zur Rechnungsverarbeitung sollte deshalb strukturierte Rechnungen ebenso lesen wie PDF."
+      },
+      {
+        "type": "heading",
+        "text": "Voraussetzungen"
+      },
+      {
+        "type": "paragraph",
+        "text": "Bestellungen müssen an einer Stelle auffindbar sein, sonst gibt es nichts zum Abgleichen. Eine Regel dafür, wer ab welchem Betrag freigibt, spart später Diskussionen."
+      },
+      {
+        "type": "heading",
+        "text": "Womit anfangen"
+      },
+      {
+        "type": "paragraph",
+        "text": "Mit den Lieferanten, von denen die meisten Rechnungen kommen und deren Bestellungen sauber vorliegen. Eine einfache Messgröße ist der Anteil der Rechnungen, die ohne Nachfrage freigegeben werden."
+      },
+      {
+        "type": "link",
+        "text": "Was KI-Automatisierung übernehmen kann",
+        "href": "/leistungen"
+      },
+      {
+        "type": "link",
+        "text": "KI-Potenzialanalyse: den passenden ersten Fall finden",
+        "href": "/leistungen/ki-potenzialanalyse"
+      },
+      {
+        "type": "link",
+        "text": "Weiterlesen: Belege scannen und digitalisieren",
+        "href": "/blog/belege-scannen-digitalisieren"
+      },
+      {
+        "type": "heading",
+        "text": "Häufige Fragen"
+      },
+      {
+        "type": "faq",
+        "text": "Was, wenn es zur Rechnung keine Bestellung gibt?",
+        "answer": "Dann wird sie als Sonderfall markiert und einer Person vorgelegt. Das kommt vor, etwa bei Verträgen oder Kleinbeträgen."
+      },
+      {
+        "type": "faq",
+        "text": "Zahlt das System Rechnungen selbst?",
+        "answer": "Nein. Zahlungen veranlasst die Buchhaltung nach der Freigabe."
+      },
+      {
+        "type": "faq",
+        "text": "Funktioniert das auch bei vielen Lieferanten mit eigenen Layouts?",
+        "answer": "Ja, das Lesen der Rechnungen ist dafür ausgelegt. Seltene Layouts landen anfangs öfter zur Prüfung bei einer Person."
+      },
+      {
+        "type": "faq",
+        "text": "Wie sicher ist der Abgleich?",
+        "answer": "Er ist so gut wie die Bestelldaten dahinter. Unsichere Fälle werden vorgelegt, nicht entschieden."
+      }
+    ]
+  },
+  {
+    "slug": "zeiterfassung-handwerk-per-chat",
+    "title": "Zeiterfassung im Handwerk: Stunden per Chat statt am Freitag nachtragen",
+    "seoTitle": "Zeiterfassung Handwerk per Chat und Sprache – Venture Labs",
+    "seoDescription": "Zeiterfassung im Handwerk: Wie Stunden per Chat oder Sprachnachricht dem richtigen Projekt zugeordnet werden und warum das Nachtragen am Freitag entfällt.",
+    "excerpt": "Wie Stunden per Chat oder Sprachnachricht erfasst und dem richtigen Projekt zugeordnet werden, und was dafür festgelegt sein muss.",
+    "topicSlug": "ai-automation",
+    "topic": "AI Automation",
+    "readTime": "5 Min. Lesezeit",
+    "featured": false,
+    "publishedDate": "14. Dezember 2026",
+    "author": "VentureLabs Team",
+    "image": "/uploads/blog/zeiterfassung-handwerk-per-chat.svg",
+    "imageAlt": "Reduzierte Grafik: Uhr und Chatblase",
+    "draft": false,
+    "kind": "blog",
+    "plannedUrl": "/de/blog/zeiterfassung-handwerk-per-chat/",
+    "week": "Runde 2",
+    "keyword": "zeiterfassung handwerk",
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "Wer im Handwerk oder auf Baustellen arbeitet, hat selten Zeit für eine App mit vielen Feldern. Zeiterfassung per Chat oder Sprachnachricht senkt die Hürde: Das Team meldet Stunden, das System ordnet sie dem Projekt zu und fragt nach, wenn etwas unklar ist."
+      },
+      {
+        "type": "heading",
+        "text": "Wo die Zeit heute bleibt"
+      },
+      {
+        "type": "paragraph",
+        "text": "Stunden werden am Freitag aus dem Gedächtnis nachgetragen, auf Zetteln gesammelt oder von der Büroleitung hinterhertelefoniert. Das kostet Zeit im Büro, und die Zahlen sind am Ende ungenau."
+      },
+      {
+        "type": "paragraph",
+        "text": "Rechenbeispiel, keine Messung: Tragen zehn Personen je 15 Minuten pro Woche nach und die Büroleitung braucht zusätzlich eine Stunde fürs Zusammenführen, sind das gut dreieinhalb Stunden pro Woche."
+      },
+      {
+        "type": "heading",
+        "text": "So läuft eine Meldung danach"
+      },
+      {
+        "type": "step",
+        "text": "Melden",
+        "body": "Das Team schreibt oder spricht in den Chat, den es ohnehin nutzt: „Heute 8 Stunden bei Müller, Bad.“"
+      },
+      {
+        "type": "step",
+        "text": "Verstehen",
+        "body": "Das System erkennt Person, Datum, Stunden und Projekt, auch bei Sprachnachrichten."
+      },
+      {
+        "type": "step",
+        "text": "Nachfragen",
+        "body": "Fehlt etwas oder passt es nicht zum Einsatzplan, fragt es kurz nach, statt zu raten."
+      },
+      {
+        "type": "step",
+        "text": "Zuordnen",
+        "body": "Die Stunden werden dem Projekt oder der Kostenstelle zugeordnet."
+      },
+      {
+        "type": "step",
+        "text": "Auswerten",
+        "body": "Ausgewertet wird nach euren Regeln, etwa für Lohn, Rechnungsstellung oder Nachkalkulation."
+      },
+      {
+        "type": "heading",
+        "text": "Was bei Menschen bleibt"
+      },
+      {
+        "type": "paragraph",
+        "text": "Korrekturen, Freigaben der Stunden und alles, was Lohn oder Abrechnung betrifft. Die Meldung ist ein Vorschlag, der geprüft werden kann."
+      },
+      {
+        "type": "heading",
+        "text": "Was rechtlich zu klären ist"
+      },
+      {
+        "type": "paragraph",
+        "text": "Arbeitszeit ist in Deutschland zu erfassen. Wie genau, regeln Gesetz, Tarifvertrag und gegebenenfalls ein Betriebsrat. Auch der Datenschutz ist zu klären, weil Arbeitszeiten personenbezogene Daten sind."
+      },
+      {
+        "type": "heading",
+        "text": "Voraussetzungen"
+      },
+      {
+        "type": "paragraph",
+        "text": "Eine Liste der Projekte mit eindeutigen Namen, ein Kanal, den das Team schon nutzt, und eine Regel, bis wann Stunden gemeldet sein müssen."
+      },
+      {
+        "type": "heading",
+        "text": "Womit anfangen"
+      },
+      {
+        "type": "paragraph",
+        "text": "Mit einem Team oder einer Baustelle, die bereit ist, es auszuprobieren. Eine einfache Messgröße ist der Anteil der Stunden, die am selben Tag gemeldet werden."
+      },
+      {
+        "type": "link",
+        "text": "Was KI-Automatisierung übernehmen kann",
+        "href": "/leistungen"
+      },
+      {
+        "type": "link",
+        "text": "KI-Potenzialanalyse: den passenden ersten Fall finden",
+        "href": "/leistungen/ki-potenzialanalyse"
+      },
+      {
+        "type": "link",
+        "text": "Weiterlesen: Urlaubsanträge digitalisieren",
+        "href": "/blog/urlaubsantrag-digitalisieren"
+      },
+      {
+        "type": "heading",
+        "text": "Häufige Fragen"
+      },
+      {
+        "type": "faq",
+        "text": "Brauchen alle Mitarbeitenden ein Smartphone?",
+        "answer": "Für diesen Weg ja. Wer keins nutzen will, kann über eine Vertrauensperson melden oder weiter auf Papier erfassen, das System kann beides aufnehmen."
+      },
+      {
+        "type": "faq",
+        "text": "Was passiert mit Sprachnachrichten?",
+        "answer": "Sie werden in Text umgewandelt und wie eine Chatnachricht ausgewertet. Wo die Verarbeitung läuft und wie lange die Aufnahme bleibt, wird vorab festgelegt."
+      },
+      {
+        "type": "faq",
+        "text": "Ersetzt das unsere Zeiterfassungssoftware?",
+        "answer": "Nicht zwingend. Die Stunden können in dem System landen, das ihr schon nutzt."
+      },
+      {
+        "type": "faq",
+        "text": "Wer sieht die Zeiten?",
+        "answer": "Das legt ihr über Rechte fest, zum Beispiel pro Person, Projekt oder Rolle."
+      }
+    ]
+  },
+  {
+    "slug": "urlaubsantrag-digitalisieren",
+    "title": "Urlaubsantrag digitalisieren: Vom Antrag zum Kalendereintrag ohne Zettel",
+    "seoTitle": "Urlaubsantrag digitalisieren statt Zettel – Venture Labs",
+    "seoDescription": "Urlaubsantrag digitalisieren: Wie Antrag, Vertretungsprüfung, Freigabe und Kalendereintrag ohne Formular-Pingpong laufen und was Menschen entscheiden.",
+    "excerpt": "Wie Antrag, Vertretungsprüfung, Freigabe und Kalendereintrag zusammen laufen, statt dass Anträge per Mail, Zettel und Chat verteilt sind.",
+    "topicSlug": "ai-automation",
+    "topic": "AI Automation",
+    "readTime": "5 Min. Lesezeit",
+    "featured": false,
+    "publishedDate": "14. Dezember 2026",
+    "author": "VentureLabs Team",
+    "image": "/uploads/blog/urlaubsantrag-digitalisieren.svg",
+    "imageAlt": "Reduzierte Grafik: Kalender mit markiertem Zeitraum",
+    "draft": false,
+    "kind": "blog",
+    "plannedUrl": "/de/blog/urlaubsantrag-digitalisieren/",
+    "week": "Runde 2",
+    "keyword": "urlaubsantrag digitalisieren",
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "Wer „Urlaubsantrag“ sucht, will meist eine Vorlage. Dieser Artikel richtet sich an alle, die sie ersetzen wollen: Ein digitaler Urlaubsantrag verbindet Antrag, Vertretungsprüfung, Freigabe und Kalender zu einem Ablauf, damit niemand mehr Zettel und Chatnachrichten abgleicht."
+      },
+      {
+        "type": "heading",
+        "text": "Wo die Zeit heute bleibt"
+      },
+      {
+        "type": "paragraph",
+        "text": "Anträge kommen per Mail, Zettel oder Chat. Jemand prüft, ob die Vertretung steht, fragt bei der Leitung nach, trägt den Urlaub in den Kalender ein und bestätigt dem Team. Jeder Schritt ist klein, zusammen kosten sie Nerven und Zeit."
+      },
+      {
+        "type": "heading",
+        "text": "So läuft ein Antrag danach"
+      },
+      {
+        "type": "step",
+        "text": "Antrag stellen",
+        "body": "Die Person nennt Zeitraum und Vertretung, in dem Kanal, den das Team ohnehin nutzt."
+      },
+      {
+        "type": "step",
+        "text": "Regeln prüfen",
+        "body": "Das System prüft Fristen, Resturlaub, Sperrzeiten und ob die Vertretung selbst frei ist."
+      },
+      {
+        "type": "step",
+        "text": "Zur Freigabe vorlegen",
+        "body": "Die zuständige Person bekommt den Antrag mit allen Angaben und entscheidet."
+      },
+      {
+        "type": "step",
+        "text": "Eintragen und bestätigen",
+        "body": "Nach der Freigabe steht der Urlaub im Kalender, und die Person bekommt Bescheid."
+      },
+      {
+        "type": "heading",
+        "text": "Was bei Menschen bleibt"
+      },
+      {
+        "type": "paragraph",
+        "text": "Die Entscheidung. Das System kann zeigen, dass drei Leute gleichzeitig fehlen würden, es entscheidet nicht, wer zuerst Urlaub bekommt. Auch Sonderfälle wie Elternzeit oder unbezahlter Urlaub gehören in Menschenhand."
+      },
+      {
+        "type": "heading",
+        "text": "Was vorab zu klären ist"
+      },
+      {
+        "type": "paragraph",
+        "text": "Urlaubsdaten sind personenbezogene Daten. Wer was sehen darf, regelt ihr über Rechte, und wo es einen Betriebsrat gibt, gehört er früh dazu."
+      },
+      {
+        "type": "heading",
+        "text": "Voraussetzungen"
+      },
+      {
+        "type": "paragraph",
+        "text": "Klare Regeln, die sich aufschreiben lassen: Fristen, Sperrzeiten, Vertretungen, wer freigibt. Was heute nur im Kopf der Büroleitung steckt, muss vorher auf Papier."
+      },
+      {
+        "type": "heading",
+        "text": "Womit anfangen"
+      },
+      {
+        "type": "paragraph",
+        "text": "Mit einem Team, dessen Regeln einfach sind. Eine Messgröße: wie viele Anträge ohne Rückfrage durchlaufen."
+      },
+      {
+        "type": "link",
+        "text": "Was KI-Automatisierung übernehmen kann",
+        "href": "/leistungen"
+      },
+      {
+        "type": "link",
+        "text": "KI-Potenzialanalyse: den passenden ersten Fall finden",
+        "href": "/leistungen/ki-potenzialanalyse"
+      },
+      {
+        "type": "link",
+        "text": "Weiterlesen: Zeiterfassung per Chat",
+        "href": "/blog/zeiterfassung-handwerk-per-chat"
+      },
+      {
+        "type": "heading",
+        "text": "Häufige Fragen"
+      },
+      {
+        "type": "faq",
+        "text": "Brauchen wir dafür eine HR-Software?",
+        "answer": "Nicht unbedingt. Der Ablauf kann in Kalender und Chat laufen, die ihr schon nutzt, oder an eine vorhandene Software andocken."
+      },
+      {
+        "type": "faq",
+        "text": "Kann das System Anträge selbst genehmigen?",
+        "answer": "Nur, wenn ihr das für klare Fälle festlegt, zum Beispiel einen Tag Urlaub ohne Überschneidung. Im Zweifel geht der Antrag an eine Person."
+      },
+      {
+        "type": "faq",
+        "text": "Was ist mit Mitarbeitenden ohne Smartphone?",
+        "answer": "Der Antrag kann auch über eine Vertrauensperson oder am Rechner gestellt werden."
+      },
+      {
+        "type": "faq",
+        "text": "Wo finde ich eine Vorlage?",
+        "answer": "Dieser Artikel ist keine Vorlage. Wer nur ein Formular braucht, findet bei Verbänden und Kammern Muster."
+      }
+    ]
+  },
+  {
+    "slug": "ki-im-kundenservice-mittelstand",
+    "title": "KI im Kundenservice: Antworten vorbereiten, Menschen geben frei",
+    "seoTitle": "KI im Kundenservice für den Mittelstand – Venture Labs",
+    "seoDescription": "KI im Kundenservice für den Mittelstand: Wie Anfragen sortiert und Antworten in deinem Ton vorbereitet werden und warum ein Mensch vor dem Senden freigibt.",
+    "excerpt": "Wie Anfragen sortiert und Antworten in deinem Ton vorbereitet werden, und warum gesendet wird, erst wenn ein Mensch zustimmt.",
+    "topicSlug": "ai-automation",
+    "topic": "AI Automation",
+    "readTime": "6 Min. Lesezeit",
+    "featured": false,
+    "publishedDate": "14. Dezember 2026",
+    "author": "VentureLabs Team",
+    "image": "/uploads/blog/ki-im-kundenservice-mittelstand.svg",
+    "imageAlt": "Reduzierte Grafik: drei Sprechblasen, eine ausgefüllt",
+    "draft": false,
+    "kind": "blog",
+    "plannedUrl": "/de/blog/ki-im-kundenservice-mittelstand/",
+    "week": "Runde 2",
+    "keyword": "ki im kundenservice",
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "KI im Kundenservice hilft im Mittelstand am meisten bei den immer gleichen Anfragen: Sie werden sortiert, die Antwort wird in eurem Ton vorbereitet, und ein Mensch gibt frei. Das spart das erneute Schreiben, ohne dass die Kundschaft mit einer Maschine allein bleibt."
+      },
+      {
+        "type": "heading",
+        "text": "Wo die Zeit heute bleibt"
+      },
+      {
+        "type": "paragraph",
+        "text": "Anfragen stapeln sich im Postfach. Ein großer Teil fragt dasselbe: Lieferstatus, Öffnungszeiten, Rechnungskopie, Angebotsstand. Jede Antwort wird neu geschrieben, und die dringenden Fälle liegen irgendwo in der Mitte."
+      },
+      {
+        "type": "heading",
+        "text": "So läuft eine Anfrage danach"
+      },
+      {
+        "type": "step",
+        "text": "Anfrage lesen",
+        "body": "Das System erkennt Thema, Dringlichkeit und Kundin oder Kunde."
+      },
+      {
+        "type": "step",
+        "text": "Sortieren",
+        "body": "Die Anfrage geht an das richtige Team, Dringendes zuerst."
+      },
+      {
+        "type": "step",
+        "text": "Antwort vorbereiten",
+        "body": "Aus euren früheren Antworten und Unterlagen entsteht ein Entwurf in eurem Ton, mit den Daten, die es braucht."
+      },
+      {
+        "type": "step",
+        "text": "Freigeben",
+        "body": "Eine Person prüft, ändert und sendet. Ohne Zustimmung geht nichts raus."
+      },
+      {
+        "type": "heading",
+        "text": "Was bei Menschen bleibt"
+      },
+      {
+        "type": "paragraph",
+        "text": "Beschwerden, Kulanz, Preise, Rechtliches und alles, was Beziehung braucht. Auch Anfragen, die das System nicht sicher einordnet, gehen an eine Person."
+      },
+      {
+        "type": "heading",
+        "text": "Chatbot oder Agent?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Ein Chatbot beantwortet Fragen direkt. Ein Agent, der Entwürfe vorbereitet und Daten nachschlägt, kann mehr, braucht aber klare Grenzen. Der Unterschied steht im Artikel zu KI-Agent und Chatbot."
+      },
+      {
+        "type": "heading",
+        "text": "Voraussetzungen"
+      },
+      {
+        "type": "paragraph",
+        "text": "Eine Ablage mit euren bisherigen Antworten, eine Liste der häufigsten Anfragearten und die Regel, was nie automatisch beantwortet wird."
+      },
+      {
+        "type": "heading",
+        "text": "Womit anfangen"
+      },
+      {
+        "type": "paragraph",
+        "text": "Mit der Anfrageart, die am häufigsten vorkommt und wenig Sonderfälle hat. Eine einfache Messgröße ist, wie viel am Entwurf vor dem Senden noch geändert wird."
+      },
+      {
+        "type": "link",
+        "text": "Was KI-Automatisierung übernehmen kann",
+        "href": "/leistungen"
+      },
+      {
+        "type": "link",
+        "text": "KI-Potenzialanalyse: den passenden ersten Fall finden",
+        "href": "/leistungen/ki-potenzialanalyse"
+      },
+      {
+        "type": "link",
+        "text": "Weiterlesen: Dürfen KI-Agenten selbst Mails senden?",
+        "href": "/blog/ki-agenten-freigabe-regeln"
+      },
+      {
+        "type": "link",
+        "text": "KI-Agent oder Chatbot?",
+        "href": "/wissen/ki-agent-oder-chatbot"
+      },
+      {
+        "type": "heading",
+        "text": "Häufige Fragen"
+      },
+      {
+        "type": "faq",
+        "text": "Merkt die Kundschaft, dass eine KI mitgeschrieben hat?",
+        "answer": "Der Entwurf wird in eurem Ton vorbereitet und von einer Person geprüft und gesendet. Ob und wie ihr den Einsatz nennt, entscheidet ihr."
+      },
+      {
+        "type": "faq",
+        "text": "Wird automatisch geantwortet?",
+        "answer": "In dem hier beschriebenen Ablauf nicht. Gesendet wird erst nach einer Freigabe."
+      },
+      {
+        "type": "faq",
+        "text": "Welche Systeme lassen sich anbinden?",
+        "answer": "Das hängt von eurem Postfach, Ticket- oder CRM-System ab und wird vorab geklärt."
+      },
+      {
+        "type": "faq",
+        "text": "Wie viele Anfragen müssen es sein, damit es sich lohnt?",
+        "answer": "Eine feste Zahl gibt es nicht. Wichtiger ist, dass ein großer Teil der Anfragen sich wiederholt."
+      }
+    ]
+  },
+  {
+    "slug": "mahnwesen-automatisieren",
+    "title": "Mahnwesen automatisieren: Überfälliges früh sehen, Erinnerung vorbereiten",
+    "seoTitle": "Mahnwesen automatisieren: früh erinnern – Venture Labs",
+    "seoDescription": "Mahnwesen automatisieren: Wie überfällige Rechnungen erkannt und Zahlungserinnerungen vorbereitet werden, während dein Team nur noch bestätigt.",
+    "excerpt": "Wie überfällige Rechnungen erkannt und Erinnerungen vorbereitet werden, wobei dein Team bestätigt, bevor etwas rausgeht.",
+    "topicSlug": "ai-automation",
+    "topic": "AI Automation",
+    "readTime": "5 Min. Lesezeit",
+    "featured": false,
+    "publishedDate": "14. Dezember 2026",
+    "author": "VentureLabs Team",
+    "image": "/uploads/blog/mahnwesen-automatisieren.svg",
+    "imageAlt": "Reduzierte Grafik: Glocke mit Hinweispunkt",
+    "draft": false,
+    "kind": "blog",
+    "plannedUrl": "/de/blog/mahnwesen-automatisieren/",
+    "week": "Runde 2",
+    "keyword": "mahnwesen",
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "Beim automatisierten Mahnwesen erkennt ein System überfällige Rechnungen und bereitet die passende Erinnerung vor. Dein Team bestätigt, bevor sie rausgeht. Stufen und Ton legst du fest."
+      },
+      {
+        "type": "heading",
+        "text": "Wo die Zeit heute bleibt"
+      },
+      {
+        "type": "paragraph",
+        "text": "Überfällige Rechnungen fallen auf, wenn jemand zufällig in die Liste schaut. Dann wird der Zahlungseingang geprüft, der Kontakt gesucht, ein Text formuliert und nachgehalten. Je später das passiert, desto länger bleibt das Geld aus."
+      },
+      {
+        "type": "paragraph",
+        "text": "Wer nur eine Vorlage für eine Zahlungserinnerung sucht, findet sie bei Kammern und Verbänden. Hier geht es um den Ablauf dahinter."
+      },
+      {
+        "type": "heading",
+        "text": "So läuft eine Mahnung danach"
+      },
+      {
+        "type": "step",
+        "text": "Überfälliges erkennen",
+        "body": "Das System gleicht Rechnungen mit Zahlungseingängen ab und meldet, was über dem Zahlungsziel liegt."
+      },
+      {
+        "type": "step",
+        "text": "Fall prüfen",
+        "body": "Es zeigt Kontakt, Verlauf und bisherige Erinnerungen, etwa ob schon eine Teilzahlung eingegangen ist."
+      },
+      {
+        "type": "step",
+        "text": "Erinnerung vorbereiten",
+        "body": "Je nach Stufe entsteht ein Entwurf im vereinbarten Ton: freundliche Erinnerung, erste Mahnung, weitere Schritte."
+      },
+      {
+        "type": "step",
+        "text": "Bestätigen",
+        "body": "Dein Team prüft und bestätigt. Erst danach wird gesendet."
+      },
+      {
+        "type": "step",
+        "text": "Nachhalten",
+        "body": "Das System merkt sich Fristen und meldet sich, wenn nichts passiert."
+      },
+      {
+        "type": "heading",
+        "text": "Was bei Menschen bleibt"
+      },
+      {
+        "type": "paragraph",
+        "text": "Der Umgang mit Stammkundschaft, Zahlungsplänen, Streitfällen und der Schritt zum Inkasso. Eine freundliche Erinnerung an eine langjährige Kundin ist etwas anderes als die dritte Mahnung an einen Neukunden."
+      },
+      {
+        "type": "heading",
+        "text": "Was rechtlich zu klären ist"
+      },
+      {
+        "type": "paragraph",
+        "text": "Zahlungsverzug, Fristen und Mahngebühren folgen rechtlichen Regeln. Die Stufen und Fristen sollten mit Steuerberatung oder Rechtsberatung abgestimmt sein, bevor sie ins System kommen."
+      },
+      {
+        "type": "heading",
+        "text": "Voraussetzungen"
+      },
+      {
+        "type": "paragraph",
+        "text": "Eine Rechnungsliste mit Zahlungszielen und eine Quelle für Zahlungseingänge, etwa Buchhaltung oder Bankanbindung. Ohne verlässliche Zahlungsdaten drohen falsche Mahnungen."
+      },
+      {
+        "type": "heading",
+        "text": "Womit anfangen"
+      },
+      {
+        "type": "paragraph",
+        "text": "Mit der ersten Stufe, der freundlichen Erinnerung. Sie ist am risikoärmsten, und der Nutzen zeigt sich schnell."
+      },
+      {
+        "type": "link",
+        "text": "Was KI-Automatisierung übernehmen kann",
+        "href": "/leistungen"
+      },
+      {
+        "type": "link",
+        "text": "KI-Potenzialanalyse: den passenden ersten Fall finden",
+        "href": "/leistungen/ki-potenzialanalyse"
+      },
+      {
+        "type": "link",
+        "text": "Weiterlesen: Eingangsrechnungen prüfen",
+        "href": "/blog/eingangsrechnungen-pruefen-bestellung-abgleich"
+      },
+      {
+        "type": "heading",
+        "text": "Häufige Fragen"
+      },
+      {
+        "type": "faq",
+        "text": "Werden Mahnungen automatisch verschickt?",
+        "answer": "In dem hier beschriebenen Ablauf nicht. Dein Team bestätigt jede Erinnerung."
+      },
+      {
+        "type": "faq",
+        "text": "Was, wenn eine Zahlung noch nicht verbucht ist?",
+        "answer": "Dann würde eine falsche Mahnung verschickt. Deshalb wird gegen aktuelle Zahlungsdaten geprüft und im Zweifel eine Person gefragt."
+      },
+      {
+        "type": "faq",
+        "text": "Lässt sich der Ton anpassen?",
+        "answer": "Ja, Stufen und Ton legst du fest, auch pro Kundengruppe."
+      },
+      {
+        "type": "faq",
+        "text": "Ersetzt das unsere Buchhaltungssoftware?",
+        "answer": "Nein. Das System arbeitet mit den Daten, die dort liegen."
+      }
+    ]
+  },
+  {
+    "slug": "gemeinsames-postfach-sortieren",
+    "title": "Gemeinsames Postfach sortieren: Jede Mail beim richtigen Team",
+    "seoTitle": "E-Mail-Management: Postfach im Team sortieren – Venture Labs",
+    "seoDescription": "E-Mail-Management im Team: Wie ein gemeinsames Postfach per KI sortiert wird, jede Mail beim richtigen Team landet und Dringendes zuerst sichtbar ist.",
+    "excerpt": "Wie Mails erkannt, dem richtigen Team zugeordnet und nach Dringlichkeit markiert werden, damit im gemeinsamen Postfach nicht mehr jeder alles liest.",
+    "topicSlug": "ai-automation",
+    "topic": "AI Automation",
+    "readTime": "5 Min. Lesezeit",
+    "featured": false,
+    "publishedDate": "14. Dezember 2026",
+    "author": "VentureLabs Team",
+    "image": "/uploads/blog/gemeinsames-postfach-sortieren.svg",
+    "imageAlt": "Reduzierte Grafik: ein Briefumschlag, der auf drei Ablagen verteilt wird",
+    "draft": false,
+    "kind": "blog",
+    "plannedUrl": "/de/blog/gemeinsames-postfach-sortieren/",
+    "week": "Runde 2",
+    "keyword": "e-mail management",
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "Im gemeinsamen Postfach weiß oft keiner, wer sich um welche Mail kümmert. Beim E-Mail-Management mit KI wird jede Mail erkannt, einem Team oder einer Person zugeordnet und nach Dringlichkeit markiert. Weitergeleitet wird nach euren Zuständigkeiten."
+      },
+      {
+        "type": "heading",
+        "text": "Wo die Zeit heute bleibt"
+      },
+      {
+        "type": "paragraph",
+        "text": "Jede neue Mail wird von mehreren Leuten gelesen, die dann entscheiden, ob sie zuständig sind. Manches bleibt liegen, weil jeder denkt, jemand anders kümmert sich. Anderes wird doppelt beantwortet."
+      },
+      {
+        "type": "heading",
+        "text": "So läuft eine Mail danach"
+      },
+      {
+        "type": "step",
+        "text": "Mail lesen",
+        "body": "Das System erkennt Thema, Absender und Dringlichkeit."
+      },
+      {
+        "type": "step",
+        "text": "Zuordnen",
+        "body": "Die Mail geht an das zuständige Team oder die zuständige Person, nach der Zuständigkeitsliste, die ihr festlegt."
+      },
+      {
+        "type": "step",
+        "text": "Markieren",
+        "body": "Dringendes wird sichtbar, Werbung und Automatisches sortiert sich aus."
+      },
+      {
+        "type": "step",
+        "text": "Übernehmen",
+        "body": "Wer die Mail übernimmt, wird im Postfach sichtbar, damit sie nicht doppelt bearbeitet wird."
+      },
+      {
+        "type": "heading",
+        "text": "Was bei Menschen bleibt"
+      },
+      {
+        "type": "paragraph",
+        "text": "Die Antwort und die Entscheidung. Das System sortiert, es löscht nichts und beantwortet nichts ohne Freigabe. Mails, die es nicht einordnen kann, gehen an eine feste Ansprechperson."
+      },
+      {
+        "type": "heading",
+        "text": "Was vorab zu klären ist"
+      },
+      {
+        "type": "paragraph",
+        "text": "Wer darf welche Mails lesen? Eine Zuordnung nach Thema ist auch eine Zugriffsfrage, etwa bei Personalthemen oder Verträgen. Das wird über Rechte geregelt, nicht über Vertrauen."
+      },
+      {
+        "type": "heading",
+        "text": "Voraussetzungen"
+      },
+      {
+        "type": "paragraph",
+        "text": "Eine Liste der Zuständigkeiten, die sich aufschreiben lässt, und ein Postfach, an das sich das System anbinden lässt."
+      },
+      {
+        "type": "heading",
+        "text": "Womit anfangen"
+      },
+      {
+        "type": "paragraph",
+        "text": "Mit einem gemeinsamen Postfach, etwa info@ oder dem Eingang für Bestellungen. Eine Messgröße ist, wie oft Mails noch umgeleitet werden müssen."
+      },
+      {
+        "type": "link",
+        "text": "Was KI-Automatisierung übernehmen kann",
+        "href": "/leistungen"
+      },
+      {
+        "type": "link",
+        "text": "KI-Potenzialanalyse: den passenden ersten Fall finden",
+        "href": "/leistungen/ki-potenzialanalyse"
+      },
+      {
+        "type": "link",
+        "text": "Weiterlesen: KI im Kundenservice",
+        "href": "/blog/ki-im-kundenservice-mittelstand"
+      },
+      {
+        "type": "link",
+        "text": "Weiterlesen: Dürfen KI-Agenten selbst Mails senden?",
+        "href": "/blog/ki-agenten-freigabe-regeln"
+      },
+      {
+        "type": "heading",
+        "text": "Häufige Fragen"
+      },
+      {
+        "type": "faq",
+        "text": "Funktioniert das mit Outlook und Gmail?",
+        "answer": "Das hängt von der Anbindung ab und wird vorab geklärt. Gängige Postfächer lassen sich in der Regel anbinden."
+      },
+      {
+        "type": "faq",
+        "text": "Löscht das System Mails?",
+        "answer": "Nein. Es sortiert und markiert. Löschen bleibt bei Menschen."
+      },
+      {
+        "type": "faq",
+        "text": "Was, wenn eine Mail falsch zugeordnet wird?",
+        "answer": "Sie lässt sich umleiten, und die Korrektur fließt in die Regeln ein."
+      },
+      {
+        "type": "faq",
+        "text": "Sehen alle alles?",
+        "answer": "Nur, was eure Rechte erlauben. Zugriff legt ihr pro Team, Thema oder Rolle fest."
+      }
+    ]
+  },
+  {
+    "slug": "terminvereinbarung-per-mail-automatisieren",
+    "title": "Terminvereinbarung automatisieren: Vom Wunsch in der Mail zum Kalendereintrag",
+    "seoTitle": "Terminvereinbarung per Mail automatisieren – Venture Labs",
+    "seoDescription": "Terminvereinbarung automatisieren: Wie ein System Terminwünsche aus Mails liest, freie Zeiten vorschlägt und den Termin nach Bestätigung im Kalender einträgt.",
+    "excerpt": "Wie Terminwünsche aus Mails gelesen, freie Zeiten vorgeschlagen und bestätigte Termine eingetragen werden, ohne dass jemand von Hand abtippt.",
+    "topicSlug": "ai-automation",
+    "topic": "AI Automation",
+    "readTime": "5 Min. Lesezeit",
+    "featured": false,
+    "publishedDate": "14. Dezember 2026",
+    "author": "VentureLabs Team",
+    "image": "/uploads/blog/terminvereinbarung-per-mail-automatisieren.svg",
+    "imageAlt": "Reduzierte Grafik: Tagesraster mit einem freien, markierten Zeitfenster",
+    "draft": false,
+    "kind": "blog",
+    "plannedUrl": "/de/blog/terminvereinbarung-per-mail-automatisieren/",
+    "week": "Runde 2",
+    "keyword": "terminvereinbarung automatisieren",
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "Terminwünsche kommen oft als Mail: „Haben Sie nächste Woche Zeit?“ Bei der automatisierten Terminvereinbarung liest ein System den Wunsch, schlägt freie Zeiten vor und trägt den Termin nach Bestätigung in den Kalender ein. Wer sich verpflichtet, bleibt eine Entscheidung eurer Leute."
+      },
+      {
+        "type": "heading",
+        "text": "Wo die Zeit heute bleibt"
+      },
+      {
+        "type": "paragraph",
+        "text": "Der Wunsch steht in einer Mail, der Kalender in einem anderen Programm. Jemand schaut nach, schreibt zurück, wartet auf die Antwort, schlägt einen neuen Termin vor und tippt das Ergebnis schließlich in den Kalender. Drei, vier Mails für einen Termin sind normal."
+      },
+      {
+        "type": "heading",
+        "text": "So läuft ein Termin danach"
+      },
+      {
+        "type": "step",
+        "text": "Wunsch lesen",
+        "body": "Das System erkennt, dass die Mail einen Termin will, und was gewünscht ist: Anlass, Dauer, Zeitraum."
+      },
+      {
+        "type": "step",
+        "text": "Freie Zeiten finden",
+        "body": "Es prüft den Kalender der zuständigen Person und eure Regeln, etwa Pufferzeiten und Wegstrecken."
+      },
+      {
+        "type": "step",
+        "text": "Vorschlag senden",
+        "body": "Zwei oder drei passende Zeiten gehen als Entwurf zurück. Gesendet wird nach Freigabe oder bei klaren Fällen nach euren Regeln."
+      },
+      {
+        "type": "step",
+        "text": "Eintragen",
+        "body": "Bestätigt die Gegenseite, steht der Termin im Kalender, mit den wichtigen Angaben aus der Mail."
+      },
+      {
+        "type": "heading",
+        "text": "Was bei Menschen bleibt"
+      },
+      {
+        "type": "paragraph",
+        "text": "Sonderwünsche, Terminverschiebungen bei wichtigen Kontakten und die Frage, wem man welchen Termin überhaupt anbietet. Auch Zusagen, die Vorbereitung brauchen, gehören dazu."
+      },
+      {
+        "type": "heading",
+        "text": "Voraussetzungen"
+      },
+      {
+        "type": "paragraph",
+        "text": "Ein gepflegter Kalender, in dem Termine tatsächlich stehen, und Regeln für Dauer, Puffer und Zeiten, zu denen Termine möglich sind. Wer heute nach Gefühl plant, muss das vorher festlegen."
+      },
+      {
+        "type": "heading",
+        "text": "Womit anfangen"
+      },
+      {
+        "type": "paragraph",
+        "text": "Mit einer Terminart, die oft vorkommt, etwa Erstgespräche oder Besichtigungen. Eine Messgröße ist, wie viele Hin-und-her-Mails ein Termin braucht."
+      },
+      {
+        "type": "link",
+        "text": "Was KI-Automatisierung übernehmen kann",
+        "href": "/leistungen"
+      },
+      {
+        "type": "link",
+        "text": "KI-Potenzialanalyse: den passenden ersten Fall finden",
+        "href": "/leistungen/ki-potenzialanalyse"
+      },
+      {
+        "type": "link",
+        "text": "Weiterlesen: Gemeinsames Postfach sortieren",
+        "href": "/blog/gemeinsames-postfach-sortieren"
+      },
+      {
+        "type": "heading",
+        "text": "Häufige Fragen"
+      },
+      {
+        "type": "faq",
+        "text": "Brauche ich dafür ein Buchungstool?",
+        "answer": "Nicht unbedingt. Das System arbeitet mit den Mails, die ohnehin ankommen, und eurem Kalender. Ein Buchungslink bleibt eine Alternative."
+      },
+      {
+        "type": "faq",
+        "text": "Welche Kalender lassen sich anbinden?",
+        "answer": "Das hängt von eurem System ab und wird vorab geklärt."
+      },
+      {
+        "type": "faq",
+        "text": "Werden Termine automatisch zugesagt?",
+        "answer": "Nur in Fällen, die ihr dafür festlegt. Im Zweifel geht der Vorschlag an eine Person."
+      },
+      {
+        "type": "faq",
+        "text": "Was passiert bei Doppelbuchungen?",
+        "answer": "Das System prüft den Kalender vor jedem Vorschlag. Bleibt ein Konflikt, meldet es ihn."
+      }
+    ]
+  },
+  {
+    "slug": "digitales-onboarding-neue-mitarbeitende",
+    "title": "Digitales Onboarding: Neue im Team finden Antworten, ohne lange zu suchen",
+    "seoTitle": "Digitales Onboarding: Checkliste für Neue – Venture Labs",
+    "seoDescription": "Digitales Onboarding im Mittelstand: Wie eine geführte Einarbeitung mit Checkliste und Assistent Fragen aus eurem Wissen beantwortet, mit Rechten je Rolle.",
+    "excerpt": "Wie eine geführte Einarbeitung mit Checkliste und einem Assistenten aussieht, der Fragen aus eurem Wissen beantwortet und nur zeigt, was die Rolle sehen darf.",
+    "topicSlug": "ai-automation",
+    "topic": "AI Automation",
+    "readTime": "6 Min. Lesezeit",
+    "featured": false,
+    "publishedDate": "14. Dezember 2026",
+    "author": "VentureLabs Team",
+    "image": "/uploads/blog/digitales-onboarding-neue-mitarbeitende.svg",
+    "imageAlt": "Reduzierte Grafik: Treppe mit Figur und Haken am Ziel",
+    "draft": false,
+    "kind": "blog",
+    "plannedUrl": "/de/blog/digitales-onboarding-neue-mitarbeitende/",
+    "week": "Runde 2",
+    "keyword": "digitales onboarding",
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "Neue Kolleginnen und Kollegen suchen in Ordnern und fragen immer dasselbe. Digitales Onboarding verbindet eine Checkliste für die ersten Wochen mit einem Assistenten, der Fragen aus eurem Wissen beantwortet. Zugriff bekommt jede Person nur auf das, was ihre Rolle sehen darf."
+      },
+      {
+        "type": "heading",
+        "text": "Wo die Zeit heute bleibt"
+      },
+      {
+        "type": "paragraph",
+        "text": "Bei den Alteingesessenen: Wo liegt das Formular, wer ist für Reisekosten zuständig, wie läuft der Urlaub? Dieselben Fragen werden jedem Neuen neu beantwortet, und die Einarbeitung hängt davon ab, wer gerade Zeit hat."
+      },
+      {
+        "type": "heading",
+        "text": "So läuft die Einarbeitung danach"
+      },
+      {
+        "type": "step",
+        "text": "Vorbereiten",
+        "body": "Vor dem ersten Tag entsteht eine Checkliste für die Rolle: Zugänge, Termine, Unterlagen, Ansprechpersonen."
+      },
+      {
+        "type": "step",
+        "text": "Führen",
+        "body": "Am ersten Tag und danach bekommt die neue Person, was als Nächstes dran ist, mit Erinnerung an Offenes."
+      },
+      {
+        "type": "step",
+        "text": "Fragen beantworten",
+        "body": "Ein Assistent beantwortet Fragen aus euren Unterlagen, mit Hinweis, woher die Antwort stammt."
+      },
+      {
+        "type": "step",
+        "text": "Nachhalten",
+        "body": "Die Personalverantwortlichen sehen, was erledigt ist und wo es hängt."
+      },
+      {
+        "type": "heading",
+        "text": "Was bei Menschen bleibt"
+      },
+      {
+        "type": "paragraph",
+        "text": "Das Kennenlernen, das Gespräch über Erwartungen und alles, was Beziehung braucht. Die Checkliste nimmt Verwaltung ab, den ersten Tag im Team nimmt sie nicht ab."
+      },
+      {
+        "type": "heading",
+        "text": "Zugriff nach Rolle"
+      },
+      {
+        "type": "paragraph",
+        "text": "Nicht jede neue Person darf alles lesen. Der Assistent zeigt nur, was zur Rolle gehört, etwa Vertriebsunterlagen für den Vertrieb. Das wird als Rechte eingerichtet, nicht dem Assistenten per Anweisung überlassen."
+      },
+      {
+        "type": "paragraph",
+        "text": "Warum das den Unterschied macht, erklärt der Beitrag zu Rechten statt Text."
+      },
+      {
+        "type": "heading",
+        "text": "Voraussetzungen"
+      },
+      {
+        "type": "paragraph",
+        "text": "Unterlagen, die einigermaßen aktuell sind, und eine Person, die die Checkliste pflegt. Ein Assistent kann nur so gut antworten, wie die Quellen sind."
+      },
+      {
+        "type": "heading",
+        "text": "Womit anfangen"
+      },
+      {
+        "type": "paragraph",
+        "text": "Mit einer Rolle, für die ihr häufig einstellt. Eine Messgröße: wie viele Fragen noch an Kolleginnen und Kollegen gehen statt an den Assistenten."
+      },
+      {
+        "type": "link",
+        "text": "Was KI-Automatisierung übernehmen kann",
+        "href": "/leistungen"
+      },
+      {
+        "type": "link",
+        "text": "KI-Potenzialanalyse: den passenden ersten Fall finden",
+        "href": "/leistungen/ki-potenzialanalyse"
+      },
+      {
+        "type": "link",
+        "text": "Weiterlesen: Wissensdatenbank aufbauen",
+        "href": "/blog/wissensdatenbank-aufbauen"
+      },
+      {
+        "type": "link",
+        "text": "Rechte statt Text",
+        "href": "/wissen/rechte-statt-text"
+      },
+      {
+        "type": "heading",
+        "text": "Häufige Fragen"
+      },
+      {
+        "type": "faq",
+        "text": "Wo kommen die Antworten her?",
+        "answer": "Aus euren eigenen Unterlagen. Jede Antwort nennt, woher sie stammt, damit sie sich prüfen lässt."
+      },
+      {
+        "type": "faq",
+        "text": "Was, wenn eine Antwort falsch ist?",
+        "answer": "Dann wird die Quelle korrigiert, nicht nur die Antwort. Unsichere Fragen verweist der Assistent an eine Person."
+      },
+      {
+        "type": "faq",
+        "text": "Ersetzt das die Personalabteilung?",
+        "answer": "Nein. Es nimmt wiederkehrende Fragen und Verwaltung ab."
+      },
+      {
+        "type": "faq",
+        "text": "Brauchen wir dafür ein Lernportal?",
+        "answer": "Nicht unbedingt. Checkliste und Assistent können in dem Kanal laufen, den das Team nutzt."
+      }
+    ]
+  },
+  {
+    "slug": "wissensdatenbank-aufbauen",
+    "title": "Wissensdatenbank aufbauen: Euer Wissen per Frage durchsuchbar machen",
+    "seoTitle": "Wissensdatenbank aufbauen: Antwort mit Quelle – Venture Labs",
+    "seoDescription": "Wissensdatenbank aufbauen: Wie Wissen aus Ordnern, Mails und Köpfen per Frage durchsuchbar wird, mit Quellenangabe und Rechten, wer was lesen darf.",
+    "excerpt": "Wie Wissen aus Ordnern, Mails und Köpfen durchsuchbar wird, Antworten eine Quelle nennen und Rechte bestimmen, wer was lesen darf.",
+    "topicSlug": "ai-automation",
+    "topic": "AI Automation",
+    "readTime": "6 Min. Lesezeit",
+    "featured": false,
+    "publishedDate": "14. Dezember 2026",
+    "author": "VentureLabs Team",
+    "image": "/uploads/blog/wissensdatenbank-aufbauen.svg",
+    "imageAlt": "Reduzierte Grafik: Netz aus verbundenen Wissenspunkten",
+    "draft": false,
+    "kind": "blog",
+    "plannedUrl": "/de/blog/wissensdatenbank-aufbauen/",
+    "week": "Runde 2",
+    "keyword": "wissensdatenbank",
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "In vielen Firmen liegt das Wissen in Ordnern, Mails und Köpfen. Eine Wissensdatenbank mit KI macht es per Frage durchsuchbar: Die Antwort kommt aus euren Unterlagen und nennt die Quelle. Wer was lesen darf, legt ihr über Rechte fest."
+      },
+      {
+        "type": "heading",
+        "text": "Wo die Zeit heute bleibt"
+      },
+      {
+        "type": "paragraph",
+        "text": "Beim Suchen und beim Nachfragen. Wer etwas wissen will, durchsucht Ordner, fragt im Chat und wartet auf die Kollegin, die es weiß. Geht sie in Rente oder wechselt die Stelle, geht ein Teil des Wissens mit."
+      },
+      {
+        "type": "heading",
+        "text": "Wie eine Wissensdatenbank entsteht"
+      },
+      {
+        "type": "step",
+        "text": "Quellen sammeln",
+        "body": "Ihr legt fest, welche Ordner, Postfächer oder Systeme einbezogen werden und welche nicht."
+      },
+      {
+        "type": "step",
+        "text": "Aufbereiten",
+        "body": "Die Unterlagen werden gelesen und so abgelegt, dass sich Fragen darauf beziehen lassen."
+      },
+      {
+        "type": "step",
+        "text": "Rechte einrichten",
+        "body": "Wer welche Quellen lesen darf, wird vorab festgelegt."
+      },
+      {
+        "type": "step",
+        "text": "Testen",
+        "body": "Fragen aus dem Alltag werden gestellt und die Antworten mit den Unterlagen verglichen."
+      },
+      {
+        "type": "step",
+        "text": "Pflegen",
+        "body": "Neue Unterlagen kommen hinzu, veraltete werden markiert oder entfernt."
+      },
+      {
+        "type": "heading",
+        "text": "Antwort mit Quelle"
+      },
+      {
+        "type": "paragraph",
+        "text": "Eine Antwort ohne Quelle lässt sich nicht prüfen. Deshalb nennt das System, aus welcher Unterlage sie stammt, und sagt, wenn es keine Antwort findet. Das Verfahren dahinter heißt Retrieval-Augmented Generation und ist im Glossar erklärt."
+      },
+      {
+        "type": "heading",
+        "text": "Was bei Menschen bleibt"
+      },
+      {
+        "type": "paragraph",
+        "text": "Die Verantwortung für die Inhalte. Das System findet und fasst zusammen, es prüft nicht, ob eine alte Anleitung noch stimmt. Wer eine Unterlage pflegt, ist festzulegen."
+      },
+      {
+        "type": "heading",
+        "text": "Voraussetzungen"
+      },
+      {
+        "type": "paragraph",
+        "text": "Unterlagen in lesbarer Form und jemand, der entscheidet, was dazugehört. Ein Chaos in den Ordnern wird nicht von allein zu einer guten Wissensdatenbank."
+      },
+      {
+        "type": "heading",
+        "text": "Womit anfangen"
+      },
+      {
+        "type": "paragraph",
+        "text": "Mit einem Bereich, in dem viel gefragt wird, etwa Betriebsanleitungen oder interne Abläufe. Eine Messgröße: wie viele Fragen ohne Rückfrage beantwortet werden."
+      },
+      {
+        "type": "link",
+        "text": "Was KI-Automatisierung übernehmen kann",
+        "href": "/leistungen"
+      },
+      {
+        "type": "link",
+        "text": "KI-Potenzialanalyse: den passenden ersten Fall finden",
+        "href": "/leistungen/ki-potenzialanalyse"
+      },
+      {
+        "type": "link",
+        "text": "Weiterlesen: Quellen und RAG erklärt",
+        "href": "/wissen/ki-quellen-rag"
+      },
+      {
+        "type": "link",
+        "text": "Weiterlesen: KI-Assistent für die Betriebsanleitung mit Quellenangabe",
+        "href": "/blog/ki-assistent-betriebsanleitung-quellenangabe"
+      },
+      {
+        "type": "heading",
+        "text": "Häufige Fragen"
+      },
+      {
+        "type": "faq",
+        "text": "Muss das gesamte Wissen erst aufgeschrieben werden?",
+        "answer": "Nein. Es beginnt mit dem, was ohnehin als Dokument, Mail oder Handbuch existiert. Lücken zeigen sich später und lassen sich gezielt füllen."
+      },
+      {
+        "type": "faq",
+        "text": "Bleiben unsere Daten bei uns?",
+        "answer": "Wo die Daten verarbeitet werden und wer Zugriff hat, wird vorab festgelegt."
+      },
+      {
+        "type": "faq",
+        "text": "Was, wenn Unterlagen sich widersprechen?",
+        "answer": "Das System kann beide zeigen. Welche gilt, entscheidet eine Person, und die andere wird korrigiert."
+      },
+      {
+        "type": "faq",
+        "text": "Wer darf was fragen?",
+        "answer": "Das legt ihr über Rechte fest, zum Beispiel pro Rolle oder Team."
+      }
+    ]
+  },
+  {
+    "slug": "lead-qualifizierung-automatisieren",
+    "title": "Lead-Qualifizierung automatisieren: Die passenden Kontakte zuerst anrufen",
+    "seoTitle": "Lead-Qualifizierung mit KI automatisieren – Venture Labs",
+    "seoDescription": "Lead-Qualifizierung automatisieren: Wie Kontakte vorsortiert und zusammengefasst werden, damit dein Team zuerst die passenden anruft. Kriterien legst du fest.",
+    "excerpt": "Wie neue Kontakte aus verschiedenen Quellen vorsortiert und kurz zusammengefasst werden, damit klar ist, wen man zuerst anruft.",
+    "topicSlug": "ai-automation",
+    "topic": "AI Automation",
+    "readTime": "5 Min. Lesezeit",
+    "featured": false,
+    "publishedDate": "14. Dezember 2026",
+    "author": "VentureLabs Team",
+    "image": "/uploads/blog/lead-qualifizierung-automatisieren.svg",
+    "imageAlt": "Reduzierte Grafik: Trichter, der Punkte filtert",
+    "draft": false,
+    "kind": "blog",
+    "plannedUrl": "/de/blog/lead-qualifizierung-automatisieren/",
+    "week": "Runde 2",
+    "keyword": "lead qualifizierung",
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "Neue Kontakte kommen von überall: Formular, Mail, Messe, Telefon. Bei der Lead-Qualifizierung werden sie vorsortiert und kurz zusammengefasst, damit klar ist, wer zuerst angerufen wird. Die Kriterien bestimmst du, das Gespräch führt dein Team."
+      },
+      {
+        "type": "heading",
+        "text": "Wo die Zeit heute bleibt"
+      },
+      {
+        "type": "paragraph",
+        "text": "Beim Sichten. Jemand schaut jeden Kontakt an, sucht die Firma im Netz, prüft, ob sie schon im CRM steht, und entscheidet nach Gefühl. Gute Kontakte warten, während ungeeignete Zeit kosten."
+      },
+      {
+        "type": "heading",
+        "text": "So läuft ein Kontakt danach"
+      },
+      {
+        "type": "step",
+        "text": "Zusammenführen",
+        "body": "Kontakte aus Formular, Mail und anderen Quellen kommen an einer Stelle an. Doppelte werden erkannt."
+      },
+      {
+        "type": "step",
+        "text": "Anreichern",
+        "body": "Das System ergänzt öffentlich verfügbare Angaben zur Firma, soweit ihr das wollt, und fasst kurz zusammen, worum es geht."
+      },
+      {
+        "type": "step",
+        "text": "Bewerten",
+        "body": "Nach euren Kriterien, etwa Branche, Größe, Anliegen, Region, entsteht eine Einordnung mit Begründung."
+      },
+      {
+        "type": "step",
+        "text": "Vorlegen",
+        "body": "Dein Team sieht die passenden zuerst, mit Zusammenfassung und Vorschlag für den nächsten Schritt."
+      },
+      {
+        "type": "heading",
+        "text": "Was bei Menschen bleibt"
+      },
+      {
+        "type": "paragraph",
+        "text": "Das Gespräch und die Entscheidung, wen man ernsthaft verfolgt. Eine Einordnung ist ein Hinweis. Wer unpassend aussieht, wird nicht gelöscht, sondern landet sichtbar in einer anderen Liste."
+      },
+      {
+        "type": "heading",
+        "text": "Was vorab zu klären ist"
+      },
+      {
+        "type": "paragraph",
+        "text": "Kontaktdaten sind personenbezogene Daten. Welche Quellen genutzt werden, was gespeichert wird und wie darüber informiert wird, klärt ihr mit dem Datenschutz, bevor das System Daten anreichert."
+      },
+      {
+        "type": "heading",
+        "text": "Voraussetzungen"
+      },
+      {
+        "type": "paragraph",
+        "text": "Kriterien, die sich aufschreiben lassen. Wer nicht sagen kann, was einen guten Kontakt ausmacht, kann es auch dem System nicht beibringen. Hilfreich sind Beispiele aus früheren Aufträgen."
+      },
+      {
+        "type": "heading",
+        "text": "Womit anfangen"
+      },
+      {
+        "type": "paragraph",
+        "text": "Mit einer Quelle, etwa dem Kontaktformular. Eine Messgröße: wie schnell ein passender Kontakt zum ersten Gespräch kommt."
+      },
+      {
+        "type": "link",
+        "text": "Was KI-Automatisierung übernehmen kann",
+        "href": "/leistungen"
+      },
+      {
+        "type": "link",
+        "text": "KI-Potenzialanalyse: den passenden ersten Fall finden",
+        "href": "/leistungen/ki-potenzialanalyse"
+      },
+      {
+        "type": "link",
+        "text": "Weiterlesen: Angebotserstellung automatisieren",
+        "href": "/blog/angebotserstellung-automatisieren"
+      },
+      {
+        "type": "link",
+        "text": "Weiterlesen: Termine aus Mails",
+        "href": "/blog/terminvereinbarung-per-mail-automatisieren"
+      },
+      {
+        "type": "heading",
+        "text": "Häufige Fragen"
+      },
+      {
+        "type": "faq",
+        "text": "Entscheidet das System, wen wir anrufen?",
+        "answer": "Es schlägt eine Reihenfolge vor und begründet sie. Dein Team entscheidet."
+      },
+      {
+        "type": "faq",
+        "text": "Welche Kriterien sind sinnvoll?",
+        "answer": "Die, die bei euch tatsächlich gute Aufträge von schlechten unterscheiden. Sie werden gemeinsam aus früheren Fällen abgeleitet und lassen sich später ändern."
+      },
+      {
+        "type": "faq",
+        "text": "Können wir ein vorhandenes CRM weiter nutzen?",
+        "answer": "Ja, sofern es sich anbinden lässt. Die Einordnung kann dort erscheinen, wo euer Team ohnehin arbeitet."
+      },
+      {
+        "type": "faq",
+        "text": "Ist die Bewertung fair?",
+        "answer": "Sie ist nur so gut wie die Kriterien. Deshalb sind sie sichtbar, und jede Einordnung nennt ihre Gründe."
+      }
+    ]
+  },
+  {
+    "slug": "warum-ki-projekte-im-mittelstand-scheitern",
+    "title": "Warum KI-Projekte im Mittelstand scheitern und wie ein Check das verhindert",
+    "seoTitle": "Warum KI-Projekte im Mittelstand scheitern – Venture Labs",
+    "seoDescription": "Die meisten KI-Projekte scheitern nicht an der Technik, sondern an Auswahl, Daten und Übergabe. Fünf Gründe und wie ein Check das vorher sichtbar macht.",
+    "excerpt": "Die meisten KI-Projekte scheitern nicht an der Technik, sondern an Auswahl, Daten und Übergabe. Fünf Gründe und wie ein Check das vorher sichtbar macht.",
+    "topicSlug": "ai-automation",
+    "topic": "AI Automation",
+    "readTime": "6 Min. Lesezeit",
+    "featured": false,
+    "publishedDate": "16. November 2026",
+    "author": "VentureLabs Team",
+    "image": "/uploads/blog/warum-ki-projekte-im-mittelstand-scheitern.svg",
+    "imageAlt": "Reduzierte Grafik: ansteigende Linie mit Bruch",
+    "draft": false,
+    "kind": "",
+    "plannedUrl": "",
+    "week": "",
+    "keyword": "",
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "Ein KI-Projekt im Mittelstand beginnt meistens mit Begeisterung und endet leise: Der Prototyp lief in der Demo, im Alltag nutzt ihn niemand, und irgendwann fragt keiner mehr danach. Das liegt selten an der Technik. In unserer Arbeit sehen wir immer wieder dieselben fünf Gründe."
+      },
+      {
+        "type": "heading",
+        "text": "1. Es wurde mit dem Werkzeug angefangen, nicht mit dem Problem"
+      },
+      {
+        "type": "paragraph",
+        "text": "«Wir brauchen etwas mit KI» ist ein Auftrag, aber kein Anwendungsfall. Wer mit dem Werkzeug startet, sucht danach ein Problem, das dazu passt. Besser ist die umgekehrte Reihenfolge: erst aufschreiben, welcher Arbeitsschritt heute Zeit frisst oder Fehler macht, und dann prüfen, ob KI dafür das richtige Mittel ist. Manchmal ist es das nicht, und auch das ist ein gutes Ergebnis."
+      },
+      {
+        "type": "heading",
+        "text": "2. Der erste Anwendungsfall war zu groß"
+      },
+      {
+        "type": "paragraph",
+        "text": "Ein Projekt, das gleich den ganzen Vertrieb oder die ganze Verwaltung verändern soll, braucht Monate, bevor jemand etwas sieht. Bleibt der sichtbare Nutzen aus, kippt die Stimmung. Ein gut abgegrenzter Prozess mit klaren Ein- und Ausgaben und überschaubarem Risiko liefert dagegen in Wochen ein Ergebnis und das Vertrauen für den nächsten Schritt."
+      },
+      {
+        "type": "heading",
+        "text": "3. Die Datenbasis wurde nicht geprüft"
+      },
+      {
+        "type": "paragraph",
+        "text": "Ein Agent, der aus verstreuten, veralteten oder gar nicht digitalen Unterlagen antworten soll, kann nur so gut sein wie diese Unterlagen. Wer das erst im Projekt merkt, hat Budget für etwas ausgegeben, das auf wackligem Grund steht. Deshalb gehört die Frage «Wo liegen die Daten, und in welchem Zustand?» an den Anfang."
+      },
+      {
+        "type": "heading",
+        "text": "4. Niemand hat die Verantwortung für den Betrieb"
+      },
+      {
+        "type": "paragraph",
+        "text": "Wir hatten ein gutes Konzept. Umgesetzt hat es dann niemand: Diesen Satz hören wir oft. Ein System, das lebt, muss gepflegt werden: Fehler erkennen, Regeln anpassen, Nutzung sichtbar machen. Wenn nicht klar ist, wer das tut, veraltet die Lösung still."
+      },
+      {
+        "type": "heading",
+        "text": "5. Das Team wurde nicht mitgenommen"
+      },
+      {
+        "type": "paragraph",
+        "text": "Eine Lösung, die im Alltag nicht benutzt wird, ist wertlos, egal wie gut sie gebaut ist. Wer den Ablauf kennt, den die Lösung verändert, sollte von Anfang an mitreden. Das kostet am Anfang etwas Zeit und spart am Ende die Einführung gegen Widerstand."
+      },
+      {
+        "type": "heading",
+        "text": "Was ein Check vorher sichtbar macht"
+      },
+      {
+        "type": "paragraph",
+        "text": "Genau an diesen fünf Stellen setzt der AI Pulse Check an. In 1 bis 2 Tagen schauen wir uns an, wie im Betrieb tatsächlich gearbeitet wird: Prozesse, Daten, Tools und Team. Am Ende steht keine Präsentation, sondern eine sortierte Liste mit den Anwendungsfällen, die sich zuerst lohnen, und eine ehrliche Empfehlung: umsetzen, warten oder lassen."
+      },
+      {
+        "type": "paragraph",
+        "text": "So wird aus «Wir sollten mal was mit KI machen» eine Entscheidung, die sich begründen lässt, bevor Geld fließt."
+      },
+      {
+        "type": "link",
+        "text": "Mehr zur KI-Potenzialanalyse und zum Readiness-Check",
+        "href": "/leistungen/ki-potenzialanalyse"
+      }
+    ]
+  },
+  {
+    "slug": "warum-mvps-floppen",
+    "title": "Warum die meisten MVPs floppen – und wie du es besser machst",
+    "seoTitle": "Warum MVPs floppen – wie du es besser machst – Venture Labs",
+    "seoDescription": "Ein MVP ist kein halbfertiges Produkt – es ist ein Test. Wir zeigen, welche Fehler Teams am häufigsten machen und wie du mit weniger Aufwand mehr lernst.",
+    "excerpt": "Ein MVP ist kein halbfertiges Produkt – es ist ein Test. Wir zeigen, welche Fehler Teams am häufigsten machen und wie du mit weniger Aufwand mehr lernst.",
+    "topicSlug": "ai-products",
+    "topic": "AI Products",
+    "readTime": "6 Min. Lesezeit",
+    "featured": true,
+    "publishedDate": "12. März 2026",
+    "author": "VentureLabs Team",
+    "image": "/uploads/blog/warum-mvps-floppen.svg",
+    "imageAlt": "Reduzierte Grafik: kleiner Kern in einer größeren gestrichelten Form",
+    "draft": false,
+    "kind": "",
+    "plannedUrl": "",
+    "week": "",
+    "keyword": "",
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "Ein MVP soll eine Annahme testen, kein halbfertiges Produkt sein. Trotzdem sehen wir in fast jedem Projekt dieselben Muster: zu viele Features, zu wenig Fokus, und ein Launch, der niemanden überrascht – weil niemand vorher gefragt wurde."
+      },
+      {
+        "type": "heading",
+        "text": "Das Missverständnis: MVP als kleines Produkt"
+      },
+      {
+        "type": "paragraph",
+        "text": "Viele Teams verstehen ein MVP als Version 1.0 mit weniger Funktionen. Das ist der erste Fehler. Ein MVP ist kein verkleinertes Produkt, sondern ein Experiment mit einer klaren Hypothese. Die Frage lautet nicht „Was können wir bis zum Launch schaffen?“, sondern „Was müssen wir wissen, bevor wir weiterbauen?“"
+      },
+      {
+        "type": "heading",
+        "text": "Was ein MVP wirklich testen soll"
+      },
+      {
+        "type": "paragraph",
+        "text": "Ein gutes MVP testet genau eine riskante Annahme – meist die, ob jemand für das Problem überhaupt eine Lösung bezahlen würde. Alles, was diese Frage nicht direkt beantwortet, ist Ballast. Das gilt auch für Polish, Onboarding-Flows und Admin-Dashboards, so verlockend sie auch sind."
+      },
+      {
+        "type": "heading",
+        "text": "Die drei häufigsten Fehler"
+      },
+      {
+        "type": "paragraph",
+        "text": "Erstens: zu breit bauen, weil man Angst hat, etwas zu vergessen. Zweitens: zu lange bauen, weil „fertig“ wichtiger erscheint als „gelernt“. Drittens: ohne Nutzer bauen und erst nach dem Launch echtes Feedback einholen – dann ist es teuer, etwas zu ändern."
+      },
+      {
+        "type": "heading",
+        "text": "Wie wir bei VentureLabs vorgehen"
+      },
+      {
+        "type": "paragraph",
+        "text": "Wir starten mit einem klaren Satz: „Wir glauben, dass X, weil Y. Das wissen wir, wenn Z passiert.“ Daraus leiten wir den kleinsten Funktionsumfang ab, der Z überhaupt sichtbar machen kann. Meist ist das deutlich weniger, als Gründer:innen ursprünglich für nötig halten – und genau das macht den Unterschied zwischen einem MVP, das etwas lernt, und einem, das einfach nur klein ist."
+      }
+    ]
+  },
+  {
+    "slug": "ki-agenten-use-cases",
+    "title": "KI-Agenten im Unternehmensalltag: 5 Use Cases, die wirklich funktionieren",
+    "seoTitle": "KI-Agenten im Unternehmen: 5 Use Cases – Venture Labs",
+    "seoDescription": "Von automatisierten Support-Workflows bis zu internen Wissens-Assistenten: fünf KI-Anwendungen, die heute schon echten Mehrwert liefern – ohne Hype.",
+    "excerpt": "Von automatisierten Support-Workflows bis zu internen Wissens-Assistenten: fünf KI-Anwendungen, die heute schon echten Mehrwert liefern – ohne Hype.",
+    "topicSlug": "ai-automation",
+    "topic": "AI Automation",
+    "readTime": "8 Min. Lesezeit",
+    "featured": true,
+    "publishedDate": "28. April 2026",
+    "author": "VentureLabs Team",
+    "image": "/uploads/blog/ki-agenten-use-cases.svg",
+    "imageAlt": "Reduzierte Grafik: fünf verbundene Punkte, einer ausgefüllt",
+    "draft": false,
+    "kind": "",
+    "plannedUrl": "",
+    "week": "",
+    "keyword": "",
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "KI-Agenten sind längst mehr als Chatbots mit besserem Marketing. Richtig eingesetzt, übernehmen sie ganze Arbeitsschritte – nicht nur einzelne Antworten. Hier sind fünf Anwendungen, die in Unternehmen heute schon zuverlässig laufen."
+      },
+      {
+        "type": "heading",
+        "text": "Warum der Hype die falschen Fragen stellt"
+      },
+      {
+        "type": "paragraph",
+        "text": "Die meiste KI-Diskussion dreht sich um Modelle, nicht um Prozesse. Dabei ist die eigentliche Frage: Welcher Arbeitsschritt lässt sich zuverlässig automatisieren, ohne dass ein Fehler teuer wird? Genau da trennt sich sinnvoller Einsatz von Spielerei."
+      },
+      {
+        "type": "heading",
+        "text": "Fünf Use Cases mit echtem Mehrwert"
+      },
+      {
+        "type": "paragraph",
+        "text": "Support-Agenten, die Tickets vorqualifizieren und nur die komplizierten Fälle an Menschen weiterreichen. Interne Wissens-Assistenten, die aus verstreuten Dokumenten sofort Antworten liefern. Agenten, die Angebote und Rechnungen aus E-Mails extrahieren und ins ERP schreiben. Recherche-Agenten, die Wettbewerbsdaten strukturiert zusammenfassen. Und Code-Review-Agenten, die wiederkehrende Fehler erkennen, bevor sie in Produktion landen."
+      },
+      {
+        "type": "heading",
+        "text": "Was diese Use Cases gemeinsam haben"
+      },
+      {
+        "type": "paragraph",
+        "text": "Alle fünf haben einen klar abgegrenzten Aufgabenbereich, ein überprüfbares Ergebnis und einen Menschen, der bei Unsicherheit übernimmt. Keiner von ihnen ersetzt eine ganze Rolle – sie nehmen Routineaufwand ab und schaffen Zeit für die Entscheidungen, die wirklich Urteilsvermögen brauchen."
+      },
+      {
+        "type": "heading",
+        "text": "Womit Teams anfangen sollten"
+      },
+      {
+        "type": "paragraph",
+        "text": "Nicht mit dem größten Problem, sondern mit dem am besten abgrenzbaren. Ein Prozess mit klaren Ein- und Ausgaben, wiederkehrendem Muster und überschaubarem Risiko liefert in Wochen ein Ergebnis – und das Vertrauen, den nächsten Schritt zu gehen."
+      },
+      {
+        "type": "link",
+        "text": "KI-Agenten für Unternehmen: Einsatz, Kontrolle und Kosten",
+        "href": "/leistungen/ki-agenten-unternehmen"
+      },
+      {
+        "type": "link",
+        "text": "AI Pulse Check: KI-Potenzialanalyse und Readiness-Check",
+        "href": "/leistungen/ki-potenzialanalyse"
+      }
+    ]
+  },
+  {
+    "slug": "wartungswissen-sichern",
+    "title": "Wartungswissen sichern: Was passiert, wenn der erfahrene Instandhalter geht?",
+    "seoTitle": "Wartungswissen sichern: Wenn der Experte geht – Venture Labs",
+    "seoDescription": "Was passiert mit dem Erfahrungswissen, wenn der erfahrene Instandhalter geht? Wo Wissen verloren geht und drei Wege, es festzuhalten, bevor es fehlt.",
+    "excerpt": "Was passiert mit dem Erfahrungswissen, wenn der erfahrene Instandhalter geht? Wo Wissen verloren geht und drei Wege, es festzuhalten, bevor es fehlt.",
+    "topicSlug": "ai-automation",
+    "topic": "AI Automation",
+    "readTime": "5 Min. Lesezeit",
+    "featured": false,
+    "publishedDate": "23. November 2026",
+    "author": "VentureLabs Team",
+    "image": "/uploads/blog/wartungswissen-sichern.svg",
+    "imageAlt": "Reduzierte Grafik: Zahnrad und QR-Code",
+    "draft": false,
+    "kind": "",
+    "plannedUrl": "",
+    "week": "",
+    "keyword": "",
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "In jedem Betrieb mit Maschinen gibt es jemanden, der alles weiß: warum diese Anlage bei Kälte anders läuft, welche Schraube man nie nach Handbuch anzieht, wo der Ersatzteil-Lieferant eigentlich sitzt. Solange diese Person da ist, fällt das kaum auf. Wenn sie geht, fehlt auf einmal ein Stück Betrieb."
+      },
+      {
+        "type": "heading",
+        "text": "Wo Wissen in einem Betrieb verloren geht"
+      },
+      {
+        "type": "paragraph",
+        "text": "Es sind meist drei Orte. Erstens in Köpfen: Erfahrung, die nie aufgeschrieben wurde. Zweitens in Ordnern: Handbücher und Serviceberichte, die irgendwo liegen, aber nicht dort, wo der Techniker gerade steht. Drittens in Mails und Zetteln: Hinweise zu einer einzelnen Maschine, die niemand wiederfindet."
+      },
+      {
+        "type": "heading",
+        "text": "Weg 1: Ein Logbuch pro Maschine"
+      },
+      {
+        "type": "paragraph",
+        "text": "Wer eine Störung behebt oder etwas Auffälliges bemerkt, hält es kurz fest, am besten direkt an der Maschine und ohne Formularaufwand: ein Satz, ein Foto oder ein Diktat. Der Wert entsteht, weil es an dieser einen Maschine hängt und nicht in einem allgemeinen Dokument."
+      },
+      {
+        "type": "heading",
+        "text": "Weg 2: Dokumente an die Maschine binden"
+      },
+      {
+        "type": "paragraph",
+        "text": "Handbuch, Schaltplan und Serviceberichte nützen nur, wenn sie dort auffindbar sind, wo man sie braucht. Ein QR- oder NFC-Etikett an der Maschine, das auf deren eigene Seite führt, löst genau das: Der Techniker scannt und hat alles zu dieser Maschine."
+      },
+      {
+        "type": "heading",
+        "text": "Weg 3: Ein Assistent, der aus diesen Dokumenten antwortet"
+      },
+      {
+        "type": "paragraph",
+        "text": "Sind Dokumente und Logbuch erst an einer Stelle gesammelt, kann ein Assistent daraus Fragen beantworten, mit Quelle und mit dem ehrlichen Hinweis, wenn er etwas nicht findet. Er ersetzt keinen Techniker, er spart die Suche. Voraussetzung ist, dass das Wissen vorher aufgeschrieben wurde."
+      },
+      {
+        "type": "heading",
+        "text": "Womit sich anfangen lässt"
+      },
+      {
+        "type": "paragraph",
+        "text": "Nicht mit allen Maschinen auf einmal. Sinnvoll ist eine Maschine, deren Wissen an wenigen Personen hängt: Für sie werden Dokumente und die wichtigsten Erfahrungen an einem Ort gesammelt. Was das für die eigenen Maschinen bedeuten würde, besprechen wir gern."
+      },
+      {
+        "type": "link",
+        "text": "So funktioniert die digitale Maschinenakte",
+        "href": "/leistungen/digitale-maschinenakte"
+      }
+    ]
+  },
+  {
+    "slug": "design-systems-hebel",
+    "title": "Design Systems: Der unterschätzte Hebel für schnelleres Wachstum",
+    "seoTitle": "Design Systems: Der unterschätzte Hebel – Venture Labs",
+    "seoDescription": "Ein gutes Design System spart nicht nur Zeit im Design – es beschleunigt auch die Entwicklung. So baust du eins, das wirklich genutzt wird.",
+    "excerpt": "Ein gutes Design System spart nicht nur Zeit im Design – es beschleunigt auch die Entwicklung. So baust du eins, das wirklich genutzt wird.",
+    "topicSlug": "ai-experience",
+    "topic": "AI Experience",
+    "readTime": "5 Min. Lesezeit",
+    "featured": false,
+    "publishedDate": "9. Februar 2026",
+    "author": "VentureLabs Team",
+    "image": "/uploads/blog/design-systems-hebel.svg",
+    "imageAlt": "Reduzierte Grafik: Raster aus Bausteinen, einer hervorgehoben",
+    "draft": false,
+    "kind": "",
+    "plannedUrl": "",
+    "week": "",
+    "keyword": "",
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "Ein Design System wird oft als Aufgabe des Designteams behandelt – ein Nice-to-have für Konsistenz. Dabei ist sein größter Effekt oft gar nicht im Design sichtbar, sondern in der Geschwindigkeit, mit der ein Team überhaupt etwas bauen kann."
+      },
+      {
+        "type": "heading",
+        "text": "Mehr als eine Farbpalette"
+      },
+      {
+        "type": "paragraph",
+        "text": "Ein Design System ist keine Sammlung von Farben und Schriftgrößen. Es ist eine gemeinsame Sprache zwischen Design und Entwicklung – Komponenten, die einmal richtig gebaut werden und danach überall funktionieren, statt in jedem Feature neu erfunden zu werden."
+      },
+      {
+        "type": "heading",
+        "text": "Der Effekt auf die Entwicklungsgeschwindigkeit"
+      },
+      {
+        "type": "paragraph",
+        "text": "Sobald Buttons, Formulare und Layout-Bausteine als wiederverwendbare Komponenten existieren, verschiebt sich die Arbeit von „Wie baue ich das?“ zu „Wo setze ich das ein?“. Teams, die das konsequent durchziehen, berichten von neuen Features in Tagen statt Wochen – nicht weil einzelne Aufgaben schneller werden, sondern weil ein großer Teil der Arbeit gar nicht mehr neu anfällt."
+      },
+      {
+        "type": "heading",
+        "text": "Woran Design Systems in der Praxis scheitern"
+      },
+      {
+        "type": "paragraph",
+        "text": "Meistens nicht an der Technik, sondern an der Pflege. Ein System, das nach dem ersten Release nicht mehr weiterentwickelt wird, veraltet schnell – und Entwickler:innen bauen wieder an ihm vorbei. Das zweite häufige Problem: Es wird für einen Idealzustand designt, nicht für die echten, unordentlichen Anforderungen, die im Alltag auftauchen."
+      },
+      {
+        "type": "heading",
+        "text": "So baust du eins, das wirklich genutzt wird"
+      },
+      {
+        "type": "paragraph",
+        "text": "Fang klein an – mit den Komponenten, die am häufigsten gebraucht werden, nicht mit einem vollständigen Katalog. Baue es zusammen mit den Leuten, die es täglich nutzen sollen. Und behandle es als Produkt mit eigenem Owner, nicht als einmaliges Projekt, das irgendwann fertig ist."
+      }
+    ]
+  },
+  {
+    "slug": "pitch-zu-produkt",
+    "title": "Vom Pitch zum Produkt: Wie wir in 12 Wochen ein MVP bauen",
+    "seoTitle": "Vom Pitch zum Produkt: MVP in 12 Wochen – Venture Labs",
+    "seoDescription": "Ein Blick hinter die Kulissen unseres Company-Building-Prozesses – von der ersten Idee bis zum ersten zahlenden Kunden in 12 Wochen.",
+    "excerpt": "Ein Blick hinter die Kulissen unseres Company-Building-Prozesses – von der ersten Idee bis zum ersten zahlenden Kunden.",
+    "topicSlug": "venture-building",
+    "topic": "Venture Building",
+    "readTime": "7 Min. Lesezeit",
+    "featured": false,
+    "publishedDate": "15. Januar 2026",
+    "author": "VentureLabs Team",
+    "image": "/uploads/blog/pitch-zu-produkt.svg",
+    "imageAlt": "Reduzierte Grafik: Folie wird zur App",
+    "draft": false,
+    "kind": "",
+    "plannedUrl": "",
+    "week": "",
+    "keyword": "",
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "Zwölf Wochen klingen ambitioniert für ein vollständiges Produkt – und das sind sie auch. Aber mit dem richtigen Prozess ist es machbar, planbar und wiederholbar. Ein Blick hinter die Kulissen unseres Company-Building-Ansatzes."
+      },
+      {
+        "type": "heading",
+        "text": "Woche 1 bis 2: Validierung vor Code"
+      },
+      {
+        "type": "paragraph",
+        "text": "Bevor eine Zeile Code geschrieben wird, sprechen wir mit potenziellen Kund:innen. Ziel ist nicht Bestätigung, sondern Widerspruch – wir wollen möglichst früh erfahren, wo die Idee nicht trägt. Erst wenn ein klares Problem und eine zahlungsbereite Zielgruppe erkennbar sind, geht es weiter."
+      },
+      {
+        "type": "heading",
+        "text": "Woche 3 bis 8: Bauen im Kernteam"
+      },
+      {
+        "type": "paragraph",
+        "text": "Ein kleines, interdisziplinäres Team aus Produkt, Design und Entwicklung baut den Kern der Lösung – bewusst ohne alles, was „später auch noch wichtig wird“. Wöchentliche Reviews mit echten Nutzer:innen sorgen dafür, dass Kurskorrekturen früh passieren, nicht erst am Ende."
+      },
+      {
+        "type": "heading",
+        "text": "Woche 9 bis 12: Der erste zahlende Kunde"
+      },
+      {
+        "type": "paragraph",
+        "text": "In dieser Phase geht es nicht mehr um Features, sondern um den ersten echten Vertragsabschluss. Das Produkt muss nicht vollständig sein – es muss das eine Problem lösen, für das jemand bereit ist zu zahlen. Dieser erste Kunde ist der eigentliche Beweis, dass die Idee trägt."
+      },
+      {
+        "type": "heading",
+        "text": "Was diesen Prozess planbar macht"
+      },
+      {
+        "type": "paragraph",
+        "text": "Klare Entscheidungspunkte am Ende jeder Phase, an denen wir ehrlich fragen: weitermachen, anpassen oder stoppen? Das nimmt dem Prozess die Beliebigkeit – und macht aus „wir bauen mal was“ ein Vorgehen, das sich wiederholen lässt, Projekt für Projekt."
+      }
+    ]
+  },
+  {
+    "slug": "no-code-vs-custom",
+    "title": "No-Code vs. Custom Development: Wann sich was lohnt",
+    "seoTitle": "No-Code vs. Custom: Wann sich was lohnt – Venture Labs",
+    "seoDescription": "No-Code-Tools werden immer mächtiger – aber sie sind nicht immer die richtige Wahl. Eine ehrliche Einordnung, wann No-Code zur Sackgasse wird.",
+    "excerpt": "No-Code-Tools werden immer mächtiger – aber sie sind nicht immer die richtige Wahl. Eine ehrliche Einordnung.",
+    "topicSlug": "ai-products",
+    "topic": "AI Products",
+    "readTime": "4 Min. Lesezeit",
+    "featured": false,
+    "publishedDate": "3. Juni 2026",
+    "author": "VentureLabs Team",
+    "image": "/uploads/blog/no-code-vs-custom.svg",
+    "imageAlt": "Reduzierte Grafik: gestapelte Bausteine und Code-Klammern",
+    "draft": false,
+    "kind": "",
+    "plannedUrl": "",
+    "week": "",
+    "keyword": "",
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "No-Code-Tools sind heute mächtig genug, um ganze Produkte zu bauen – zumindest auf den ersten Blick. Die eigentliche Frage ist nicht, ob No-Code funktioniert, sondern wann es die richtige Wahl ist und wann es zur Sackgasse wird."
+      },
+      {
+        "type": "heading",
+        "text": "Was No-Code wirklich gut kann"
+      },
+      {
+        "type": "paragraph",
+        "text": "Für interne Tools, einfache Workflows und frühe Validierung ist No-Code unschlagbar schnell. Ein funktionierender Prototyp in Tagen statt Wochen, ohne Entwicklerressourcen zu binden – genau dafür wurde es gebaut, und genau da spielt es seine Stärke aus."
+      },
+      {
+        "type": "heading",
+        "text": "Wo No-Code an seine Grenzen stößt"
+      },
+      {
+        "type": "paragraph",
+        "text": "Sobald individuelle Logik, hohe Skalierung oder tiefe Integrationen gefragt sind, wird es eng. Viele No-Code-Plattformen verlangen dann Workarounds, die selbst komplizierter sind als eigener Code – nur ohne die Kontrolle, die eigener Code bietet."
+      },
+      {
+        "type": "heading",
+        "text": "Die Kostenrechnung über die Zeit"
+      },
+      {
+        "type": "paragraph",
+        "text": "No-Code ist am Anfang günstiger, custom Development ist es meist über die Zeit. Lizenzkosten steigen mit Nutzerzahlen, und Workarounds summieren sich zu technischer Schuld, die später aufwendiger zu beheben ist als ein sauberer Rebuild von Anfang an."
+      },
+      {
+        "type": "heading",
+        "text": "Eine ehrliche Entscheidungshilfe"
+      },
+      {
+        "type": "paragraph",
+        "text": "Frag dich, ob du in zwei Jahren noch dieselbe Plattform nutzen willst – und ob die Anforderungen bis dahin einfach oder komplex werden. Für Validierung und interne Tools: No-Code. Für alles, was zum Kernprodukt wird: früh in custom Development investieren."
+      }
+    ]
+  },
+  {
+    "slug": "user-research-schnell",
+    "title": "User Research auf die Schnelle: 3 Methoden für enge Timelines",
+    "seoTitle": "User Research auf die Schnelle: 3 Methoden – Venture Labs",
+    "seoDescription": "Auch mit wenig Zeit und Budget lässt sich fundiertes Nutzerfeedback einholen. Drei Methoden, die sich in der Praxis bewährt haben.",
+    "excerpt": "Auch mit wenig Zeit und Budget lässt sich fundiertes Nutzerfeedback einholen. Drei Methoden, die sich in der Praxis bewährt haben.",
+    "topicSlug": "ai-experience",
+    "topic": "AI Experience",
+    "readTime": "5 Min. Lesezeit",
+    "featured": false,
+    "publishedDate": "22. Juni 2026",
+    "author": "VentureLabs Team",
+    "image": "/uploads/blog/user-research-schnell.svg",
+    "imageAlt": "Reduzierte Grafik: Lupe über Sprechblasen",
+    "draft": false,
+    "kind": "",
+    "plannedUrl": "",
+    "week": "",
+    "keyword": "",
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "„Dafür haben wir keine Zeit“ ist der häufigste Grund, warum User Research ausfällt. Dabei braucht fundiertes Feedback weder Wochen noch ein großes Budget – mit den richtigen Methoden reichen oft ein paar Tage."
+      },
+      {
+        "type": "heading",
+        "text": "Warum „keine Zeit“ keine Ausrede ist"
+      },
+      {
+        "type": "paragraph",
+        "text": "Der größte Zeitfresser bei User Research ist meist nicht die Durchführung, sondern die Planung. Wer feste, wiederholbare Formate nutzt, kann Research parallel zur Entwicklung laufen lassen, statt sie davor zu schalten."
+      },
+      {
+        "type": "heading",
+        "text": "Methode 1: Guerrilla-Interviews"
+      },
+      {
+        "type": "paragraph",
+        "text": "Fünf kurze Gespräche mit echten Nutzer:innen – im Café, beim Kunden vor Ort oder per Video-Call – liefern oft mehr Erkenntnis als eine große, aufwendig geplante Studie. Wichtig ist nur eine klare Frage pro Gespräch, nicht ein ganzer Fragebogen."
+      },
+      {
+        "type": "heading",
+        "text": "Methode 2: Schnelle Umfragen mit Fokus"
+      },
+      {
+        "type": "paragraph",
+        "text": "Eine einzelne, gut formulierte Frage an bestehende Nutzer:innen schlägt jede Umfrage mit zwanzig Fragen. Die Rücklaufquote steigt, die Auswertung dauert Minuten statt Tage – und die Antworten sind konkreter."
+      },
+      {
+        "type": "heading",
+        "text": "Methode 3: 5-Sekunden-Tests"
+      },
+      {
+        "type": "paragraph",
+        "text": "Ein Screenshot, fünf Sekunden Betrachtungszeit, eine Frage: „Was macht dieses Produkt?“ Diese Methode zeigt in Minuten, ob eine Botschaft ankommt – lange bevor ein aufwendiger Usability-Test überhaupt geplant wäre."
+      }
+    ]
+  },
+  {
+    "slug": "playbook-rolle-oder-eigener-agent",
+    "title": "Playbook, Rolle oder eigener KI-Agent: Was lohnt wann?",
+    "seoTitle": "Playbook oder KI-Agent: Was lohnt wann? – Venture Labs",
+    "seoDescription": "Playbook, Rolle, Basis-Agent oder eigener KI-Agent? Was die Begriffe bedeuten, warum Rechte mehr taugen als ein neuer Starttext und wie die Entscheidung fällt.",
+    "excerpt": "Playbook, Rolle, Basis-Agent, eigener Agent: Was die Begriffe bedeuten, warum Rechte mehr taugen als ein neuer Starttext und woran sich zeigt, was wirklich nötig ist.",
+    "topicSlug": "ai-automation",
+    "topic": "AI Automation",
+    "readTime": "9 Min. Lesezeit",
+    "featured": false,
+    "publishedDate": "6. November 2026",
+    "author": "VentureLabs Team",
+    "image": "/uploads/blog/playbook-rolle-oder-eigener-agent.svg",
+    "imageAlt": "Reduzierte Grafik: aufgeschlagenes Playbook mit Rollenpunkt",
+    "draft": false,
+    "kind": "",
+    "plannedUrl": "",
+    "week": "",
+    "keyword": "",
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "Ein Playbook ist ein Text, der einem KI-Agenten sagt, wie er vorgehen soll. Eine Rolle ist die Startkonfiguration, mit der ein Agent loslegt; das Playbook bildet deren Kern. Ein eigener KI-Agent hat zusätzlich eigene Ordner, Werkzeuge, ein eigenes Modell und eigene Schlüssel, und das System erzwingt diese Grenzen. Die Faustregel dazu: Text bittet, Rechte erzwingen. Am Anfang genügt meist das Playbook; getrennt wird erst, wenn es wehtut."
+      },
+      {
+        "type": "heading",
+        "text": "Warum diese Sortierung nötig ist"
+      },
+      {
+        "type": "paragraph",
+        "text": "In Netzwerken kursieren zwei Parolen: keine vielen Agenten mehr bauen, nur noch Playbooks, und das Gegenteil davon. Beide klingen gut, beide sind Parolen und kein Fachwissen."
+      },
+      {
+        "type": "paragraph",
+        "text": "Venture Labs betreibt selbst einen Cluster aus KI-Agenten für das eigene Unternehmen und nutzt dort alle drei Varianten: Playbooks, Rollen und eigene Agenten. Die folgende Sortierung stammt aus diesem Betrieb, mit Beispielen daraus."
+      },
+      {
+        "type": "heading",
+        "text": "Die Begriffe in einer Minute"
+      },
+      {
+        "type": "paragraph",
+        "text": "Playbook: ein Text, der beschreibt, wie in einer Lage vorgegangen wird, mit Ziel, Schritten, Grenzen und dem gewünschten Ergebnis. Anleitung, Runbook oder Handbuch sind andere Namen für dasselbe. Technisch kommt das Playbook als System-Prompt beim Agenten an, also als der Text, der vor jeder Frage steht."
+      },
+      {
+        "type": "paragraph",
+        "text": "Rolle: die Konfiguration, in der ein Agent startet. Dazu gehören das Playbook, Skills, das Modell und eine Obergrenze für Arbeitsschritte oder Kosten. Wer «Rolle» sagt, meint oft nur einen Satz am Anfang des Prompts; eine ordentlich gebaute Rolle ist mehr. Die Persona, also Tonfall und Auftreten, ist ein Teil davon."
+      },
+      {
+        "type": "paragraph",
+        "text": "Eigener Agent: ein Agent in einer eigenen kleinen Welt, mit eigenem Ordner, eigenen Werkzeugen, eigenen Schlüsseln, eigenem Modell und einem Protokoll. Hier setzt das System die Grenzen durch, nicht der Text."
+      },
+      {
+        "type": "paragraph",
+        "text": "Dazu kommen Skills (Pakete mit Können, die ein Agent bei Bedarf lädt) und Quellen (Dokumente, Wissensdatenbank, Listen, die sagen, was gilt). Beide geben dem Agenten Wissen, aber keine Rechte."
+      },
+      {
+        "type": "link",
+        "text": "Die Einzelbegriffe im Glossar: KI-Playbook",
+        "href": "/wissen/ki-playbook"
+      },
+      {
+        "type": "link",
+        "text": "Rolle, Persona und System-Prompt",
+        "href": "/wissen/rolle-system-prompt"
+      },
+      {
+        "type": "link",
+        "text": "Was ist ein KI-Skill?",
+        "href": "/wissen/ki-skill"
+      },
+      {
+        "type": "heading",
+        "text": "Der Unterschied, der alles entscheidet"
+      },
+      {
+        "type": "paragraph",
+        "text": "Ein Playbook ist eine Bitte, keine Sperre. Steht darin «schreibe nie in den Kundenordner», hält sich ein Agent in den meisten Fällen daran. Ob er es kann, entscheiden die Rechte. Eine Rolle, die nur aus Text besteht, ändert die Anweisung und sonst nichts. Gehören zur Rolle auch Ordner, Werkzeuge, Schlüssel und Sperren, die das System durchsetzt, ist es ein eigener Agent."
+      },
+      {
+        "type": "paragraph",
+        "text": "Der Text sagt, was der Agent tun soll. Die Rechte bestimmen, was er tun kann."
+      },
+      {
+        "type": "heading",
+        "text": "Wann ein Playbook oder eine Rolle reicht"
+      },
+      {
+        "type": "paragraph",
+        "text": "Wenn der Agent alles hat, was er braucht, und nur Know-how fehlt: ein Ablauf, ein Tonfall, eine Checkliste, ein Format. Und wenn ein Fehler billig ist und sich leicht zurückdrehen lässt."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ein Beispiel sind zwei Tester im selben Projekt. Der eine prüft Schnittstellen und Datenbank, der andere Klickwege und Barrierefreiheit. Beide brauchen dieselben Rechte: Ordner lesen, Tests starten, einen Bericht schreiben. Beide bekommen nur unterschiedliche Anleitungen und Skills. Ein eigener Container oder Prozess wäre hier nur Mehraufwand."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ein Beispiel für ein gutes Playbook aus dem eigenen Betrieb: Am 6. November 2026 bekam die Rolle, die Entwicklungsaufgaben koordiniert, einen Ablauf namens «Teil streichen». Er beschreibt, wie ein abgelehnter Teil einer Aufgabe überall verschwindet, damit nichts mehr an ihm hängen bleibt. Anlass war, dass dieselben Bildschirme zweimal gebaut worden waren. Ein neuer Agent war dafür nicht nötig."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ein gutes Playbook enthält das Ziel in einem Satz, die Schritte in der richtigen Reihenfolge mit Entscheidungen («wenn X, dann Y»), die Grenzen («was wird nie getan?») und das Format, am besten mit einem guten und einem schlechten Beispiel."
+      },
+      {
+        "type": "heading",
+        "text": "Wann ein eigener KI-Agent sinnvoll ist: vier Fragen"
+      },
+      {
+        "type": "paragraph",
+        "text": "Einmal «Ja», und die Trennung lohnt sich meistens. Viermal «Nein», dann genügt ein Playbook."
+      },
+      {
+        "type": "paragraph",
+        "text": "Erstens: Braucht die Aufgabe andere Rechte, andere Werkzeuge oder einen anderen Ordner, etwa Schreibzugriff, ein Konto oder einen Kundenordner? Zweitens: Kann ein Fehler teuer werden oder nach außen gehen, zum Kunden, zur Zahlung, in eine Veröffentlichung oder in ein Live-System? Dann braucht es eine Sperre und die Freigabe durch einen Menschen. Drittens: Braucht die Aufgabe ein anderes Modell, weil es günstiger, stärker oder lokal sein muss, damit Daten das Haus nicht verlassen? Viertens: Läuft die Arbeit täglich und braucht sie ein eigenes Gedächtnis?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Wechselt nur der Blickwinkel bei gleichen Rechten, etwa Backend testen oder Frontend testen, Texter oder Lektor, reicht eine Rolle. Fehlt nur Wissen oder ein Ablauf, reicht ein Playbook, gegebenenfalls mit einer Quelle."
+      },
+      {
+        "type": "heading",
+        "text": "Warum Rechte mehr taugen als ein neuer Starttext"
+      },
+      {
+        "type": "paragraph",
+        "text": "Der bequeme Weg: neue Aufgabe, neuer Starttext, fertig. Dann hat der Agent alles, was der vorige auch hatte, plus eine Bitte. Der bessere Weg ist ein Start mit angepassten Rechten: nur der erlaubte Ordner ist sichtbar, nur die nötigen Werkzeuge sind da, es gibt einen eigenen Schlüssel mit eigenem Budget. Ein «Geht nicht» steht dann im Protokoll, und im Fehlerfall greift die Sperre, egal was der Agent verstanden hat."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ein Fall aus dem eigenen Betrieb, vom 6. November 2026: Ein Agent, der Kundeninstallationen betreut, sollte eine neue Version der Software freigeben und konnte es nicht, weil es für ihn kein Werkzeug «Version freigeben» gab. Ein Satz im Prompt wie «alles ist erlaubt» hätte daran nichts geändert. Die Lösung war kein neuer Satz, sondern das fehlende Werkzeug, mit einer Protokollzeile bei jeder Freigabe."
+      },
+      {
+        "type": "link",
+        "text": "Vertiefung: Rechte statt Text als eigener Artikel",
+        "href": "/wissen/rechte-statt-text"
+      },
+      {
+        "type": "heading",
+        "text": "Was ein eigener Agent an Mehraufwand bedeutet"
+      },
+      {
+        "type": "paragraph",
+        "text": "Das soll nicht schöngeredet werden. Ein eigener Agent kostet Einrichtung (Rechte, Schlüssel, Überwachung), Übergaben (was der eine weiß, muss er dem anderen mitteilen), Betrieb (jeder Agent kann ausfallen, veralten oder Geld kosten) und Pflege (eine Regel muss in jeder Kopie ankommen). Im eigenen Betrieb hat eine lange Kette aus vielen einzelnen Rollen-Sitzungen mehr gekostet als ein einzelner Agent mit eigenem Ordner. Das ist eine Erfahrung, keine Messung gegen Playbooks als Ganzes."
+      },
+      {
+        "type": "paragraph",
+        "text": "Und ein Modellwechsel kann eine Anleitung zerlegen. Ein Prüf-Agent lief einmal kurz auf einem anderen Modell mit derselben Anleitung. Das neue Modell schrieb das Urteil mit Sternchen, der Parser erwartete es ohne. Aus einer Freigabe wurde «Mensch nötig», wegen eines Formatunterschieds von einer Zeile. Darum wird nach jedem Modellwechsel mit echten Testfällen geprüft."
+      },
+      {
+        "type": "heading",
+        "text": "Der Basis-Agent: nie bei null anfangen"
+      },
+      {
+        "type": "paragraph",
+        "text": "Wer mehrere ähnliche Agenten braucht, schreibt nicht jeden neu. Ein Basis-Agent, auch Blaupause oder Vorlage genannt, ist der fertige Rohbau: Grundcode, Sperren, Protokoll, Wiederholungen bei kurzen Netzfehlern, Schlüsselverwaltung, Modellwahl aus einem Katalog und ein Halt vor allem, was nach außen geht. Obendrauf kommt nur, was den Agenten besonders macht: Rolle, Skills, Ordner, Werkzeuge. Wird die Basis verbessert, profitieren alle. Der Preis: Ein Fehler in der Basis trifft ebenfalls alle, deshalb wird sie nur mit Tests geändert. Lohnend ist das ab dem zweiten ähnlichen Agenten."
+      },
+      {
+        "type": "link",
+        "text": "Mehr dazu: Multi-Agent-System und Basis-Agent",
+        "href": "/wissen/multi-agent-system"
+      },
+      {
+        "type": "heading",
+        "text": "Die Grundregel: erst fragen, was das Schlimmste wäre"
+      },
+      {
+        "type": "paragraph",
+        "text": "Vorab steht eine Frage: Was ist das Schlimmste, das passieren kann? Geht es nach außen oder wird es teuer, braucht es Sperre und Freigabe, also einen eigenen Agenten. Wechselt nur der Blickwinkel, genügt eine Rolle. Fehlt nur Wissen, genügt ein Playbook mit Quelle. Gibt es mehrere ähnliche Agenten, wird auf einer Blaupause gebaut statt kopiert. Und es wird klein angefangen: erst das Playbook, getrennt wird, wenn es wehtut. Kein Dogma, immer das kleinste Werkzeug, das reicht."
+      },
+      {
+        "type": "heading",
+        "text": "Häufige Fragen"
+      },
+      {
+        "type": "paragraph",
+        "text": "Ist ein Playbook dasselbe wie ein System-Prompt? Nicht ganz. Der System-Prompt ist der Weg, auf dem das Playbook beim Agenten ankommt, nämlich der Text, der beim Start vor jeder Frage steht. Das Playbook ist der Inhalt: Ziel, Schritte, Grenzen, Format."
+      },
+      {
+        "type": "paragraph",
+        "text": "Brauchen kleine Unternehmen überhaupt eigene KI-Agenten? Am Anfang meistens nicht. Ein gutes Playbook mit klaren Quellen reicht für viele Aufgaben. Sobald etwas nach außen geht, etwa eine Kundenmail, eine Zahlung oder eine Veröffentlichung, braucht es Freigaben, die kein Text ersetzt."
+      },
+      {
+        "type": "paragraph",
+        "text": "Wie lässt sich ohne eigene IT-Abteilung herausfinden, welche Abläufe sich für einen Agenten eignen? Dafür gibt es den Pulse Check: Gemeinsam wird angesehen, welche Abläufe sich überhaupt eignen und was dort jeweils das Schlimmste wäre, das passieren kann."
+      },
+      {
+        "type": "heading",
+        "text": "Weiterlesen"
+      },
+      {
+        "type": "link",
+        "text": "Wie der Unterschied zwischen KI-Agent und Chatbot aussieht",
+        "href": "/wissen/ki-agent-oder-chatbot"
+      },
+      {
+        "type": "link",
+        "text": "KI-Agenten für Unternehmen: Einsatz, Kontrolle und Kosten",
+        "href": "/leistungen/ki-agenten-unternehmen"
+      },
+      {
+        "type": "link",
+        "text": "Alle Begriffe im Wissensbereich",
+        "href": "/wissen"
+      },
+      {
+        "type": "link",
+        "text": "Mit dem Pulse Check klären, welche Abläufe ein Playbook und welche einen eigenen Agenten brauchen",
+        "href": "/leistungen/ki-potenzialanalyse"
       }
     ]
   }

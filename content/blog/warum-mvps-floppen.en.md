@@ -3,7 +3,7 @@ slug: "warum-mvps-floppen"
 language: "en"
 seoTitle: 'Why most MVPs fail – and how to do better – Venture Labs'
 seoDescription: 'An MVP isn''t a half-finished product – it''s a test. Here are the mistakes teams make most often, and how to learn more with less effort.'
-order: 1
+order: 201
 title: "Why most MVPs fail – and how to do better"
 excerpt: "An MVP isn't a half-finished product – it's a test. Here are the mistakes teams make most often, and how to learn more with less effort."
 topicSlug: "ai-products"
@@ -12,6 +12,8 @@ readTime: "6 min read"
 featured: true
 publishedDate: "March 12, 2026"
 author: "VentureLabs Team"
+image: "/uploads/blog/warum-mvps-floppen.svg"  # Grafik: Venture Labs, reduziert, Linien weiß auf dunkel
+imageAlt: "Minimal graphic: a small core inside a larger dashed shape"
 content:
   - type: "paragraph"
     text: "An MVP is supposed to test an assumption, not ship a half-finished product. Yet we see the same pattern in almost every project: too many features, too little focus, and a launch that surprises no one — because no one asked beforehand."

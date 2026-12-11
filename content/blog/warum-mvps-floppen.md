@@ -3,7 +3,7 @@ slug: "warum-mvps-floppen"
 language: "de"
 seoTitle: 'Warum MVPs floppen – wie du es besser machst – Venture Labs'
 seoDescription: 'Ein MVP ist kein halbfertiges Produkt – es ist ein Test. Wir zeigen, welche Fehler Teams am häufigsten machen und wie du mit weniger Aufwand mehr lernst.'
-order: 1
+order: 201
 title: "Warum die meisten MVPs floppen – und wie du es besser machst"
 excerpt: "Ein MVP ist kein halbfertiges Produkt – es ist ein Test. Wir zeigen, welche Fehler Teams am häufigsten machen und wie du mit weniger Aufwand mehr lernst."
 topicSlug: "ai-products"
@@ -12,6 +12,8 @@ readTime: "6 Min. Lesezeit"
 featured: true
 publishedDate: "12. März 2026"
 author: "VentureLabs Team"
+image: "/uploads/blog/warum-mvps-floppen.svg"  # Grafik: Venture Labs, reduziert, Linien weiß auf dunkel
+imageAlt: "Reduzierte Grafik: kleiner Kern in einer größeren gestrichelten Form"
 content:
   - type: "paragraph"
     text: "Ein MVP soll eine Annahme testen, kein halbfertiges Produkt sein. Trotzdem sehen wir in fast jedem Projekt dieselben Muster: zu viele Features, zu wenig Fokus, und ein Launch, der niemanden überrascht – weil niemand vorher gefragt wurde."

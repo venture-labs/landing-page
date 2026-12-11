@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" role="img">
+<defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#14183a"/><stop offset="1" stop-color="#1d1236"/></linearGradient><radialGradient id="l" cx="300" cy="740" r="760" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#a318f8" stop-opacity="0.4"/><stop offset="1" stop-color="#a318f8" stop-opacity="0"/></radialGradient><pattern id="d" width="44" height="44" patternUnits="userSpaceOnUse"><circle cx="22" cy="22" r="1.6" fill="#fff" fill-opacity="0.07"/></pattern></defs>
+<rect width="1600" height="900" fill="url(#b)"/>
+<rect width="1600" height="900" fill="url(#l)"/>
+<rect width="1600" height="900" fill="url(#d)"/>
+<g fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+<ellipse cx="700" cy="620" rx="170" ry="48" /><path d="M530 620V680A170 48 0 0 0 870 680V620"/><ellipse cx="700" cy="540" rx="170" ry="48" /><path d="M530 540V600A170 48 0 0 0 870 600V540"/><ellipse cx="700" cy="460" rx="170" ry="48" /><path d="M530 460V520A170 48 0 0 0 870 520V460"/>
+<line x1="1060" y1="640" x2="1060" y2="320" />
+<path d="M1010 370L1060 320L1110 370"/>
+</g>
+</svg>

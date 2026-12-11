@@ -12,6 +12,8 @@ readTime: "6 Min. Lesezeit"
 featured: false
 publishedDate: "4. Januar 2027"  # prüfen: Christian setzt das Datum beim Go-live; Plandatum laut SEO-Plan, Woche 8 · 04.01.
 author: "VentureLabs Team"
+image: "/uploads/blog/ki-assistent-betriebsanleitung-quellenangabe.svg"  # Grafik: Venture Labs, reduziert, Linien weiß auf dunkel
+imageAlt: "Reduzierte Grafik: Dokument und Antwortblase mit Quellenverweis"
 draft: true
 kind: "blog"
 plannedUrl: "/de/blog/ki-assistent-betriebsanleitung-quellenangabe/"

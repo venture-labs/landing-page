@@ -54,6 +54,7 @@ import { caseDetailsMap as caseDetailsDe } from "../src/data/de/caseDetails";
 import { landingPages as landingPagesDe } from "../src/data/de/landing";
 import { blogPosts as blogPostsDe } from "../src/data/de/blog";
 import { isWissenPost } from "../src/data/postKind";
+import { postDateIso } from "../src/data/postDate";
 import { SHOW_DRAFTS } from "../src/data/showDrafts";
 
 import { siteData as siteEn } from "../src/data/en/site";
@@ -253,6 +254,8 @@ export interface PageMeta {
   };
   /** Present on the landing pages: the visible FAQ, emitted as one schema.org FAQPage. */
   faq?: { question: string; answer: string }[];
+  /** An article page: schema.org BlogPosting (blog) or Article (hub), og:type article, article:published_time. */
+  article?: { headline: string; datePublished: string; hub: boolean };
   sourceFile?: string; // markdown file backing the page, for <lastmod>
   /** Draft or review page: robots noindex,nofollow and left out of the sitemap. */
   noindex?: boolean;
@@ -431,6 +434,7 @@ function buildPagesForLocale(lang: Locale): PageMeta[] {
       crumbs: [crumb(wissen ? footer.wissen : footer.blog, `/${section}`), crumb(p.title, `/${section}/${p.slug}`)],
       sourceFile: contentFile(lang, `blog/${p.slug}`),
       ...(p.draft ? { noindex: true, draft: true } : {}),
+      ...(postDateIso(p.publishedDate) ? { article: { headline: p.title, datePublished: postDateIso(p.publishedDate), hub: wissen } } : {}),
       ...(p.content.some((b) => b.type === "faq")
         ? { faq: p.content.filter((b) => b.type === "faq").map((b) => ({ question: b.text, answer: b.answer ?? "" })) }
         : {}),
@@ -621,6 +625,22 @@ function jsonLdFor(page: PageMeta): Record<string, unknown> {
     });
   }
 
+  if (page.article) {
+    graph.push({
+      "@type": page.article.hub ? "Article" : "BlogPosting",
+      headline: page.article.headline,
+      description: page.description,
+      url: canonical,
+      mainEntityOfPage: canonical,
+      inLanguage: page.lang,
+      datePublished: page.article.datePublished,
+      dateModified: page.article.datePublished,
+      image: [`${SITE_ORIGIN}${SHARE_IMAGE[page.lang].path}`],
+      author: { "@type": "Organization", "@id": `${SITE_ORIGIN}/#organization`, name: ORGANIZATION_NAME },
+      publisher: { "@type": "Organization", "@id": `${SITE_ORIGIN}/#organization`, name: ORGANIZATION_NAME },
+    });
+  }
+
   if (page.faq && page.faq.length > 0) {
     graph.push({
       "@type": "FAQPage",
@@ -667,6 +687,8 @@ export function renderHeadMeta(page: PageMeta, alternates: Alternate[], env: Nod
     ...alternates.map(
       (a) => `    <link rel="alternate" hreflang="${escapeAttr(a.hreflang)}" href="${escapeAttr(a.href)}" />`
     ),
+    meta("property", "og:type", page.article ? "article" : "website"),
+    ...(page.article ? [meta("property", "article:published_time", page.article.datePublished)] : []),
     meta("property", "og:locale", OG_LOCALE[page.lang]),
     meta("property", "og:locale:alternate", otherLocale),
     meta("property", "og:title", titleAttr),
@@ -698,6 +720,8 @@ const STRIPPED_META_NAMES = [
   "twitter:image:alt",
 ];
 const STRIPPED_META_PROPERTIES = [
+  "og:type",
+  "article:published_time",
   "og:locale",
   "og:locale:alternate",
   "og:title",

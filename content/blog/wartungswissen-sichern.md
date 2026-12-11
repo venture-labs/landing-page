@@ -3,7 +3,7 @@ slug: "wartungswissen-sichern"
 language: "de"
 seoTitle: 'Wartungswissen sichern: Wenn der Experte geht – Venture Labs'
 seoDescription: 'Was passiert mit dem Erfahrungswissen, wenn der erfahrene Instandhalter geht? Wo Wissen verloren geht und drei Wege, es festzuhalten, bevor es fehlt.'
-order: 2
+order: 202
 title: "Wartungswissen sichern: Was passiert, wenn der erfahrene Instandhalter geht?"
 excerpt: "Was passiert mit dem Erfahrungswissen, wenn der erfahrene Instandhalter geht? Wo Wissen verloren geht und drei Wege, es festzuhalten, bevor es fehlt."
 topicSlug: "ai-automation"
@@ -12,6 +12,8 @@ readTime: "5 Min. Lesezeit"
 featured: false
 publishedDate: "23. November 2026"  # prüfen: Veröffentlichungsdatum setzt Christian beim Go-live; so steht der Wochenplan des SEO-Plans. Der Plan sieht für diesen Artikel eine Geschichte mit Christians Freigabe und ohne Kundennamen vor: hier steht bewusst keine
 author: "VentureLabs Team"
+image: "/uploads/blog/wartungswissen-sichern.svg"  # Grafik: Venture Labs, reduziert, Linien weiß auf dunkel
+imageAlt: "Reduzierte Grafik: Zahnrad und QR-Code"
 content:
   - type: "paragraph"
     text: "In jedem Betrieb mit Maschinen gibt es jemanden, der alles weiß: warum diese Anlage bei Kälte anders läuft, welche Schraube man nie nach Handbuch anzieht, wo der Ersatzteil-Lieferant eigentlich sitzt. Solange diese Person da ist, fällt das kaum auf. Wenn sie geht, fehlt auf einmal ein Stück Betrieb."

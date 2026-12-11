@@ -12,6 +12,8 @@ readTime: "6 Min. Lesezeit"
 featured: false
 publishedDate: "11. Januar 2027"  # prüfen: Christian setzt das Datum beim Go-live; Plandatum laut SEO-Plan, Woche 9 · 11.01.
 author: "VentureLabs Team"
+image: "/uploads/blog/ki-agenten-ueberwachen.svg"  # Grafik: Venture Labs, reduziert, Linien weiß auf dunkel
+imageAlt: "Reduzierte Grafik: Bildschirm mit Verlaufslinie"
 draft: true
 kind: "blog"
 plannedUrl: "/de/blog/ki-agenten-ueberwachen/"

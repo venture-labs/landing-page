@@ -3,7 +3,7 @@ slug: "wartungswissen-sichern"
 language: "en"
 seoTitle: 'Keep maintenance knowledge when experts leave – Venture Labs'
 seoDescription: 'What happens to experience when the most experienced technician leaves? Where knowledge gets lost and three ways to capture it before it is missing.'
-order: 2
+order: 202
 title: "Securing maintenance knowledge: what happens when the experienced technician leaves?"
 excerpt: "What happens to experience when the most experienced maintenance technician leaves? Where knowledge gets lost and three ways to capture it before it is missing."
 topicSlug: "ai-automation"
@@ -12,6 +12,8 @@ readTime: "5 min read"
 featured: false
 publishedDate: "November 23, 2026"  # prüfen: publication date is set by Christian at go-live; this follows the SEO plan's weekly schedule. The plan foresees a story for this article with Christian's approval and without customer names: none is included here on purpose
 author: "VentureLabs Team"
+image: "/uploads/blog/wartungswissen-sichern.svg"  # Grafik: Venture Labs, reduziert, Linien weiß auf dunkel
+imageAlt: "Minimal graphic: a gear and a QR code"
 content:
   - type: "paragraph"
     text: "Every company with machines has someone who knows everything: why this machine runs differently in the cold, which screw is never tightened by the manual, where the spare-part supplier actually is. As long as this person is there, it hardly shows. When they leave, a piece of the business is suddenly missing."

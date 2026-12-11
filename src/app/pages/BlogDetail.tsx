@@ -1,4 +1,4 @@
-import { useEffect, useRef } from "react";
+import { useEffect, useRef, useState } from "react";
 import { useParams, Link, Navigate } from "react-router";
 import { motion } from "motion/react";
 import { ArrowLeft, ArrowRight, ChevronDown, Code2, Building2, Palette, Bot } from "lucide-react";
@@ -6,7 +6,12 @@ import { useTranslation } from "react-i18next";
 import { Navbar } from "@/app/components/Navbar";
 import { Footer } from "@/app/components/Footer";
 import { useLocale } from "@/app/locale";
-import { useBlogDetail, isWissenPost } from "@/data/content";
+import { postDateIso } from "@/data/postDate";
+import { useBlogData, useBlogDetail, isWissenPost } from "@/data/content";
+import { NormalPostCard } from "@/app/pages/Blog";
+import { PulseLines } from "@/app/components/ui/PulseLines";
+import { ArticleExpertSection } from "@/app/components/ArticleExpertSection";
+import { PulseCheckModal } from "@/app/components/PulseCheckModal";
 import type { BlogContentBlock } from "@/data/de/blog";
 import { CTAS, EVENTS, PLACEMENTS, trackEvent } from "@/app/analytics";
 
@@ -50,6 +55,8 @@ export function BlogDetail({ section = "blog" }: { section?: "blog" | "wissen" }
   const { localizedPath, lang } = useLocale();
   const glowRef = useRef<HTMLDivElement>(null);
   const post = useBlogDetail(slug);
+  const allPosts = useBlogData();
+  const [quizPlacement, setQuizPlacement] = useState<string | null>(null);
 
   useEffect(() => {
     window.scrollTo(0, 0);
@@ -81,6 +88,15 @@ export function BlogDetail({ section = "blog" }: { section?: "blog" | "wissen" }
   }
 
   const accent = topicAccent[post.topicSlug] ?? "#8129ff";
+  // Three more blog posts under every blog article: same topic first, then the list order (newest first).
+  const related =
+    section === "blog"
+      ? [...allPosts.filter((p) => p.slug !== post.slug && p.topicSlug === post.topicSlug), ...allPosts.filter((p) => p.slug !== post.slug && p.topicSlug !== post.topicSlug)].slice(0, 3)
+      : [];
+  // The main phrase of the headline (everything before the first colon) gets the colourful underline.
+  const colon = post.title.indexOf(": ");
+  const titleKey = colon > 0 ? post.title.slice(0, colon) : "";
+  const titleRest = colon > 0 ? post.title.slice(colon) : "";
   const headings = post.content
     .filter((block) => block.type === "heading")
     .map((block) => ({ text: block.text, id: slugify(block.text) }));
@@ -102,7 +118,15 @@ export function BlogDetail({ section = "blog" }: { section?: "blog" | "wissen" }
         aria-hidden
       />
       <Navbar />
-      <section className="pt-40 pb-24 px-6 lg:px-12 max-w-[1200px] mx-auto">
+      {/* moving lines behind the headline, full width */}
+      <div
+        className="pointer-events-none absolute inset-x-0 top-0 h-[520px] overflow-hidden"
+        style={{ maskImage: "linear-gradient(to bottom, #000 55%, transparent)", WebkitMaskImage: "linear-gradient(to bottom, #000 55%, transparent)" }}
+        aria-hidden
+      >
+        <PulseLines accent={accent} intensity={0.7} className="absolute left-0 top-[90px] h-[380px] w-full" />
+      </div>
+      <section className="relative pt-40 pb-24 px-6 lg:px-12 max-w-[1200px] mx-auto">
         <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6 }}>
           {post.draft && (
             <p
@@ -127,7 +151,14 @@ export function BlogDetail({ section = "blog" }: { section?: "blog" | "wissen" }
             className="font-semibold text-white leading-[110%] mb-12 max-w-4xl"
             style={{ fontSize: "var(--text-hero)" }}
           >
-            {post.title}
+            {titleKey ? (
+              <>
+                <span className="headline-underline">{titleKey}</span>
+                {titleRest}
+              </>
+            ) : (
+              post.title
+            )}
           </h1>
 
           <div className="grid grid-cols-1 lg:grid-cols-[260px_1fr] gap-12">
@@ -153,7 +184,7 @@ export function BlogDetail({ section = "blog" }: { section?: "blog" | "wissen" }
                     {t("blog.publishedLabel")}
                   </p>
                   <p className="text-white/80" style={{ fontSize: "var(--text-small)" }}>
-                    {post.publishedDate}
+                    <time dateTime={postDateIso(post.publishedDate) || undefined}>{post.publishedDate}</time>
                   </p>
                 </div>
                 <div>
@@ -199,10 +230,14 @@ export function BlogDetail({ section = "blog" }: { section?: "blog" | "wissen" }
             <div className="flex flex-col gap-8 min-w-0">
               {post.image ? (
                 <div className="relative isolate w-full h-[280px] lg:h-[360px] overflow-hidden rounded-2xl">
-                  <img src={post.image} alt={post.imageAlt} width={1600} height={900} className="h-full w-full object-cover grayscale brightness-90" />
+                  <img src={post.image} alt={post.imageAlt} width={1600} height={900} className={`h-full w-full object-cover ${post.image.endsWith(".svg") ? "" : "grayscale brightness-90"}`} />
                   {/* very light purple tint over the desaturated photo */}
-                  <div className="absolute inset-0 bg-[#8129ff] opacity-[0.14] mix-blend-color" aria-hidden />
-                  <div className="absolute inset-0 bg-[#8129ff]/[0.04]" aria-hidden />
+                  {!post.image.endsWith(".svg") && (
+                    <>
+                      <div className="absolute inset-0 bg-[#8129ff] opacity-[0.14] mix-blend-color" aria-hidden />
+                      <div className="absolute inset-0 bg-[#8129ff]/[0.04]" aria-hidden />
+                    </>
+                  )}
                 </div>
               ) : (
                 <div
@@ -217,6 +252,23 @@ export function BlogDetail({ section = "blog" }: { section?: "blog" | "wissen" }
                   </div>
                 </div>
               )}
+
+              <aside className="flex max-w-3xl flex-col gap-3 rounded-xl border border-white/10 bg-white/[0.03] p-6" aria-label={t("blog.intro.label")}>
+                <span className="font-bold uppercase tracking-[0.18em] text-[#a26bff]" style={{ fontSize: "var(--text-small)" }}>
+                  {t("blog.intro.label")}
+                </span>
+                <p className="text-white/80 font-light leading-relaxed" style={{ fontSize: "var(--text-body)" }}>
+                  {t("blog.intro.text")}
+                </p>
+                <a
+                  href="#article-expert"
+                  className="inline-flex w-fit items-center gap-2 font-semibold text-[#a26bff] underline underline-offset-4 transition-opacity hover:opacity-80"
+                  style={{ fontSize: "var(--text-body)" }}
+                >
+                  {lang === "de" ? t("blog.intro.linkVideo") : t("blog.intro.linkSection")}
+                  <ArrowRight size={16} />
+                </a>
+              </aside>
 
               <div className="flex flex-col gap-6 max-w-3xl">
                 {groupBlocks(post.content).map((group, i) => {
@@ -316,7 +368,25 @@ export function BlogDetail({ section = "blog" }: { section?: "blog" | "wissen" }
           </div>
         </motion.div>
       </section>
+      <ArticleExpertSection onQuizOpen={setQuizPlacement} />
+      {related.length > 0 && (
+        <section className="px-6 lg:px-12 max-w-[1200px] mx-auto pb-24" aria-labelledby="more-articles">
+          <h2 id="more-articles" className="font-semibold text-white leading-tight mb-8" style={{ fontSize: "var(--text-h2)" }}>
+            {t("blog.moreArticles")}
+          </h2>
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            {related.map((p, i) => (
+              <NormalPostCard key={p.slug} post={p} index={i} />
+            ))}
+          </div>
+        </section>
+      )}
       <Footer />
+      <PulseCheckModal
+        open={quizPlacement !== null}
+        onOpenChange={(open) => !open && setQuizPlacement(null)}
+        placement={quizPlacement ?? PLACEMENTS.blogDetailPulse}
+      />
     </div>
   );
 }

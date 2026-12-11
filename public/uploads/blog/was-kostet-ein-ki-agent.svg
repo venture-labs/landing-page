@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" role="img">
+<defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#14183a"/><stop offset="1" stop-color="#1d1236"/></linearGradient><radialGradient id="l" cx="240" cy="150" r="760" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fda700" stop-opacity="0.26"/><stop offset="1" stop-color="#fda700" stop-opacity="0"/></radialGradient><pattern id="d" width="44" height="44" patternUnits="userSpaceOnUse"><circle cx="22" cy="22" r="1.6" fill="#fff" fill-opacity="0.07"/></pattern></defs>
+<rect width="1600" height="900" fill="url(#b)"/>
+<rect width="1600" height="900" fill="url(#l)"/>
+<rect width="1600" height="900" fill="url(#d)"/>
+<g fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+<line x1="800" y1="250" x2="800" y2="680" />
+<line x1="520" y1="330" x2="1080" y2="330" />
+<line x1="660" y1="680" x2="940" y2="680" />
+<path d="M520 330L440 520H600ZM1080 330L1000 520H1160Z"/>
+<path d="M430 520A90 40 0 0 0 610 520M990 520A90 40 0 0 0 1170 520"/>
+<circle cx="800" cy="250" r="14" fill="#fff" stroke="none"/>
+</g>
+</svg>

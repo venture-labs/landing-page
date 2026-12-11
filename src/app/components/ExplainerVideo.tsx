@@ -69,7 +69,7 @@ function whenIdle(cb: () => void): () => void {
   };
 }
 
-export function ExplainerVideo({ onQuizOpen }: { onQuizOpen: () => void }) {
+export function ExplainerVideo({ onQuizOpen, placement = PLACEMENTS.leistungenHero }: { onQuizOpen: () => void; placement?: string }) {
   const { t } = useTranslation();
   const { lang } = useLocale();
   const other: Locale = lang === "de" ? "en" : "de";
@@ -97,7 +97,7 @@ export function ExplainerVideo({ onQuizOpen }: { onQuizOpen: () => void }) {
   }, [mounted]);
 
   function start() {
-    trackEvent(EVENTS.videoPlayed, PLACEMENTS.leistungenHero);
+    trackEvent(EVENTS.videoPlayed, placement);
     halfFired.current = false;
     setPhase("playing");
     setMounted(true);
@@ -117,12 +117,12 @@ export function ExplainerVideo({ onQuizOpen }: { onQuizOpen: () => void }) {
     if (!v || halfFired.current || !v.duration) return;
     if (v.currentTime >= v.duration / 2) {
       halfFired.current = true;
-      trackEvent(EVENTS.video50, PLACEMENTS.leistungenHero);
+      trackEvent(EVENTS.video50, placement);
     }
   }
 
   function handleEnded() {
-    trackEvent(EVENTS.videoCompleted, PLACEMENTS.leistungenHero);
+    trackEvent(EVENTS.videoCompleted, placement);
     setPhase("ended");
   }
 

@@ -3,7 +3,7 @@ slug: "no-code-vs-custom"
 language: "de"
 seoTitle: 'No-Code vs. Custom: Wann sich was lohnt – Venture Labs'
 seoDescription: 'No-Code-Tools werden immer mächtiger – aber sie sind nicht immer die richtige Wahl. Eine ehrliche Einordnung, wann No-Code zur Sackgasse wird.'
-order: 5
+order: 205
 title: "No-Code vs. Custom Development: Wann sich was lohnt"
 excerpt: "No-Code-Tools werden immer mächtiger – aber sie sind nicht immer die richtige Wahl. Eine ehrliche Einordnung."
 topicSlug: "ai-products"
@@ -12,6 +12,8 @@ readTime: "4 Min. Lesezeit"
 featured: false
 publishedDate: "3. Juni 2026"
 author: "VentureLabs Team"
+image: "/uploads/blog/no-code-vs-custom.svg"  # Grafik: Venture Labs, reduziert, Linien weiß auf dunkel
+imageAlt: "Reduzierte Grafik: gestapelte Bausteine und Code-Klammern"
 content:
   - type: "paragraph"
     text: "No-Code-Tools sind heute mächtig genug, um ganze Produkte zu bauen – zumindest auf den ersten Blick. Die eigentliche Frage ist nicht, ob No-Code funktioniert, sondern wann es die richtige Wahl ist und wann es zur Sackgasse wird."

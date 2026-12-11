@@ -3,7 +3,7 @@ slug: "design-systems-hebel"
 language: "en"
 seoTitle: 'Design systems: the underrated growth lever – Venture Labs'
 seoDescription: 'A good design system doesn''t just save time in design – it speeds up development too. Here''s how to build one people actually use.'
-order: 3
+order: 203
 title: "Design systems: the underrated lever for faster growth"
 excerpt: "A good design system doesn't just save time in design – it speeds up development too. Here's how to build one people actually use."
 topicSlug: "ai-experience"
@@ -12,6 +12,8 @@ readTime: "5 min read"
 featured: false
 publishedDate: "February 9, 2026"
 author: "VentureLabs Team"
+image: "/uploads/blog/design-systems-hebel.svg"  # Grafik: Venture Labs, reduziert, Linien weiß auf dunkel
+imageAlt: "Minimal graphic: a grid of building blocks, one highlighted"
 content:
   - type: "paragraph"
     text: "A design system is often treated as the design team's job — a nice-to-have for consistency. But its biggest effect usually isn't visible in the design at all. It shows up in how fast a team can build anything in the first place."
