@@ -33,3 +33,12 @@
   for = "/email/*"
   [headers.values]
     Cache-Control = "public, max-age=604800"
+
+# Kill switch for a service worker an earlier version of the site left in
+# visitors' browsers (see public/sw.js). It must never be cached, otherwise
+# the old worker is never replaced.
+[[headers]]
+  for = "/sw.js"
+  [headers.values]
+    Cache-Control = "no-cache, no-store, must-revalidate"
+    Content-Type = "text/javascript; charset=utf-8"

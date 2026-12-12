@@ -65,7 +65,7 @@ export const caseDetailsMap: Record<string, CaseDetail> = {
     "category": "Design systems & UX tools",
     "heroHeadline": "The tool for perfect briefings",
     "heroSubline": "A scalable tool for efficient briefings, clean processes, and strategic clarity — designed in 6 weeks.",
-    "heroImage": "/uploads/cases/brylliant-card.png",
+    "heroImage": "/uploads/cases/brylliant-card.webp",
     "description": "Brylliant is a briefing tool that puts agencies and clients on the same page. We rethought the interface and workflow from scratch so briefings are no longer a matter of luck.",
     "background": "Briefings used to run through unstructured documents and email threads. Important information got lost, and follow-up questions cost time and nerves on both sides.",
     "problem": "Inconsistent briefing formats, missing required fields, many rounds of follow-up questions, no central place for status and approvals, growing frustration on both client and agency side.",
@@ -85,7 +85,7 @@ export const caseDetailsMap: Record<string, CaseDetail> = {
       }
     ],
     "mockupImages": [
-      "/uploads/cases/brylliant-card.png"
+      "/uploads/cases/brylliant-card.webp"
     ]
   },
   "moerschen": {
@@ -165,7 +165,7 @@ export const caseDetailsMap: Record<string, CaseDetail> = {
     "category": "Website relaunch & branding",
     "heroHeadline": "New look, new impact",
     "heroSubline": "A website relaunch that drops old structures and brings brand, design, and content up to date.",
-    "heroImage": "/uploads/cases/neuer-look-card.png",
+    "heroImage": "/uploads/cases/neuer-look-card.webp",
     "description": "The existing website no longer matched the company's current presence. We rethought design, structure, and content from scratch and delivered it on a clear timeline.",
     "background": "The old site had grown organically over the years, looked visually outdated, and reflected neither the current offering nor the brand positioning.",
     "problem": "Outdated design, confusing navigation, stale content, no recognizable brand identity, no clear call to action for visitors.",
@@ -185,7 +185,7 @@ export const caseDetailsMap: Record<string, CaseDetail> = {
       }
     ],
     "mockupImages": [
-      "/uploads/cases/neuer-look-card.png"
+      "/uploads/cases/neuer-look-card.webp"
     ]
   },
   "creator-studios": {
@@ -196,7 +196,7 @@ export const caseDetailsMap: Record<string, CaseDetail> = {
     "category": "Website & booking platform",
     "heroHeadline": "Turning ideas into trends",
     "heroSubline": "A new website for Creator Studio that lets creatives book their space in Düsseldorf directly online.",
-    "heroImage": "/uploads/cases/animation-card.png",
+    "heroImage": "/uploads/cases/animation-card.webp",
     "description": "For Creator Studio, a photo studio in Düsseldorf, we built a new website with direct space booking. The goal was a reduced, high-quality look that puts the spaces themselves front and center and turns inquiries into real bookings.",
     "background": "Inquiries for the studio used to run entirely through email and Instagram. There was no central view of availability, and prospects often had to exchange several messages before a booking was confirmed.",
     "problem": "No way to book online, unclear availability, high manual effort for every inquiry, no clear presentation of spaces and equipment.",
@@ -216,7 +216,7 @@ export const caseDetailsMap: Record<string, CaseDetail> = {
       }
     ],
     "mockupImages": [
-      "/uploads/cases/animation-card.png"
+      "/uploads/cases/animation-card.webp"
     ]
   },
   "scanservice": {
@@ -227,7 +227,7 @@ export const caseDetailsMap: Record<string, CaseDetail> = {
     "category": "Digital service platform",
     "heroHeadline": "Your scan, your order",
     "heroSubline": "A platform that lets customers submit documents, have them digitized, and find them again anytime.",
-    "heroImage": "/uploads/cases/scanservice-card.png",
+    "heroImage": "/uploads/cases/scanservice-card.webp",
     "description": "For a document scanning service, we built a digital platform where customers submit orders, track their status, and manage their digitized documents in one structured place.",
     "background": "Orders and inquiries used to run entirely over phone and email. Customers had no visibility into the processing status of their orders.",
     "problem": "Manual order intake, no transparency on processing status, time-consuming phone and email communication, no central storage for digitized documents.",
@@ -247,7 +247,7 @@ export const caseDetailsMap: Record<string, CaseDetail> = {
       }
     ],
     "mockupImages": [
-      "/uploads/cases/scanservice-card.png"
+      "/uploads/cases/scanservice-card.webp"
     ]
   }
 };

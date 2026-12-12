@@ -12,11 +12,11 @@ stats:
   - "Structured templates & guided briefings"
   - "2x faster briefing approvals"
   - "95% fewer follow-up questions from agencies"
-image: "/uploads/cases/brylliant-card.png"
+image: "/uploads/cases/brylliant-card.webp"
 category: "Design systems & UX tools"
 heroHeadline: "The tool for perfect briefings"
 heroSubline: "A scalable tool for efficient briefings, clean processes, and strategic clarity — designed in 6 weeks."
-heroImage: "/uploads/cases/brylliant-card.png"
+heroImage: "/uploads/cases/brylliant-card.webp"
 description: "Brylliant is a briefing tool that puts agencies and clients on the same page. We rethought the interface and workflow from scratch so briefings are no longer a matter of luck."
 background: "Briefings used to run through unstructured documents and email threads. Important information got lost, and follow-up questions cost time and nerves on both sides."
 problem: "Inconsistent briefing formats, missing required fields, many rounds of follow-up questions, no central place for status and approvals, growing frustration on both client and agency side."
@@ -29,5 +29,5 @@ detailStats:
   - value: "+60%"
     label: "higher user satisfaction"
 mockupImages:
-  - "/uploads/cases/brylliant-card.png"
+  - "/uploads/cases/brylliant-card.webp"
 ---

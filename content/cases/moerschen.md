@@ -12,7 +12,7 @@ stats:
   - "45 % mehr Kontaktanfragen über die Website"
   - "Nutzer finden Ansprechpersonen 2× schneller als vorher"
   - "8 Wochen vom Kickoff bis Livegang"
-image: "/uploads/cases/moerschen-card.png"
+image: "/uploads/cases/moerschen-card.webp"
 category: "Website-Relaunch & Company Building"
 heroHeadline: "Vom Relaunch zur Leadmaschine"
 heroSubline: "Website-Relaunch mit klarer Nutzerführung und neuer Kommunikationsstrategie – in 8 Wochen live."

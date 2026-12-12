@@ -27,7 +27,7 @@ export const featuredCases: FeaturedCase[] = [
       "Launch in 16 Wochen",
       "95% Kundenzufriedenheit"
     ],
-    "image": "/uploads/cases/tap2link-card.png"
+    "image": "/uploads/cases/tap2link-card.webp"
   },
   {
     "slug": "brylliant",
@@ -39,7 +39,7 @@ export const featuredCases: FeaturedCase[] = [
       "2x schnellere Briefing-Freigaben",
       "95 % weniger Rückfragen von Agenturen"
     ],
-    "image": "/uploads/cases/brylliant-card.png"
+    "image": "/uploads/cases/brylliant-card.webp"
   },
   {
     "slug": "moerschen",
@@ -51,7 +51,7 @@ export const featuredCases: FeaturedCase[] = [
       "Nutzer finden Ansprechpersonen 2× schneller als vorher",
       "8 Wochen vom Kickoff bis Livegang"
     ],
-    "image": "/uploads/cases/moerschen-card.png"
+    "image": "/uploads/cases/moerschen-card.webp"
   },
   {
     "slug": "machinemaster",
@@ -72,18 +72,18 @@ export const gridCases: GridCase[] = [
     "slug": "neuer-look",
     "title": "Neuer Look, neue Webseite",
     "subtitle": "Ein kompletter Webseiten-Relaunch für einen frischen Markenauftritt in wenigen Wochen.",
-    "image": "/uploads/cases/neuer-look-card.png"
+    "image": "/uploads/cases/neuer-look-card.webp"
   },
   {
     "slug": "creator-studios",
     "title": "Creator Studio – Buchungsplattform für kreative Räume",
     "subtitle": "Eine reduzierte Booking-Website für ein Fotostudio in Düsseldorf, die Anfragen in direkte Buchungen verwandelt.",
-    "image": "/uploads/cases/animation-card.png"
+    "image": "/uploads/cases/animation-card.webp"
   },
   {
     "slug": "scanservice",
     "title": "Dein ScanService",
     "subtitle": "Eine digitale Plattform, die das Scannen und Verwalten von Dokumenten so einfach macht wie nie.",
-    "image": "/uploads/cases/scanservice-card.png"
+    "image": "/uploads/cases/scanservice-card.webp"
   }
 ];

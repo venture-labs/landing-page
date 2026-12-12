@@ -12,7 +12,7 @@ stats:
   - "45% more contact inquiries via the website"
   - "Users find the right contact 2× faster than before"
   - "8 weeks from kickoff to launch"
-image: "/uploads/cases/moerschen-card.png"
+image: "/uploads/cases/moerschen-card.webp"
 category: "Website relaunch & company building"
 heroHeadline: "From relaunch to lead machine"
 heroSubline: "Website relaunch with clear user guidance and a new communication strategy — live in 8 weeks."

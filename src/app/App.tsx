@@ -1,5 +1,5 @@
-import type { ReactNode } from "react";
-import { BrowserRouter, Routes, Route, Navigate, useLocation, useParams } from "react-router";
+import { useEffect, type ReactNode } from "react";
+import { BrowserRouter, Routes, Route, Navigate, useLocation, useNavigationType, useParams } from "react-router";
 import { LangGuard, DEFAULT_LOCALE } from "./locale";
 import { ErrorBoundary } from "./components/ErrorBoundary";
 import { Leistungen } from "./pages/Leistungen";
@@ -27,6 +27,22 @@ function LeistungenSlugPage() {
   return landing ? <SeoLanding page={landing} /> : <LeistungenDetail />;
 }
 
+/**
+ * A new page starts at the top. Back/forward (POP) is left to the browser, which
+ * restores the old position; a #hash that points at an element is left to the
+ * anchor link. Runs on the client only (effects do not run during prerender).
+ */
+function ScrollToTop() {
+  const { pathname, hash } = useLocation();
+  const navigationType = useNavigationType();
+  useEffect(() => {
+    if (navigationType === "POP") return;
+    if (hash && hash !== "#top" && document.getElementById(decodeURIComponent(hash.slice(1)))) return;
+    window.scrollTo({ top: 0, left: 0, behavior: "auto" });
+  }, [pathname, hash, navigationType]);
+  return null;
+}
+
 function RoutedErrorBoundary({ children }: { children: ReactNode }) {
   const location = useLocation();
   const lang = location.pathname.startsWith("/en") ? "en" : "de";
@@ -52,6 +68,7 @@ function LegacyRedirect({ to }: { to: string }) {
 export function AppRoutes() {
   return (
     <RoutedErrorBoundary>
+      <ScrollToTop />
       <Routes>
         <Route path="/" element={<Navigate to={`/${DEFAULT_LOCALE}`} replace />} />
         <Route

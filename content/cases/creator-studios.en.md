@@ -7,11 +7,11 @@ order: 6
 title: "Creator Studio – booking platform for creative spaces"
 subtitle: "A minimal booking website for a photo studio in Düsseldorf that turns inquiries into direct bookings."
 featured: false
-image: "/uploads/cases/animation-card.png"
+image: "/uploads/cases/animation-card.webp"
 category: "Website & booking platform"
 heroHeadline: "Turning ideas into trends"
 heroSubline: "A new website for Creator Studio that lets creatives book their space in Düsseldorf directly online."
-heroImage: "/uploads/cases/animation-card.png"
+heroImage: "/uploads/cases/animation-card.webp"
 description: "For Creator Studio, a photo studio in Düsseldorf, we built a new website with direct space booking. The goal was a reduced, high-quality look that puts the spaces themselves front and center and turns inquiries into real bookings."
 background: "Inquiries for the studio used to run entirely through email and Instagram. There was no central view of availability, and prospects often had to exchange several messages before a booking was confirmed."
 problem: "No way to book online, unclear availability, high manual effort for every inquiry, no clear presentation of spaces and equipment."
@@ -24,5 +24,5 @@ detailStats:
   - value: "100%"
     label: "of bookings made directly online"
 mockupImages:
-  - "/uploads/cases/animation-card.png"
+  - "/uploads/cases/animation-card.webp"
 ---
