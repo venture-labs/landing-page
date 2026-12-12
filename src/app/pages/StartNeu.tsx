@@ -570,7 +570,7 @@ function ClusterStage({ p }: { p: MotionValue<number> }) {
     >
       <motion.div style={{ opacity: ringOpacity, rotate: ringRotate }} className="absolute inset-[4%] rounded-full border-2 border-dashed border-white/20" aria-hidden />
       <motion.div style={{ opacity: ringOpacity }} className="absolute inset-[16%] rounded-full" aria-hidden>
-        <div className="h-full w-full rounded-full blur-3xl" style={{ background: `radial-gradient(circle, ${PURPLE}44 0%, transparent 70%)` }} />
+        <div className="h-full w-full rounded-full" style={{ background: `radial-gradient(circle, ${PURPLE}44 0%, transparent 70%)` }} />
       </motion.div>
       {INTRO_TOOLS.map((t, i) => (
         <ToolNode key={i} p={p} name={COPY.intro.tools[i]} Icon={t.icon} accent={t.accent} angle={-90 + i * 60} i={i} />
@@ -696,17 +696,20 @@ function ScrollIntro({ onQuiz }: { onQuiz: () => void }) {
       <div className="sticky top-0 h-screen overflow-hidden">
         <div className="pointer-events-none absolute inset-0" aria-hidden>
           <motion.div
-            className="absolute left-[-300px] top-[-200px] h-[800px] w-[800px] rounded-full bg-[#8129ff]/15 blur-[120px]"
+            className="absolute left-[-400px] top-[-300px] h-[1000px] w-[1000px] rounded-full"
+            style={{ background: "radial-gradient(closest-side, rgba(129,41,255,0.17), rgba(129,41,255,0))" }}
             animate={{ x: [0, 220, 80, 0], y: [0, 120, 260, 0] }}
             transition={{ duration: 18, repeat: Infinity, ease: "easeInOut" }}
           />
           <motion.div
-            className="absolute bottom-[-200px] right-[-200px] h-[600px] w-[600px] rounded-full bg-[#a318f8]/12 blur-[100px]"
+            className="absolute bottom-[-300px] right-[-300px] h-[800px] w-[800px] rounded-full"
+            style={{ background: "radial-gradient(closest-side, rgba(163,24,248,0.14), rgba(163,24,248,0))" }}
             animate={{ x: [0, -260, -100, 0], y: [0, -160, -40, 0] }}
             transition={{ duration: 22, repeat: Infinity, ease: "easeInOut" }}
           />
           <motion.div
-            className="absolute left-1/2 top-1/2 h-[420px] w-[420px] -translate-x-1/2 -translate-y-1/2 rounded-full bg-[#2b95f6]/10 blur-[110px]"
+            className="absolute left-1/2 top-1/2 h-[600px] w-[600px] -translate-x-1/2 -translate-y-1/2 rounded-full"
+            style={{ background: "radial-gradient(closest-side, rgba(43,149,246,0.12), rgba(43,149,246,0))" }}
             animate={{ scale: [1, 1.35, 1], opacity: [0.6, 1, 0.6] }}
             transition={{ duration: 6, repeat: Infinity, ease: "easeInOut" }}
           />
@@ -1405,7 +1408,8 @@ function Outro() {
   return (
     <section ref={ref} className="relative flex min-h-[80vh] items-center overflow-hidden bg-[#0e0d13] px-6 py-24 lg:px-12">
       <div className="pointer-events-none absolute inset-0" aria-hidden>
-        <div className="absolute bottom-[-300px] left-1/2 h-[700px] w-[1100px] -translate-x-1/2 rounded-full bg-[#8129ff]/15 blur-[140px]" />
+        <div className="absolute bottom-[-400px] left-1/2 h-[900px] w-[1400px] -translate-x-1/2 rounded-full"
+          style={{ background: "radial-gradient(closest-side, rgba(129,41,255,0.17), rgba(129,41,255,0))" }} />
       </div>
       <motion.p style={{ scale, opacity }} className={`relative mx-auto w-full max-w-[1400px] origin-left ${DISPLAY}`}>
         <span style={{ fontSize: SIZE_OUTRO }}>
