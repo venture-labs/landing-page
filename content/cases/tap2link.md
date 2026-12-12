@@ -12,7 +12,7 @@ stats:
   - "+230% Nutzerinteraktion"
   - "Launch in 16 Wochen"
   - "95% Kundenzufriedenheit"
-image: "/uploads/cases/tap2link-card.png"
+image: "/uploads/cases/tap2link-card.webp"
 category: "Digitale Kontakt- & Serviceecosysteme"
 heroHeadline: "Multifunktionale App für Events, Services & Teams"
 heroSubline: "Ein digitales Serviceportal für komplexe B2B-Prozesse in nur 8 Wochen."

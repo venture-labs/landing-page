@@ -377,21 +377,31 @@ export function BlogDetail({ section = "blog" }: { section?: "blog" | "wissen" }
                       </p>
                       {/* "Wer wir sind" sits after the intro paragraph, not before it */}
                       {i === 0 && (
-                        <aside className="flex max-w-3xl flex-col gap-3 rounded-xl border border-white/10 bg-white/[0.03] p-8" aria-label={t("blog.intro.label")}>
-                          <span className="font-bold uppercase tracking-[0.18em] text-[#a26bff]" style={{ fontSize: "var(--text-small)" }}>
-                            {t("blog.intro.label")}
-                          </span>
-                          <p className="text-white/80 font-light leading-relaxed" style={{ fontSize: "var(--text-body)" }}>
-                            {t("blog.intro.text")}
-                          </p>
-                          <a
-                            href="#article-expert"
-                            className="inline-flex w-fit items-center gap-2 font-semibold text-[#a26bff] underline underline-offset-4 transition-opacity hover:opacity-80"
-                            style={{ fontSize: "var(--text-body)" }}
-                          >
-                            {lang === "de" ? t("blog.intro.linkVideo") : t("blog.intro.linkSection")}
-                            <ArrowRight size={16} />
-                          </a>
+                        <aside className="flex max-w-3xl flex-col gap-5 rounded-xl border border-white/10 bg-white/[0.03] p-8 sm:flex-row sm:items-start" aria-label={t("blog.intro.label")}>
+                          <img
+                            src="/video/christian-thumb.webp"
+                            alt="Christian Wenzel"
+                            width={80}
+                            height={80}
+                            loading="lazy"
+                            className="h-20 w-20 shrink-0 rounded-full object-cover ring-2 ring-[#8129ff]/50"
+                          />
+                          <div className="flex min-w-0 flex-col gap-3">
+                            <span className="font-bold uppercase tracking-[0.18em] text-[#a26bff]" style={{ fontSize: "var(--text-small)" }}>
+                              {t("blog.intro.label")}
+                            </span>
+                            <p className="text-white/80 font-light leading-relaxed" style={{ fontSize: "var(--text-body)" }}>
+                              {t("blog.intro.text")}
+                            </p>
+                            <a
+                              href="#article-expert"
+                              className="inline-flex w-fit items-center gap-2 font-semibold text-[#a26bff] underline underline-offset-4 transition-opacity hover:opacity-80"
+                              style={{ fontSize: "var(--text-body)" }}
+                            >
+                              {lang === "de" ? t("blog.intro.linkVideo") : t("blog.intro.linkSection")}
+                              <ArrowRight size={16} />
+                            </a>
+                          </div>
                         </aside>
                       )}
                     </Fragment>

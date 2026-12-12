@@ -65,7 +65,7 @@ export const caseDetailsMap: Record<string, CaseDetail> = {
     "category": "Design Systeme & UX-Tools",
     "heroHeadline": "Das Tool für perfekte Briefings",
     "heroSubline": "Ein skalierbares Tool für effiziente Briefings, saubere Prozesse und strategische Klarheit – designed in 6 Wochen.",
-    "heroImage": "/uploads/cases/brylliant-card.png",
+    "heroImage": "/uploads/cases/brylliant-card.webp",
     "description": "Brylliant ist ein Briefing-Tool, das Agenturen und Kunden auf eine gemeinsame Grundlage bringt. Wir haben Interface und Workflow von Grund auf neu gedacht, damit Briefings nicht mehr Glückssache sind.",
     "background": "Briefings liefen bisher über unstrukturierte Dokumente und E-Mail-Ketten. Wichtige Informationen gingen verloren, Rückfragen kosteten Zeit und Nerven auf beiden Seiten.",
     "problem": "Uneinheitliche Briefing-Formate, fehlende Pflichtfelder, viele Rückfragerunden, kein zentraler Ort für Status und Freigaben, wachsender Frust bei Kunden und Agenturen.",
@@ -85,7 +85,7 @@ export const caseDetailsMap: Record<string, CaseDetail> = {
       }
     ],
     "mockupImages": [
-      "/uploads/cases/brylliant-card.png"
+      "/uploads/cases/brylliant-card.webp"
     ]
   },
   "moerschen": {
@@ -165,7 +165,7 @@ export const caseDetailsMap: Record<string, CaseDetail> = {
     "category": "Website-Relaunch & Branding",
     "heroHeadline": "Neuer Look, neue Wirkung",
     "heroSubline": "Ein Website-Relaunch, der alte Strukturen abwirft und Marke, Design und Inhalte auf den aktuellen Stand bringt.",
-    "heroImage": "/uploads/cases/neuer-look-card.png",
+    "heroImage": "/uploads/cases/neuer-look-card.webp",
     "description": "Die bestehende Webseite passte nicht mehr zum heutigen Auftritt des Unternehmens. Wir haben Design, Struktur und Inhalte von Grund auf neu gedacht und in einem klaren Zeitplan umgesetzt.",
     "background": "Die alte Seite war über Jahre gewachsen, wirkte optisch veraltet und spiegelte weder aktuelle Leistungen noch die Markenpositionierung wider.",
     "problem": "Veraltetes Design, unübersichtliche Navigation, Inhalte nicht mehr aktuell, fehlender Wiedererkennungswert, keine klare Handlungsaufforderung für Besucher.",
@@ -185,7 +185,7 @@ export const caseDetailsMap: Record<string, CaseDetail> = {
       }
     ],
     "mockupImages": [
-      "/uploads/cases/neuer-look-card.png"
+      "/uploads/cases/neuer-look-card.webp"
     ]
   },
   "creator-studios": {
@@ -196,7 +196,7 @@ export const caseDetailsMap: Record<string, CaseDetail> = {
     "category": "Website & Buchungsplattform",
     "heroHeadline": "Turning ideas into trends",
     "heroSubline": "Eine neue Website für Creator Studio, mit der Kreative ihren Raum in Düsseldorf direkt online buchen können.",
-    "heroImage": "/uploads/cases/animation-card.png",
+    "heroImage": "/uploads/cases/animation-card.webp",
     "description": "Für Creator Studio, ein Fotostudio in Düsseldorf, haben wir eine neue Website mit direkter Raumbuchung entwickelt. Ziel war ein reduziertes, hochwertiges Erscheinungsbild, das die Räume selbst in den Mittelpunkt stellt und aus Anfragen echte Buchungen macht.",
     "background": "Anfragen für das Studio liefen bisher ausschließlich über E-Mail und Instagram. Es gab keine zentrale Übersicht über Verfügbarkeiten, und Interessenten mussten oft mehrere Nachrichten austauschen, bevor ein Termin feststand.",
     "problem": "Keine Möglichkeit zur Online-Buchung, unübersichtliche Verfügbarkeiten, hoher manueller Aufwand bei jeder Anfrage, keine klare Präsentation von Räumen und Ausstattung.",
@@ -216,7 +216,7 @@ export const caseDetailsMap: Record<string, CaseDetail> = {
       }
     ],
     "mockupImages": [
-      "/uploads/cases/animation-card.png"
+      "/uploads/cases/animation-card.webp"
     ]
   },
   "scanservice": {
@@ -227,7 +227,7 @@ export const caseDetailsMap: Record<string, CaseDetail> = {
     "category": "Digitale Serviceplattform",
     "heroHeadline": "Dein Scan, deine Ordnung",
     "heroSubline": "Eine Plattform, mit der Kunden Dokumente einreichen, digitalisieren lassen und jederzeit wiederfinden.",
-    "heroImage": "/uploads/cases/scanservice-card.png",
+    "heroImage": "/uploads/cases/scanservice-card.webp",
     "description": "Für einen Dokumenten-Scan-Service haben wir eine digitale Plattform entwickelt, über die Kunden Aufträge einreichen, den Status verfolgen und ihre digitalisierten Dokumente strukturiert verwalten können.",
     "background": "Bestellungen und Rückfragen liefen bisher per Telefon und E-Mail. Kunden hatten keinen Überblick über den Bearbeitungsstatus ihrer Aufträge.",
     "problem": "Manuelle Auftragsannahme, keine Transparenz über den Bearbeitungsstand, aufwendige Kommunikation per Telefon und E-Mail, keine zentrale Ablage für digitalisierte Dokumente.",
@@ -247,7 +247,7 @@ export const caseDetailsMap: Record<string, CaseDetail> = {
       }
     ],
     "mockupImages": [
-      "/uploads/cases/scanservice-card.png"
+      "/uploads/cases/scanservice-card.webp"
     ]
   }
 };
