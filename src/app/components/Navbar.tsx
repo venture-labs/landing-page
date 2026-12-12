@@ -104,7 +104,7 @@ export function Navbar() {
 
   return (
     <header className="fixed top-0 left-0 right-0 z-50">
-      <div className="absolute inset-0 bg-gradient-to-b from-[#0e0d13]/90 to-transparent backdrop-blur-[2px]" />
+      <div className="absolute inset-0 bg-gradient-to-b from-[#0e0d13]/90 to-transparent" />
       <nav className="relative max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-12 h-20 flex items-center justify-between gap-2">
         <Link
           to={{ pathname: localizedPath("/"), hash: "#top" }}
