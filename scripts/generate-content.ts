@@ -204,6 +204,8 @@ export interface ProcessStep {
   number: string;
   title: string;
   description: string;
+  /** Optional Check / Build / Care phase the step belongs to, shown as a small label. */
+  phase?: string;
 }
 
 export interface CaseStat {
@@ -217,6 +219,10 @@ export interface ServiceDetail {
   heroSubline: string;
   heroImage: string;
   tags: string[];
+  /** Homepage tool cards shown on the page, by their blog article slug (see src/app/components/ToolCards.tsx). */
+  toolCards: string[];
+  /** Heading of the tool card section; only used when toolCards is not empty. */
+  toolsSection?: { eyebrow: string; heading: string; intro: string };
   process: ProcessStep[];
   caseTitle: string;
   caseSlug: string;
@@ -229,8 +235,11 @@ export interface ServiceDetail {
   ctaButtonLabel: string;
   /** Optional extra text block after the process (e.g. "Kontrolle und Kosten"). */
   extra?: {
+    eyebrow: string;
     heading: string;
     paragraphs: string[];
+    /** Optional cards under the text, homepage style. */
+    cards: { title: string; body: string }[];
     bullets: string[];
     linkLabel: string;
     /** A path inside the site, without the locale prefix. */
@@ -245,10 +254,15 @@ export const serviceDetails: ServiceDetail[] = ${JSON.stringify(
         heroSubline: s.heroSubline,
         heroImage: s.heroImage,
         tags: s.tags ?? [],
+        toolCards: s.toolCards ?? [],
+        ...(s.toolsSection
+          ? { toolsSection: { eyebrow: s.toolsSection.eyebrow ?? "", heading: s.toolsSection.heading ?? "", intro: s.toolsSection.intro ?? "" } }
+          : {}),
         process: (s.process ?? []).map((p) => ({
           number: p!.number,
           title: p!.title,
           description: p!.description,
+          ...(p!.phase ? { phase: p!.phase } : {}),
         })),
         caseTitle: s.caseTitle,
         caseSlug: s.caseSlug,
@@ -265,8 +279,10 @@ export const serviceDetails: ServiceDetail[] = ${JSON.stringify(
         ...(s.extra
           ? {
               extra: {
+                eyebrow: s.extra.eyebrow ?? "",
                 heading: s.extra.heading,
                 paragraphs: s.extra.paragraphs ?? [],
+                cards: (s.extra.cards ?? []).map((c: any) => ({ title: c.title, body: c.body })),
                 bullets: s.extra.bullets ?? [],
                 linkLabel: s.extra.linkLabel ?? "",
                 linkHref: s.extra.linkHref ?? "",

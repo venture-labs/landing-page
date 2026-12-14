@@ -1,20 +1,29 @@
-import { useRef, useState, useEffect } from "react";
+import { useEffect, useState, type CSSProperties } from "react";
 import { useParams, Link } from "react-router";
-import { motion, useInView } from "motion/react";
-import { ArrowRight, Code2, Building2, Palette, Bot } from "lucide-react";
+import { motion, useReducedMotion } from "motion/react";
+import { ArrowRight, ArrowUpRight, Code2, Building2, Palette, Bot } from "lucide-react";
 import { useTranslation } from "react-i18next";
 import { Navbar } from "@/app/components/Navbar";
 import { Footer } from "@/app/components/Footer";
 import { CtaButton } from "@/app/components/ui/CtaButton";
 import { PulseCheckModal } from "@/app/components/PulseCheckModal";
 import { PulseLines, type PulseLinesProps } from "@/app/components/ui/PulseLines";
+import { BlogTeaser } from "@/app/components/BlogTeaser";
+import { DISPLAY, Reveal, SIZE_HERO, SIZE_SECTION, SectionHead, ToolCardGrid, onAccent } from "@/app/components/ToolCards";
 import { useServicesData, useServiceDetail } from "@/data/content";
+import type { ServiceDetail } from "@/data/de/serviceDetails";
 import { useLocale } from "@/app/locale";
 import { CTAS, EVENTS, PLACEMENTS, trackEvent } from "@/app/analytics";
 import { BOOKING_URL } from "@/app/links";
 
-
-/* ─── helpers ────────────────────────────────────────────────────────── */
+/**
+ * Service page (/:lang/leistungen/:slug). It sits between the homepage (one level up) and the blog articles
+ * (one level down), so it speaks the homepage's visual language: display type, an eyebrow over every section
+ * heading, rounded cards on one dark background. When the service lists `toolCards`, it shows the homepage
+ * tool cards, whose examples link down to their blog articles; the blog teaser shows that service's articles.
+ *
+ * Order: hero · tool cards · process · case · control (extra) · blog · next step · other services.
+ */
 
 const accentColors: Record<string, string> = {
   "ai-automation": "#fda700",
@@ -31,80 +40,113 @@ const signaturePresets: Record<string, PulseLinesProps["preset"]> = {
 };
 
 const iconMap: Record<string, React.ReactNode> = {
-  code: <Code2 size={20} strokeWidth={1.5} className="text-white" />,
-  grid: <Building2 size={20} strokeWidth={1.5} className="text-white" />,
-  palette: <Palette size={20} strokeWidth={1.5} className="text-white" />,
-  bot: <Bot size={20} strokeWidth={1.5} className="text-white" />,
+  code: <Code2 size={24} strokeWidth={2.25} />,
+  grid: <Building2 size={24} strokeWidth={2.25} />,
+  palette: <Palette size={24} strokeWidth={2.25} />,
+  bot: <Bot size={24} strokeWidth={2.25} />,
 };
+
+const SECTION = "bg-[#0e0d13] py-24";
+const INNER = "mx-auto flex max-w-[1400px] flex-col gap-14 px-6 lg:px-12";
+
+/** Card frame shared with the homepage tool and benefit tiles. */
+const CARD =
+  "group relative flex h-full flex-col gap-4 overflow-hidden rounded-3xl border border-white/10 bg-white/[0.02] p-8 transition-all duration-300 ease-out hover:-translate-y-1.5 hover:border-[color:var(--accent)] hover:shadow-[0_24px_60px_-24px_var(--accent)]";
+
+function CardGlow({ accent }: { accent: string }) {
+  return (
+    <div
+      aria-hidden
+      className="pointer-events-none absolute inset-0 opacity-0 transition-opacity duration-300 group-hover:opacity-100"
+      style={{ background: `radial-gradient(circle at 0% 0%, ${accent}33 0%, transparent 65%)` }}
+    />
+  );
+}
 
 /* ─── hero ───────────────────────────────────────────────────────────── */
 
-function DetailHero({ detail, accent, title }: { detail: any; accent: string; title?: string }) {
+function DetailHero({ detail, accent, title, onQuiz }: { detail: ServiceDetail; accent: string; title?: string; onQuiz: () => void }) {
   const { t } = useTranslation();
-  const { localizedPath } = useLocale();
   return (
-    <section className="relative pt-36 pb-0 bg-[#1E1C27] overflow-hidden">
-      {/* ambient glows */}
-      <div className="absolute inset-0 pointer-events-none">
+    <section className="relative overflow-hidden bg-[#0e0d13] pt-40">
+      {/* Ambient light as plain radial gradients: a large blur filter is too heavy on phones. */}
+      <div className="pointer-events-none absolute inset-0" aria-hidden>
         <div
-          className="absolute top-[-150px] left-[-200px] w-[800px] h-[800px] rounded-full blur-[140px]"
-          style={{ background: `${accent}18` }}
+          className="absolute left-[-300px] top-[-300px] h-[1000px] w-[1000px] rounded-full"
+          style={{ background: `radial-gradient(closest-side, ${accent}26, ${accent}00)` }}
         />
         <div
-          className="absolute top-[200px] right-[-100px] w-[500px] h-[500px] rounded-full blur-[120px]"
-          style={{ background: `${accent}10` }}
+          className="absolute right-[-200px] top-[150px] h-[700px] w-[700px] rounded-full"
+          style={{ background: `radial-gradient(closest-side, ${accent}14, ${accent}00)` }}
         />
       </div>
 
-      <div className="relative max-w-[1400px] mx-auto">
-        {/* ── TEXT BLOCK — padded, full width ── */}
+      <div className="relative mx-auto max-w-[1400px] px-6 lg:px-12">
         <motion.div
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.7, ease: [0.16, 1, 0.3, 1] }}
-          className="flex flex-col gap-8 px-6 lg:px-12 pb-12"
+          className="flex flex-col gap-8"
         >
           {title && (
-            <span
-              className="font-semibold uppercase tracking-wide"
-              style={{ fontSize: "var(--text-small)", color: accent }}
-            >
+            <span className="font-bold uppercase tracking-[0.25em]" style={{ fontSize: "var(--text-small)", color: accent }}>
               {title}
             </span>
           )}
-          <h1
-            className="font-semibold text-white leading-[1.05]"
-            style={{ fontSize: "var(--text-hero)" }}
-          >
+          <h1 className={`max-w-6xl ${DISPLAY}`} style={{ fontSize: SIZE_HERO }}>
             {detail.heroHeadline}
           </h1>
-          <p
-            className="text-white/60 font-light leading-relaxed max-w-2xl"
-            style={{ fontSize: "var(--text-body)" }}
-          >
+          <p className="max-w-2xl font-light leading-relaxed text-white/70" style={{ fontSize: "var(--text-body)" }}>
             {detail.heroSubline}
           </p>
-          <CtaButton
-            href={localizedPath("/kontakt")}
-            onClick={() => trackEvent(EVENTS.contactSent, PLACEMENTS.leistungenDetailHeroCta, CTAS.contact)}
-            backgroundColor={accent}
-          >
-            {t("leistungen.requestNow")}
-          </CtaButton>
+          <div className="flex flex-wrap gap-4">
+            <CtaButton onClick={onQuiz} backgroundColor={accent} textColor={onAccent(accent) === "#fff" ? "text-white" : "text-[#14131c]"} fontSize="var(--text-body)">
+              {t("leistungen.pulseCta")}
+            </CtaButton>
+            <a
+              href={BOOKING_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              onClick={() => trackEvent(EVENTS.callLinkClicked, PLACEMENTS.leistungenDetailHeroCta, CTAS.bookCall)}
+              className="inline-flex items-center gap-2 rounded-lg border border-white/15 bg-white/5 px-6 py-3 font-semibold text-white transition-all hover:bg-white/10"
+              style={{ fontSize: "var(--text-body)" }}
+            >
+              {t("leistungen.detail.bookCall")}
+            </a>
+          </div>
+          {detail.tags.length > 0 && (
+            <div className="flex flex-col gap-3 pt-4">
+              <span className="font-bold uppercase tracking-[0.2em] text-white/40" style={{ fontSize: "0.75rem" }}>
+                {t("leistungen.detail.scope")}
+              </span>
+              <ul className="flex flex-wrap gap-2">
+                {detail.tags.map((tag) => (
+                  <li
+                    key={tag}
+                    className="rounded-full border border-white/10 bg-white/[0.03] px-4 py-2 font-medium text-white/80"
+                    style={{ fontSize: "var(--text-small)" }}
+                  >
+                    {tag}
+                  </li>
+                ))}
+              </ul>
+            </div>
+          )}
         </motion.div>
 
-        {/* ── SIGNATURE — each service reads as its own waveform ── */}
+        {/* Signature: each service reads as its own waveform. */}
         <motion.div
           initial={{ opacity: 0, y: 40 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.9, delay: 0.25, ease: [0.16, 1, 0.3, 1] }}
-          className="px-6 lg:px-12 py-16"
+          className="py-12"
+          aria-hidden
         >
           <PulseLines
             preset={signaturePresets[detail.slug] ?? "ambient"}
             accent={accent}
             intensity={0.9}
-            className="w-full h-[220px] md:h-[300px] overflow-visible"
+            className="h-[160px] w-full overflow-visible md:h-[220px]"
           />
         </motion.div>
       </div>
@@ -112,350 +154,277 @@ function DetailHero({ detail, accent, title }: { detail: any; accent: string; ti
   );
 }
 
+/* ─── tool cards (from the homepage) ─────────────────────────────────── */
+
+function ToolsSection({ detail, accent, reduced }: { detail: ServiceDetail; accent: string; reduced: boolean }) {
+  if (detail.toolCards.length === 0 || !detail.toolsSection) return null;
+  const { eyebrow, heading, intro } = detail.toolsSection;
+  return (
+    <section id="anwendungsfaelle" className={`${SECTION} scroll-mt-24`}>
+      <div className={INNER}>
+        <Reveal>
+          <SectionHead eyebrow={eyebrow} heading={heading} intro={intro} eyebrowColor={accent} />
+        </Reveal>
+        <ToolCardGrid reduced={reduced} placement={PLACEMENTS.leistungenDetailToolCard} ids={detail.toolCards} accent={accent} />
+      </div>
+    </section>
+  );
+}
+
 /* ─── process ────────────────────────────────────────────────────────── */
 
-function ProcessStep({
-  step,
-  index,
-  accent,
-}: {
-  step: { number: string; title: string; description: string };
-  index: number;
-  accent: string;
-}) {
-  const ref = useRef(null);
-  const inView = useInView(ref, { once: true, margin: "-40px" });
-
-  return (
-    <motion.div
-      ref={ref}
-      initial={{ opacity: 0, y: 20 }}
-      animate={inView ? { opacity: 1, y: 0 } : {}}
-      transition={{ duration: 0.5, delay: index * 0.06 }}
-      className="border-t border-white/8"
-    >
-      <div className="flex items-center gap-8 py-7">
-        <span
-          className="font-semibold shrink-0 w-16 tabular-nums"
-          style={{ fontSize: "clamp(2.25rem, 3.75vw, 3.75rem)", color: accent }}
-        >
-          {step.number}
-        </span>
-        <h3
-          className="flex-1 font-semibold text-white"
-          style={{ fontSize: "var(--text-h3)" }}
-        >
-          {step.title}
-        </h3>
-      </div>
-      <div className="pl-20 pb-8">
-        <p
-          className="text-white/60 font-light leading-relaxed max-w-2xl"
-          style={{ fontSize: "var(--text-body)" }}
-        >
-          {step.description}
-        </p>
-      </div>
-    </motion.div>
-  );
-}
-
-function ProcessSection({
-  detail,
-  accent,
-}: {
-  detail: any;
-  accent: string;
-}) {
-  const ref = useRef(null);
-  const inView = useInView(ref, { once: true, margin: "-80px" });
+function ProcessSection({ detail, accent }: { detail: ServiceDetail; accent: string }) {
   const { t } = useTranslation();
-
+  if (detail.process.length === 0) return null;
   return (
-    <section className="bg-[#0e0d13] py-24" ref={ref}>
-      <div className="max-w-[1400px] mx-auto px-6 lg:px-12">
-        <motion.h2
-          initial={{ opacity: 0, y: 20 }}
-          animate={inView ? { opacity: 1, y: 0 } : {}}
-          transition={{ duration: 0.6 }}
-          className="font-semibold text-white mb-16 leading-[1.1]"
-          style={{ fontSize: "var(--text-section)" }}
-        >
-          {t("leistungen.processHeading")}
-        </motion.h2>
-        <div>
-          {detail.process.map((step: any, i: number) => (
-            <ProcessStep key={step.number} step={step} index={i} accent={accent} />
+    <section className={SECTION}>
+      <div className={INNER}>
+        <Reveal>
+          <SectionHead eyebrow={t("leistungen.detail.processEyebrow")} heading={t("leistungen.detail.processHeading")} eyebrowColor={accent} />
+        </Reveal>
+        <ol className="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-4">
+          {detail.process.map((step, i) => (
+            <Reveal key={step.number} delay={i * 0.06} className="h-full">
+              <li className={CARD} style={{ "--accent": accent } as CSSProperties}>
+                <CardGlow accent={accent} />
+                <span aria-hidden className="relative h-[3px] w-10 rounded-full transition-all duration-500 ease-out group-hover:w-full" style={{ backgroundColor: accent }} />
+                <div className="relative flex items-center justify-between gap-3">
+                  <span className="font-bold tabular-nums tracking-[-0.04em]" style={{ color: accent, fontSize: "clamp(2.5rem, 3.5vw, 3.5rem)", lineHeight: 1 }}>
+                    {step.number}
+                  </span>
+                  {step.phase && (
+                    <span
+                      className="rounded-full px-3 py-1 text-[0.7rem] font-bold uppercase tracking-[0.18em]"
+                      style={{ backgroundColor: `${accent}26`, color: accent }}
+                    >
+                      {step.phase}
+                    </span>
+                  )}
+                </div>
+                <h3 className="relative font-bold leading-tight tracking-[-0.02em] text-white" style={{ fontSize: "var(--text-h3)" }}>
+                  {step.title}
+                </h3>
+                <p className="relative font-light leading-relaxed text-white/60 transition-colors duration-300 group-hover:text-white/85" style={{ fontSize: "var(--text-small)" }}>
+                  {step.description}
+                </p>
+              </li>
+            </Reveal>
           ))}
-          <div className="border-t border-white/8" />
-        </div>
+        </ol>
       </div>
     </section>
   );
 }
 
-/* ─── case study ─────────────────────────────────────────────────────── */
+/* ─── case ───────────────────────────────────────────────────────────── */
 
-function CaseSection({ detail, accent }: { detail: any; accent: string }) {
-  const ref = useRef(null);
-  const inView = useInView(ref, { once: true, margin: "-80px" });
+function CaseSection({ detail, accent }: { detail: ServiceDetail; accent: string }) {
   const { t } = useTranslation();
   const { localizedPath } = useLocale();
-
+  if (!detail.caseSlug) return null;
+  const caseHref = localizedPath(`/cases/${detail.caseSlug}`);
   return (
-    <section className="bg-[#272530] py-24" ref={ref}>
-      <div className="max-w-[1400px] mx-auto px-6 lg:px-12">
-        <motion.p
-          initial={{ opacity: 0, y: 20 }}
-          animate={inView ? { opacity: 1, y: 0 } : {}}
-          transition={{ duration: 0.5 }}
-          className="font-semibold text-white mb-16"
-          style={{ fontSize: "var(--text-section)" }}
-        >
-          {t("leistungen.exampleCase")} {detail.caseTitle}
-        </motion.p>
+    <section className={SECTION}>
+      <div className={INNER}>
+        <div className="flex flex-wrap items-end justify-between gap-6">
+          <Reveal>
+            <SectionHead eyebrow={t("leistungen.detail.caseEyebrow")} heading={detail.caseTitle} eyebrowColor={accent} />
+          </Reveal>
+          <Link
+            to={localizedPath("/cases")}
+            className="group inline-flex items-center gap-2 font-semibold text-white/80 transition-colors hover:text-white"
+            style={{ fontSize: "var(--text-body)" }}
+          >
+            {t("leistungen.detail.caseAll")}
+            <ArrowRight size={18} className="transition-transform group-hover:translate-x-1" />
+          </Link>
+        </div>
 
-        {/* Stats row */}
-        <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          animate={inView ? { opacity: 1, y: 0 } : {}}
-          transition={{ duration: 0.5, delay: 0.1 }}
-          className="grid grid-cols-3 gap-0 mb-16 border border-white/8 rounded-xl overflow-hidden"
-        >
-          {detail.caseStats.map((stat: any, i: number) => (
-            <div
-              key={stat.label}
-              className={`flex flex-col gap-2 p-8 ${i < 2 ? "border-r border-white/8" : ""}`}
-            >
-              <span
-                className="font-semibold"
-                style={{ fontSize: "var(--text-hero)", color: accent }}
-              >
-                {stat.value}
-              </span>
-              <span
-                className="text-white/60 font-light"
-                style={{ fontSize: "var(--text-body)" }}
-              >
-                {stat.label}
+        <Reveal>
+          <Link
+            to={caseHref}
+            className="group grid grid-cols-1 overflow-hidden rounded-3xl border border-white/10 bg-white/[0.02] transition-all duration-300 hover:-translate-y-1.5 hover:border-[color:var(--accent)] lg:grid-cols-2"
+            style={{ "--accent": accent } as CSSProperties}
+          >
+            <div className="aspect-[4/3] overflow-hidden bg-black lg:aspect-auto">
+              <img
+                src={detail.caseImage}
+                alt=""
+                loading="lazy"
+                className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-[1.06]"
+              />
+            </div>
+            <div className="flex flex-col gap-6 p-8 md:p-12">
+              <h3 className="font-bold leading-tight tracking-[-0.02em] text-white" style={{ fontSize: "var(--text-h2)" }}>
+                {detail.caseSubtitle}
+              </h3>
+              <p className="font-light leading-relaxed text-white/60" style={{ fontSize: "var(--text-body)" }}>
+                {detail.caseDescription}
+              </p>
+              {detail.caseStats.length > 0 && (
+                <dl className="grid grid-cols-3 gap-3">
+                  {detail.caseStats.map((stat) => (
+                    <div key={stat.label} className="flex flex-col gap-1 rounded-2xl border border-white/10 bg-white/[0.03] p-4">
+                      <dt className="order-2 font-light leading-snug text-white/60" style={{ fontSize: "var(--text-small)" }}>
+                        {stat.label}
+                      </dt>
+                      <dd className="order-1 font-bold tracking-[-0.03em]" style={{ color: accent, fontSize: "clamp(1.5rem, 2.5vw, 2.5rem)", lineHeight: 1.1 }}>
+                        {stat.value}
+                      </dd>
+                    </div>
+                  ))}
+                </dl>
+              )}
+              <span className="mt-auto inline-flex items-center gap-1 pt-2 font-semibold text-white" style={{ fontSize: "var(--text-body)" }}>
+                {t("leistungen.viewCase")}
+                <ArrowUpRight size={18} className="transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
               </span>
             </div>
-          ))}
-        </motion.div>
-
-        {/* Image + text */}
-        <motion.div
-          initial={{ opacity: 0, y: 30 }}
-          animate={inView ? { opacity: 1, y: 0 } : {}}
-          transition={{ duration: 0.6, delay: 0.15 }}
-          className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center"
-        >
-          <div className="overflow-hidden rounded-xl">
-            <img
-              src={detail.caseImage}
-              alt={detail.caseTitle}
-              className="w-full h-[360px] object-cover"
-            />
-          </div>
-          <div className="flex flex-col gap-6">
-            <h3
-              className="font-semibold text-white leading-tight"
-              style={{ fontSize: "var(--text-h2)" }}
-            >
-              {detail.caseSubtitle}
-            </h3>
-            <p
-              className="text-white/60 font-light leading-relaxed"
-              style={{ fontSize: "var(--text-body)" }}
-            >
-              {detail.caseDescription}
-            </p>
-            <Link
-              to={localizedPath(`/cases/${detail.caseSlug}`)}
-              className="self-start inline-flex items-center gap-2 text-white/70 hover:text-white font-light transition-colors"
-              style={{ fontSize: "var(--text-body)" }}
-            >
-              {t("leistungen.viewCase")}
-              <ArrowRight size={14} />
-            </Link>
-          </div>
-        </motion.div>
+          </Link>
+        </Reveal>
       </div>
     </section>
   );
 }
 
-/* ─── extra text block (optional, e.g. "Kontrolle und Kosten") ───────── */
+/* ─── control and costs (optional extra block) ──────────────────────── */
 
-function ExtraSection({ detail, accent }: { detail: any; accent: string }) {
+function ExtraSection({ detail, accent }: { detail: ServiceDetail; accent: string }) {
   const { localizedPath } = useLocale();
   const extra = detail.extra;
   if (!extra) return null;
+  const [intro, ...rest] = extra.paragraphs;
   return (
-    <section className="bg-[#1c1a27] py-20">
-      <div className="max-w-[1400px] mx-auto px-6 lg:px-12 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12">
-        <h2
-          className="font-semibold text-white leading-tight lg:col-span-5"
-          style={{ fontSize: "var(--text-section)" }}
-        >
-          {extra.heading}
-        </h2>
-        <div className="lg:col-span-7 flex flex-col gap-5 min-w-0">
-          {extra.paragraphs.map((p: string) => (
-            <p key={p} className="text-white/70 font-light leading-relaxed" style={{ fontSize: "var(--text-body)" }}>
-              {p}
-            </p>
-          ))}
-          {extra.bullets.length > 0 && (
-            <ul className="flex flex-col gap-3">
-              {extra.bullets.map((b: string) => (
-                <li
-                  key={b}
-                  className="flex gap-3 text-white/80 font-light leading-relaxed"
-                  style={{ fontSize: "var(--text-body)" }}
-                >
-                  <span
-                    className="mt-[0.6em] h-2 w-2 shrink-0 rounded-full"
-                    style={{ backgroundColor: accent }}
-                    aria-hidden
-                  />
-                  <span>{b}</span>
-                </li>
-              ))}
-            </ul>
-          )}
-          {extra.linkHref && (
-            <Link
-              to={localizedPath(extra.linkHref)}
-              className="inline-flex items-center gap-2 w-fit font-semibold underline underline-offset-4 transition-opacity hover:opacity-80"
-              style={{ color: accent, fontSize: "var(--text-body)" }}
-            >
-              {extra.linkLabel} <ArrowRight size={16} />
-            </Link>
-          )}
-        </div>
+    <section className={SECTION}>
+      <div className={INNER}>
+        <Reveal>
+          <SectionHead eyebrow={extra.eyebrow || extra.heading} heading={extra.heading} intro={intro} eyebrowColor={accent} />
+        </Reveal>
+        {rest.map((p) => (
+          <p key={p} className="-mt-6 max-w-2xl font-light leading-relaxed text-white/60" style={{ fontSize: "var(--text-body)" }}>
+            {p}
+          </p>
+        ))}
+        {extra.cards.length > 0 && (
+          <div className="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-4">
+            {extra.cards.map((card, i) => (
+              <Reveal key={card.title} delay={i * 0.06} className="h-full">
+                <div className={CARD} style={{ "--accent": accent } as CSSProperties}>
+                  <CardGlow accent={accent} />
+                  <span aria-hidden className="relative h-[3px] w-10 rounded-full transition-all duration-500 ease-out group-hover:w-full" style={{ backgroundColor: accent }} />
+                  <h3 className="relative font-bold leading-tight tracking-[-0.02em] text-white" style={{ fontSize: "var(--text-h3)" }}>
+                    {card.title}
+                  </h3>
+                  <p className="relative font-light leading-relaxed text-white/60 transition-colors duration-300 group-hover:text-white/85" style={{ fontSize: "var(--text-small)" }}>
+                    {card.body}
+                  </p>
+                </div>
+              </Reveal>
+            ))}
+          </div>
+        )}
+        {extra.bullets.length > 0 && (
+          <ul className="flex max-w-3xl flex-col gap-3">
+            {extra.bullets.map((b) => (
+              <li key={b} className="flex gap-3 font-light leading-relaxed text-white/80" style={{ fontSize: "var(--text-body)" }}>
+                <span className="mt-[0.6em] h-2 w-2 shrink-0 rounded-full" style={{ backgroundColor: accent }} aria-hidden />
+                <span>{b}</span>
+              </li>
+            ))}
+          </ul>
+        )}
+        {extra.linkHref && (
+          <Link
+            to={localizedPath(extra.linkHref)}
+            className="group inline-flex w-fit items-center gap-2 font-semibold text-white/80 transition-colors hover:text-white"
+            style={{ fontSize: "var(--text-body)" }}
+          >
+            {extra.linkLabel}
+            <ArrowRight size={18} className="transition-transform group-hover:translate-x-1" style={{ color: accent }} />
+          </Link>
+        )}
       </div>
     </section>
   );
 }
 
-/* ─── CTA banner ─────────────────────────────────────────────────────── */
+/* ─── next step ──────────────────────────────────────────────────────── */
 
-function CtaBanner({ detail, accent }: { detail: any; accent: string }) {
-  const ref = useRef(null);
-  const inView = useInView(ref, { once: true, margin: "-60px" });
+function NextStep({ detail, accent, onQuiz }: { detail: ServiceDetail; accent: string; onQuiz: () => void }) {
   const { t } = useTranslation();
-  const [quizOpen, setQuizOpen] = useState(false);
-
   return (
-    <motion.section
-      ref={ref}
-      initial={{ opacity: 0, y: 30 }}
-      animate={inView ? { opacity: 1, y: 0 } : {}}
-      transition={{ duration: 0.6 }}
-      className="py-24 relative overflow-hidden"
-      style={{ background: `linear-gradient(135deg, ${accent}11 0%, ${accent}08 50%, #1E1C27 100%)` }}
-    >
-      <div className="absolute inset-0" style={{ background: "url('data:image/svg+xml,%3Csvg width=\"60\" height=\"60\" viewBox=\"0 0 60 60\" xmlns=\"http://www.w3.org/2000/svg\"%3E%3Cg fill=\"none\" fill-rule=\"evenodd\"%3E%3Cg fill=\"%23ffffff\" fill-opacity=\"0.1\"%3E%3Cpath d=\"M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z\"/%3E%3C/g%3E%3C/g%3E%3C/svg%3E')", opacity: 0.03 }} />
-      <div className="relative max-w-[1400px] mx-auto px-6 lg:px-12 flex flex-col lg:flex-row items-center justify-between gap-12">
-        <div className="flex flex-col gap-4 max-w-2xl">
-          <h2
-            className="font-semibold text-white leading-tight"
-            style={{ fontSize: "var(--text-section)" }}
-          >
+    <section className="bg-[#0e0d13] px-6 py-24 lg:px-12">
+      <Reveal className="mx-auto max-w-[1400px]">
+        <div
+          className="relative flex flex-col items-start gap-8 overflow-hidden rounded-3xl p-8 md:p-14"
+          style={{ background: `linear-gradient(135deg, ${accent}40, ${accent}14 55%, #8129ff14)`, boxShadow: `inset 0 0 0 1px ${accent}66` }}
+        >
+          <span className="font-bold uppercase tracking-[0.25em] text-white/70" style={{ fontSize: "var(--text-small)" }}>
+            {t("leistungen.detail.ctaEyebrow")}
+          </span>
+          <h2 className={`max-w-4xl ${DISPLAY}`} style={{ fontSize: SIZE_SECTION }}>
             {detail.ctaHeadline}
           </h2>
-          <p
-            className="text-white/80 font-light leading-relaxed"
-            style={{ fontSize: "var(--text-body)" }}
-          >
+          <p className="max-w-2xl font-light leading-relaxed text-white/75" style={{ fontSize: "var(--text-body)" }}>
             {detail.ctaBody}
           </p>
+          <div className="flex flex-wrap gap-4">
+            <CtaButton onClick={onQuiz} backgroundColor={accent} textColor={onAccent(accent) === "#fff" ? "text-white" : "text-[#14131c]"} fontSize="var(--text-body)">
+              {t("leistungen.pulseCta")}
+            </CtaButton>
+            <a
+              href={BOOKING_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              onClick={() => trackEvent(EVENTS.callLinkClicked, PLACEMENTS.leistungenDetailCta, CTAS.bookCall)}
+              className="inline-flex items-center gap-2 rounded-lg border border-white/15 bg-white/5 px-6 py-3 font-semibold text-white transition-all hover:bg-white/10"
+              style={{ fontSize: "var(--text-body)" }}
+            >
+              {detail.ctaButtonLabel || t("leistungen.ctaContact")}
+            </a>
+          </div>
         </div>
-        <div className="flex flex-wrap gap-4 shrink-0">
-          <CtaButton onClick={() => setQuizOpen(true)} backgroundColor="white" textColor="text-[#1E1C27]" fontSize="var(--text-body)">
-            {t("leistungen.pulseCta")}
-          </CtaButton>
-          <CtaButton
-            href={BOOKING_URL}
-            onClick={() => trackEvent(EVENTS.callLinkClicked, PLACEMENTS.leistungenDetailCta, CTAS.bookCall)}
-            backgroundColor="rgba(255,255,255,0.1)"
-            fontSize="var(--text-body)"
-          >
-            {detail.ctaButtonLabel || t("leistungen.ctaContact")}
-          </CtaButton>
-        </div>
-      </div>
-      <PulseCheckModal open={quizOpen} onOpenChange={setQuizOpen} placement={PLACEMENTS.leistungenDetailQuiz} />
-    </motion.section>
+      </Reveal>
+    </section>
   );
 }
 
 /* ─── other services ─────────────────────────────────────────────────── */
 
 function OtherServices({ currentSlug }: { currentSlug: string }) {
-  const ref = useRef(null);
-  const inView = useInView(ref, { once: true, margin: "-60px" });
   const { t } = useTranslation();
   const { localizedPath } = useLocale();
-  const services = useServicesData();
-  const others = services.filter((s) => s.slug !== currentSlug);
-
+  const others = useServicesData().filter((s) => s.slug !== currentSlug);
   return (
-    <section className="bg-[#0e0d13] py-24" ref={ref}>
-      <div className="max-w-[1400px] mx-auto px-6 lg:px-12">
-        <motion.h2
-          initial={{ opacity: 0, y: 20 }}
-          animate={inView ? { opacity: 1, y: 0 } : {}}
-          transition={{ duration: 0.6 }}
-          className="font-semibold text-white mb-12"
-          style={{ fontSize: "var(--text-section)" }}
-        >
-          {t("leistungen.otherServicesHeading")}
-        </motion.h2>
-        <div className="grid grid-cols-1 sm:grid-cols-3 gap-6">
+    <section className={SECTION}>
+      <div className={INNER}>
+        <Reveal>
+          <SectionHead eyebrow={t("leistungen.detail.otherEyebrow")} heading={t("leistungen.detail.otherHeading")} />
+        </Reveal>
+        <div className="grid grid-cols-1 gap-6 md:grid-cols-3">
           {others.map((s, i) => {
             const acc = accentColors[s.slug] ?? "#8129ff";
             return (
-              <motion.div
-                key={s.slug}
-                initial={{ opacity: 0, y: 20 }}
-                animate={inView ? { opacity: 1, y: 0 } : {}}
-                transition={{ duration: 0.5, delay: i * 0.08 }}
-              >
-                <Link
-                  to={localizedPath(`/leistungen/${s.slug}`)}
-                  className="group flex flex-col gap-4 p-6 rounded-xl border border-white/8 hover:border-white/20 transition-all hover:-translate-y-1 block"
-                  style={{ backgroundColor: acc + "0a" }}
-                >
-                  <div
-                    className="w-10 h-10 rounded-xl flex items-center justify-center"
-                    style={{ backgroundColor: acc + "22" }}
+              <Reveal key={s.slug} delay={i * 0.08} className="h-full">
+                <Link to={localizedPath(`/leistungen/${s.slug}`)} className={CARD} style={{ "--accent": acc } as CSSProperties}>
+                  <CardGlow accent={acc} />
+                  <span
+                    className="relative flex h-12 w-12 items-center justify-center rounded-2xl transition-transform duration-300 group-hover:rotate-[-6deg] group-hover:scale-110"
+                    style={{ backgroundColor: `${acc}26`, color: acc }}
                   >
                     {iconMap[s.icon]}
-                  </div>
-                  <div className="flex flex-col gap-2">
-                    <h3
-                      className="font-semibold text-white"
-                      style={{ fontSize: "var(--text-body)" }}
-                    >
-                      {s.title}
-                    </h3>
-                    <p
-                      className="text-white/50 font-light leading-snug"
-                      style={{ fontSize: "var(--text-small)" }}
-                    >
-                      {s.description}
-                    </p>
-                  </div>
-                  <span
-                    className="inline-flex items-center gap-1 font-semibold mt-auto"
-                    style={{ fontSize: "var(--text-small)", color: acc }}
-                  >
-                    {t("leistungen.learnMore")} <ArrowRight size={13} />
+                  </span>
+                  <h3 className="relative font-bold leading-tight tracking-[-0.02em] text-white" style={{ fontSize: "var(--text-h3)" }}>
+                    {s.title}
+                  </h3>
+                  <p className="relative font-light leading-relaxed text-white/60 transition-colors duration-300 group-hover:text-white/85" style={{ fontSize: "var(--text-small)" }}>
+                    {s.description}
+                  </p>
+                  <span className="relative mt-auto inline-flex items-center gap-1 pt-1 font-semibold" style={{ fontSize: "var(--text-small)", color: acc }}>
+                    {t("leistungen.learnMore")} <ArrowRight size={14} className="transition-transform group-hover:translate-x-1" />
                   </span>
                 </Link>
-              </motion.div>
+              </Reveal>
             );
           })}
         </div>
@@ -464,63 +433,22 @@ function OtherServices({ currentSlug }: { currentSlug: string }) {
   );
 }
 
-/* ─── contact strip ──────────────────────────────────────────────────── */
-
-function ContactStrip() {
-  const ref = useRef(null);
-  const inView = useInView(ref, { once: true, margin: "-60px" });
-  const { t } = useTranslation();
-
-  return (
-    <motion.section
-      ref={ref}
-      initial={{ opacity: 0, y: 30 }}
-      animate={inView ? { opacity: 1, y: 0 } : {}}
-      transition={{ duration: 0.6 }}
-      className="bg-[#1c1a27] py-20"
-    >
-      <div className="max-w-[1400px] mx-auto px-6 lg:px-12 flex flex-col lg:flex-row lg:items-center justify-between gap-10">
-        <p
-          className="text-white/50 font-light max-w-xl"
-          style={{ fontSize: "var(--text-body)" }}
-        >
-          {t("leistungen.contactQuestion")}
-        </p>
-        <div className="flex flex-col gap-3">
-          <a
-            href={BOOKING_URL}
-            target="_blank"
-            rel="noopener noreferrer"
-            onClick={() => trackEvent(EVENTS.callLinkClicked, PLACEMENTS.leistungenDetailContact, CTAS.bookCall)}
-            className="font-semibold text-[#8129ff] hover:text-[#a318f8] transition-colors"
-            style={{ fontSize: "clamp(1.2rem, 2vw, 1.75rem)" }}
-          >
-            {t("nav.bookCall")}
-          </a>
-          <a
-            href="mailto:contact@venturelabs.team"
-            onClick={() => trackEvent(EVENTS.contactSent, PLACEMENTS.leistungenDetailMail, CTAS.mail)}
-            className="font-semibold text-[#8129ff] hover:text-[#a318f8] transition-colors"
-            style={{ fontSize: "clamp(1.2rem, 2vw, 1.75rem)" }}
-          >
-            contact@venturelabs.team
-          </a>
-        </div>
-      </div>
-    </motion.section>
-  );
-}
-
 /* ─── page ───────────────────────────────────────────────────────────── */
 
 export function LeistungenDetail() {
   const { slug } = useParams<{ slug: string }>();
-  const glowRef = useRef<HTMLDivElement>(null);
   const { t } = useTranslation();
   const { localizedPath } = useLocale();
-
   const detail = useServiceDetail(slug);
   const services = useServicesData();
+
+  // Read on the client only, so the server render and the first client render agree.
+  const prefersReduced = useReducedMotion();
+  const [reduced, setReduced] = useState(false);
+  useEffect(() => setReduced(Boolean(prefersReduced)), [prefersReduced]);
+
+  const [heroQuizOpen, setHeroQuizOpen] = useState(false);
+  const [ctaQuizOpen, setCtaQuizOpen] = useState(false);
 
   useEffect(() => {
     window.scrollTo(0, 0);
@@ -528,9 +456,9 @@ export function LeistungenDetail() {
 
   if (!detail) {
     return (
-      <div className="min-h-screen bg-[#0e0d13] text-white flex items-center justify-center">
+      <div className="flex min-h-screen items-center justify-center bg-[#0e0d13] text-white">
         <div className="text-center">
-          <p className="text-white/50 mb-4">{t("leistungen.notFound")}</p>
+          <p className="mb-4 text-white/50">{t("leistungen.notFound")}</p>
           <Link to={localizedPath("/leistungen")} className="text-[#8129ff] hover:underline">
             {t("leistungen.backToOverview")}
           </Link>
@@ -542,38 +470,26 @@ export function LeistungenDetail() {
   const accent = accentColors[detail.slug] ?? "#8129ff";
   const serviceTitle = services.find((s) => s.slug === detail.slug)?.title;
 
-  function handleMouseMove(e: React.MouseEvent<HTMLDivElement>) {
-    if (!glowRef.current) return;
-    glowRef.current.style.setProperty("--gx", `${e.clientX}px`);
-    glowRef.current.style.setProperty("--gy", `${e.clientY}px`);
-    glowRef.current.style.opacity = "1";
-  }
-
   return (
-    <div
-      className="min-h-screen bg-[#0e0d13] text-white relative"
-      onMouseMove={handleMouseMove}
-      onMouseLeave={() => glowRef.current && (glowRef.current.style.opacity = "0")}
-    >
-      <div
-        ref={glowRef}
-        className="pointer-events-none fixed inset-0 z-[9999] transition-opacity duration-300"
-        style={{
-          opacity: 0,
-          background:
-            "radial-gradient(600px circle at var(--gx, 50%) var(--gy, 50%), rgba(129, 41, 255, 0.08) 0%, rgba(163, 24, 248, 0.04) 40%, transparent 70%)",
-        }}
-        aria-hidden
-      />
+    <div className="relative min-h-screen bg-[#0e0d13] text-white">
       <Navbar />
-      <DetailHero detail={detail as any} accent={accent} title={serviceTitle} />
+      <DetailHero detail={detail} accent={accent} title={serviceTitle} onQuiz={() => setHeroQuizOpen(true)} />
+      <ToolsSection detail={detail} accent={accent} reduced={reduced} />
       <ProcessSection detail={detail} accent={accent} />
-      <ExtraSection detail={detail} accent={accent} />
       <CaseSection detail={detail} accent={accent} />
-      <CtaBanner detail={detail} accent={accent} />
+      <ExtraSection detail={detail} accent={accent} />
+      <BlogTeaser
+        topicSlug={detail.slug}
+        eyebrow={t("leistungen.detail.blogEyebrow")}
+        heading={t("leistungen.detail.blogHeading")}
+        allLabel={t("leistungen.detail.blogAll")}
+        eyebrowColor={accent}
+      />
+      <NextStep detail={detail} accent={accent} onQuiz={() => setCtaQuizOpen(true)} />
       <OtherServices currentSlug={detail.slug} />
-      <ContactStrip />
       <Footer />
+      <PulseCheckModal open={heroQuizOpen} onOpenChange={setHeroQuizOpen} placement={PLACEMENTS.leistungenDetailHeroCta} />
+      <PulseCheckModal open={ctaQuizOpen} onOpenChange={setCtaQuizOpen} placement={PLACEMENTS.leistungenDetailQuiz} />
     </div>
   );
 }
