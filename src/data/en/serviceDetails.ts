@@ -4,6 +4,8 @@ export interface ProcessStep {
   number: string;
   title: string;
   description: string;
+  /** Optional Check / Build / Care phase the step belongs to, shown as a small label. */
+  phase?: string;
 }
 
 export interface CaseStat {
@@ -17,6 +19,10 @@ export interface ServiceDetail {
   heroSubline: string;
   heroImage: string;
   tags: string[];
+  /** Homepage tool cards shown on the page, by their blog article slug (see src/app/components/ToolCards.tsx). */
+  toolCards: string[];
+  /** Heading of the tool card section; only used when toolCards is not empty. */
+  toolsSection?: { eyebrow: string; heading: string; intro: string };
   process: ProcessStep[];
   caseTitle: string;
   caseSlug: string;
@@ -29,8 +35,11 @@ export interface ServiceDetail {
   ctaButtonLabel: string;
   /** Optional extra text block after the process (e.g. "Kontrolle und Kosten"). */
   extra?: {
+    eyebrow: string;
     heading: string;
     paragraphs: string[];
+    /** Optional cards under the text, homepage style. */
+    cards: { title: string; body: string }[];
     bullets: string[];
     linkLabel: string;
     /** A path inside the site, without the locale prefix. */
@@ -41,37 +50,60 @@ export interface ServiceDetail {
 export const serviceDetails: ServiceDetail[] = [
   {
     "slug": "ai-automation",
-    "heroHeadline": "Improve the business.",
-    "heroSubline": "AI process automation for mid-sized companies: we automate processes where AI measurably saves time, cuts costs, and reduces errors.",
+    "heroHeadline": "AI automation that takes over the routine.",
+    "heroSubline": "We build AI tools for receipts, emails, requests and quotes. They prepare, your team reviews and approves. Made for the way you work, live in weeks, not quarters.",
     "heroImage": "/uploads/services/ai-automation-hero.png",
     "tags": [
-      "AI agents & intelligent workflows",
-      "Email & document process automation",
+      "AI agents & workflows",
+      "Email & document processes",
       "Knowledge & research systems",
-      "Sales, service & operations automation",
-      "Integration with ERP, CRM, DMS & existing tools",
-      "Operation & continuous improvement"
+      "Sales, service & operations",
+      "Integration with ERP, CRM & DMS",
+      "Operation & improvement"
     ],
+    "toolCards": [
+      "belege-scannen-digitalisieren",
+      "eingangsrechnungen-pruefen-bestellung-abgleich",
+      "gemeinsames-postfach-sortieren",
+      "ki-im-kundenservice-mittelstand",
+      "angebotserstellung-automatisieren",
+      "mahnwesen-automatisieren",
+      "lead-qualifizierung-automatisieren",
+      "terminvereinbarung-per-mail-automatisieren",
+      "wissensdatenbank-aufbauen",
+      "digitales-onboarding-neue-mitarbeitende",
+      "zeiterfassung-handwerk-per-chat",
+      "urlaubsantrag-digitalisieren"
+    ],
+    "toolsSection": {
+      "eyebrow": "Use cases",
+      "heading": "What we automate.",
+      "intro": "Twelve processes mid-sized companies often start with. Each card shows an example, its blog article goes into detail."
+    },
     "process": [
       {
         "number": "01",
         "title": "Diagnose",
-        "description": "We analyse your data, processes, team and tools in 1–2 days and show you where AI creates the most leverage."
+        "description": "We analyse your data, processes, team and tools in 1–2 days and show you where AI creates the most leverage.",
+        "phase": "Check"
       },
       {
         "number": "02",
         "title": "Prescribe",
-        "description": "You get a prioritised roadmap, not a generic strategy deck."
+        "description": "You get a prioritised roadmap, not a generic strategy deck.",
+        "phase": "Check"
       },
       {
         "number": "03",
         "title": "Build",
-        "description": "We build the 1–3 highest-priority use cases in a 4-week sprint."
+        "description": "We build the 1–3 highest-priority use cases in a 4-week sprint.",
+        "phase": "Build"
       },
       {
         "number": "04",
         "title": "Monitor",
-        "description": "Then we stay involved: monthly check-ins, a shared dashboard, and quarterly reviews."
+        "description": "Then we stay involved: monthly check-ins, a shared dashboard, and quarterly reviews.",
+        "phase": "Care"
       }
     ],
     "caseTitle": "MachineMaster",
@@ -97,10 +129,28 @@ export const serviceDetails: ServiceDetail[] = [
     "ctaBody": "In a free intro call with our team, we'll talk honestly about where AI agents can already make a difference in your business today.",
     "ctaButtonLabel": "Find your automation opportunity",
     "extra": {
-      "heading": "Control and costs",
+      "eyebrow": "Control and costs",
+      "heading": "You stay in control.",
       "paragraphs": [
-        "An agent that takes over work needs rules. With us that means: drafts instead of sending, a person approves, and every agent has a cost cap so there are no surprises on the bill.",
-        "How this looks in detail, how we handle data protection and how the start through the Pulse Check works is described on the page about AI agents for companies."
+        "An agent that takes over work needs rules. These four apply to every tool we build. How this looks in detail and how the start through the Pulse Check works is described on the page about AI agents for companies."
+      ],
+      "cards": [
+        {
+          "title": "Drafts, not sending",
+          "body": "The agent prepares, a person approves. Your team always decides on money, sending and deleting."
+        },
+        {
+          "title": "A cost cap per agent",
+          "body": "Every agent has a fixed budget. So there are no surprises on the bill."
+        },
+        {
+          "title": "Your data stays with you",
+          "body": "All that leaves is runtime, errors and cost. Local models wherever possible."
+        },
+        {
+          "title": "Runs in your systems",
+          "body": "Email, chat, ERP, CRM, DMS: the tools work where your team already works."
+        }
       ],
       "bullets": [],
       "linkLabel": "AI agents for companies: use, control and costs",
@@ -120,6 +170,7 @@ export const serviceDetails: ServiceDetail[] = [
       "AI architecture & integrations",
       "Launch & continuous development"
     ],
+    "toolCards": [],
     "process": [
       {
         "number": "01",
@@ -173,6 +224,7 @@ export const serviceDetails: ServiceDetail[] = [
       "Design systems",
       "Evaluation & optimization"
     ],
+    "toolCards": [],
     "process": [
       {
         "number": "01",
@@ -236,6 +288,7 @@ export const serviceDetails: ServiceDetail[] = [
       "AI-native products",
       "Launch & growth"
     ],
+    "toolCards": [],
     "process": [
       {
         "number": "01",

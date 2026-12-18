@@ -80,7 +80,7 @@
     "requestNow": "Get in touch",
     "processHeading": "How we build your product",
     "exampleCase": "Example case",
-    "viewCase": "View the case",
+    "viewCase": "View case",
     "ctaContact": "Get in touch now",
     "otherServicesHeading": "More services that complement your project",
     "contactQuestion": "Interested in working together on your project? Get in touch now.",
@@ -116,6 +116,20 @@
       "prevLabel": "Previous card",
       "nextLabel": "Next card",
       "position": "{{current}} / {{total}}"
+    },
+    "detail": {
+      "scope": "What's included",
+      "processEyebrow": "Process",
+      "processHeading": "How we work.",
+      "caseEyebrow": "Case",
+      "blogEyebrow": "From the blog",
+      "blogHeading": "Go deeper.",
+      "blogAll": "All articles",
+      "ctaEyebrow": "Next step",
+      "otherEyebrow": "Services",
+      "otherHeading": "What else we build.",
+      "bookCall": "Book a first call",
+      "caseAll": "All cases"
     }
   },
   "cases": {

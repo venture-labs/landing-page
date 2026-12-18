@@ -80,7 +80,7 @@
     "requestNow": "Jetzt anfragen",
     "processHeading": "So entwickeln wir dein Produkt",
     "exampleCase": "Beispielcase",
-    "viewCase": "Zum Case ansehen",
+    "viewCase": "Case ansehen",
     "ctaContact": "Jetzt Kontakt aufnehmen",
     "otherServicesHeading": "Weitere Leistungen, die dein Projekt ergänzen",
     "contactQuestion": "Interessiert an einer Zusammenarbeit für dein Projekt? Nimm jetzt Kontakt auf.",
@@ -116,6 +116,20 @@
       "prevLabel": "Vorherige Karte",
       "nextLabel": "Nächste Karte",
       "position": "{{current}} / {{total}}"
+    },
+    "detail": {
+      "scope": "Was dazugehört",
+      "processEyebrow": "Ablauf",
+      "processHeading": "So arbeiten wir.",
+      "caseEyebrow": "Case",
+      "blogEyebrow": "Aus dem Blog",
+      "blogHeading": "Tiefer einsteigen.",
+      "blogAll": "Alle Artikel",
+      "ctaEyebrow": "Nächster Schritt",
+      "otherEyebrow": "Leistungen",
+      "otherHeading": "Was wir sonst noch bauen.",
+      "bookCall": "Erstgespräch buchen",
+      "caseAll": "Alle Cases"
     }
   },
   "cases": {

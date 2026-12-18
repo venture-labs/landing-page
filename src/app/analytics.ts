@@ -83,6 +83,7 @@ export const PLACEMENTS = Object.freeze({
   startNeuFinalQuiz: "start-neu-final-quiz",
   startNeuFinalBooking: "start-neu-final-booking",
   startNeuToolCard: "start-neu-tool-card",
+  leistungenDetailToolCard: "leistungen-detail-tool-card",
 } as const);
 
 /**

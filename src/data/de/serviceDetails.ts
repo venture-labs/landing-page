@@ -4,6 +4,8 @@ export interface ProcessStep {
   number: string;
   title: string;
   description: string;
+  /** Optional Check / Build / Care phase the step belongs to, shown as a small label. */
+  phase?: string;
 }
 
 export interface CaseStat {
@@ -17,6 +19,10 @@ export interface ServiceDetail {
   heroSubline: string;
   heroImage: string;
   tags: string[];
+  /** Homepage tool cards shown on the page, by their blog article slug (see src/app/components/ToolCards.tsx). */
+  toolCards: string[];
+  /** Heading of the tool card section; only used when toolCards is not empty. */
+  toolsSection?: { eyebrow: string; heading: string; intro: string };
   process: ProcessStep[];
   caseTitle: string;
   caseSlug: string;
@@ -29,8 +35,11 @@ export interface ServiceDetail {
   ctaButtonLabel: string;
   /** Optional extra text block after the process (e.g. "Kontrolle und Kosten"). */
   extra?: {
+    eyebrow: string;
     heading: string;
     paragraphs: string[];
+    /** Optional cards under the text, homepage style. */
+    cards: { title: string; body: string }[];
     bullets: string[];
     linkLabel: string;
     /** A path inside the site, without the locale prefix. */
@@ -41,37 +50,60 @@ export interface ServiceDetail {
 export const serviceDetails: ServiceDetail[] = [
   {
     "slug": "ai-automation",
-    "heroHeadline": "Das Geschäft verbessern.",
-    "heroSubline": "KI-Prozessautomatisierung im Mittelstand: Wir automatisieren Prozesse dort, wo KI messbar Zeit, Kosten und Fehler reduziert.",
+    "heroHeadline": "KI-Automatisierung, die Routine übernimmt.",
+    "heroSubline": "Wir bauen KI-Tools für Belege, Mails, Anfragen und Angebote. Sie bereiten vor, dein Team prüft und gibt frei. Individuell für deine Abläufe, live in Wochen statt Quartalen.",
     "heroImage": "/uploads/services/ai-automation-hero.png",
     "tags": [
-      "AI Agents & intelligente Workflows",
-      "Automatisierung von E-Mail- und Dokumentenprozessen",
+      "KI-Agenten & Workflows",
+      "E-Mail- und Dokumentenprozesse",
       "Wissens- und Recherche-Systeme",
-      "Automatisierung von Vertrieb, Service & Operations",
-      "Integration in ERP, CRM, DMS & bestehende Tools",
-      "Betrieb und kontinuierliche Weiterentwicklung"
+      "Vertrieb, Service & Operations",
+      "Anbindung an ERP, CRM & DMS",
+      "Betrieb & Weiterentwicklung"
     ],
+    "toolCards": [
+      "belege-scannen-digitalisieren",
+      "eingangsrechnungen-pruefen-bestellung-abgleich",
+      "gemeinsames-postfach-sortieren",
+      "ki-im-kundenservice-mittelstand",
+      "angebotserstellung-automatisieren",
+      "mahnwesen-automatisieren",
+      "lead-qualifizierung-automatisieren",
+      "terminvereinbarung-per-mail-automatisieren",
+      "wissensdatenbank-aufbauen",
+      "digitales-onboarding-neue-mitarbeitende",
+      "zeiterfassung-handwerk-per-chat",
+      "urlaubsantrag-digitalisieren"
+    ],
+    "toolsSection": {
+      "eyebrow": "Anwendungsfälle",
+      "heading": "Was wir automatisieren.",
+      "intro": "Zwölf Abläufe, mit denen Unternehmen im Mittelstand oft anfangen. Jede Karte zeigt ein Beispiel, der Blogartikel dazu geht ins Detail."
+    },
     "process": [
       {
         "number": "01",
         "title": "Diagnose",
-        "description": "Wir analysieren Daten, Prozesse, Team und Tools in 1–2 Tagen und zeigen, wo KI den größten Hebel bietet."
+        "description": "Wir analysieren Daten, Prozesse, Team und Tools in 1–2 Tagen und zeigen, wo KI den größten Hebel bietet.",
+        "phase": "Check"
       },
       {
         "number": "02",
         "title": "Empfehlung",
-        "description": "Du erhältst eine priorisierte Roadmap statt einer generischen Strategiepräsentation."
+        "description": "Du erhältst eine priorisierte Roadmap statt einer generischen Strategiepräsentation.",
+        "phase": "Check"
       },
       {
         "number": "03",
         "title": "Umsetzung",
-        "description": "Wir bauen die 1–3 wichtigsten Anwendungsfälle in einem 4-wöchigen Sprint."
+        "description": "Wir bauen die 1–3 wichtigsten Anwendungsfälle in einem 4-wöchigen Sprint.",
+        "phase": "Build"
       },
       {
         "number": "04",
         "title": "Begleitung",
-        "description": "Danach bleiben wir dran: monatliche Check-ins, ein Dashboard und vierteljährliche Reviews."
+        "description": "Danach bleiben wir dran: monatliche Check-ins, ein Dashboard und vierteljährliche Reviews.",
+        "phase": "Care"
       }
     ],
     "caseTitle": "MachineMaster",
@@ -97,10 +129,28 @@ export const serviceDetails: ServiceDetail[] = [
     "ctaBody": "Im kostenlosen Erstgespräch mit unserem Team sprechen wir ehrlich darüber, wo KI-Agenten in deinem Business heute schon den Unterschied machen.",
     "ctaButtonLabel": "Dein Automatisierungspotenzial finden",
     "extra": {
-      "heading": "Kontrolle und Kosten",
+      "eyebrow": "Kontrolle und Kosten",
+      "heading": "Du behältst die Kontrolle.",
       "paragraphs": [
-        "Ein Agent, der Arbeit übernimmt, braucht Regeln. Bei uns heißt das: Entwürfe statt Versand, ein Mensch gibt frei, und jeder Agent hat einen Kostendeckel, damit es keine Überraschung auf der Rechnung gibt.",
-        "Wie das im Einzelnen aussieht, wie wir mit Datenschutz umgehen und wie der Einstieg über den Pulse Check läuft, steht auf der Seite zu KI-Agenten für Unternehmen."
+        "Ein Agent, der Arbeit übernimmt, braucht Regeln. Diese vier gelten bei uns für jedes Tool. Wie das im Einzelnen aussieht und wie der Einstieg über den Pulse Check läuft, steht auf der Seite zu KI-Agenten für Unternehmen."
+      ],
+      "cards": [
+        {
+          "title": "Entwurf statt Versand",
+          "body": "Der Agent bereitet vor, ein Mensch gibt frei. Über Geld, Versand und Löschen entscheidet immer dein Team."
+        },
+        {
+          "title": "Kostendeckel pro Agent",
+          "body": "Jeder Agent hat ein festes Budget. So gibt es keine Überraschung auf der Rechnung."
+        },
+        {
+          "title": "Deine Daten bleiben bei dir",
+          "body": "Nach außen gehen nur Laufzeit, Fehler und Kosten. Lokale Modelle, wo immer es geht."
+        },
+        {
+          "title": "Läuft in deinen Systemen",
+          "body": "Mail, Chat, ERP, CRM, DMS: Die Tools arbeiten da, wo dein Team ohnehin arbeitet."
+        }
       ],
       "bullets": [],
       "linkLabel": "KI-Agenten für Unternehmen: Einsatz, Kontrolle und Kosten",
@@ -120,6 +170,7 @@ export const serviceDetails: ServiceDetail[] = [
       "AI-Architektur & Integrationen",
       "Launch & kontinuierliche Weiterentwicklung"
     ],
+    "toolCards": [],
     "process": [
       {
         "number": "01",
@@ -173,6 +224,7 @@ export const serviceDetails: ServiceDetail[] = [
       "Design Systems",
       "Evaluation & Optimierung"
     ],
+    "toolCards": [],
     "process": [
       {
         "number": "01",
@@ -236,6 +288,7 @@ export const serviceDetails: ServiceDetail[] = [
       "AI-native Products",
       "Launch & Growth"
     ],
+    "toolCards": [],
     "process": [
       {
         "number": "01",
