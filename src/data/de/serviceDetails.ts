@@ -170,7 +170,21 @@ export const serviceDetails: ServiceDetail[] = [
       "AI-Architektur & Integrationen",
       "Launch & kontinuierliche Weiterentwicklung"
     ],
-    "toolCards": [],
+    "toolCards": [
+      "kundenportal",
+      "excel-zur-web-app",
+      "ki-konfigurator",
+      "auswertungen-per-frage",
+      "digitale-maschinenakte-qr-code",
+      "ki-assistent-betriebsanleitung-quellenangabe",
+      "wartungswissen-sichern",
+      "altsystem-abloesen"
+    ],
+    "toolsSection": {
+      "eyebrow": "Anwendungsfälle",
+      "heading": "Was wir bauen.",
+      "intro": "Acht Produkte, die oft aus einem konkreten Problem im Betrieb entstehen. Jede Karte zeigt ein Beispiel."
+    },
     "process": [
       {
         "number": "01",
@@ -224,7 +238,21 @@ export const serviceDetails: ServiceDetail[] = [
       "Design Systems",
       "Evaluation & Optimierung"
     ],
-    "toolCards": [],
+    "toolCards": [
+      "agent-interface",
+      "human-in-the-loop",
+      "assistent-im-produkt",
+      "ki-quellen-rag",
+      "gefuehrter-ablauf",
+      "klickbarer-prototyp",
+      "user-research-schnell",
+      "design-systems-hebel"
+    ],
+    "toolsSection": {
+      "eyebrow": "Anwendungsfälle",
+      "heading": "Was wir gestalten.",
+      "intro": "Acht Aufgaben, bei denen Design entscheidet, ob Menschen einer KI vertrauen und sie nutzen. Jede Karte zeigt ein Beispiel."
+    },
     "process": [
       {
         "number": "01",
@@ -288,7 +316,21 @@ export const serviceDetails: ServiceDetail[] = [
       "AI-native Products",
       "Launch & Growth"
     ],
-    "toolCards": [],
+    "toolCards": [
+      "chancen-finden",
+      "geschaeftsmodell-rechnen",
+      "nachfrage-testen",
+      "warum-mvps-floppen",
+      "pitch-zu-produkt",
+      "neues-geschaeft-aus-dem-bestand",
+      "digitaler-service",
+      "lead-qualifizierung-automatisieren"
+    ],
+    "toolsSection": {
+      "eyebrow": "Anwendungsfälle",
+      "heading": "Wie neues Geschäft entsteht.",
+      "intro": "Acht Schritte und Formen, mit denen aus einer Chance ein eigenes Geschäft wird. Jede Karte zeigt ein Beispiel."
+    },
     "process": [
       {
         "number": "01",

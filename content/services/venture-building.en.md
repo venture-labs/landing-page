@@ -20,6 +20,20 @@ tags:
   - "MVP & product development"
   - "AI-native products"
   - "Launch & growth"
+toolsSection:
+  eyebrow: "Use cases"
+  heading: "How new business takes shape."
+  intro: "Eight steps and forms that turn an opportunity into a business of its own. Each card shows an example."
+# Karten aus src/app/components/ToolCards.tsx (items und more), über ihre id
+toolCards:
+  - chancen-finden
+  - geschaeftsmodell-rechnen
+  - nachfrage-testen
+  - warum-mvps-floppen
+  - pitch-zu-produkt
+  - neues-geschaeft-aus-dem-bestand
+  - digitaler-service
+  - lead-qualifizierung-automatisieren
 process:
   - number: "01"
     title: "Idea & Vision"
