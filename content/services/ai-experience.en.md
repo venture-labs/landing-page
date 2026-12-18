@@ -20,6 +20,20 @@ tags:
   - "Product design & prototyping"
   - "Design systems"
   - "Evaluation & optimization"
+toolsSection:
+  eyebrow: "Use cases"
+  heading: "What we design."
+  intro: "Eight jobs where design decides whether people trust an AI and use it. Each card shows an example."
+# Karten aus src/app/components/ToolCards.tsx (items und more), über ihre id
+toolCards:
+  - agent-interface
+  - human-in-the-loop
+  - assistent-im-produkt
+  - ki-quellen-rag
+  - gefuehrter-ablauf
+  - klickbarer-prototyp
+  - user-research-schnell
+  - design-systems-hebel
 process:
   - number: "01"
     title: "UX Research & Analysis"

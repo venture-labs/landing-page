@@ -20,6 +20,20 @@ tags:
   - "Web apps & business software"
   - "AI architecture & integrations"
   - "Launch & continuous development"
+toolsSection:
+  eyebrow: "Use cases"
+  heading: "What we build."
+  intro: "Eight products that often grow out of a concrete problem in the business. Each card shows an example."
+# Karten aus src/app/components/ToolCards.tsx (items und more), über ihre id
+toolCards:
+  - kundenportal
+  - excel-zur-web-app
+  - ki-konfigurator
+  - auswertungen-per-frage
+  - digitale-maschinenakte-qr-code
+  - ki-assistent-betriebsanleitung-quellenangabe
+  - wartungswissen-sichern
+  - altsystem-abloesen
 process:
   - number: "01"
     title: "Assessment"

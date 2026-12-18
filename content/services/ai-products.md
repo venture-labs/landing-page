@@ -20,6 +20,20 @@ tags:
   - "Web Apps & Business Software"
   - "AI-Architektur & Integrationen"
   - "Launch & kontinuierliche Weiterentwicklung"
+toolsSection:
+  eyebrow: "Anwendungsfälle"
+  heading: "Was wir bauen."
+  intro: "Acht Produkte, die oft aus einem konkreten Problem im Betrieb entstehen. Jede Karte zeigt ein Beispiel."
+# Karten aus src/app/components/ToolCards.tsx (items und more), über ihre id
+toolCards:
+  - kundenportal
+  - excel-zur-web-app
+  - ki-konfigurator
+  - auswertungen-per-frage
+  - digitale-maschinenakte-qr-code
+  - ki-assistent-betriebsanleitung-quellenangabe
+  - wartungswissen-sichern
+  - altsystem-abloesen
 process:
   - number: "01"
     title: "Bestandsaufnahme"

@@ -20,6 +20,20 @@ tags:
   - "MVP & Product Development"
   - "AI-native Products"
   - "Launch & Growth"
+toolsSection:
+  eyebrow: "Anwendungsfälle"
+  heading: "Wie neues Geschäft entsteht."
+  intro: "Acht Schritte und Formen, mit denen aus einer Chance ein eigenes Geschäft wird. Jede Karte zeigt ein Beispiel."
+# Karten aus src/app/components/ToolCards.tsx (items und more), über ihre id
+toolCards:
+  - chancen-finden
+  - geschaeftsmodell-rechnen
+  - nachfrage-testen
+  - warum-mvps-floppen
+  - pitch-zu-produkt
+  - neues-geschaeft-aus-dem-bestand
+  - digitaler-service
+  - lead-qualifizierung-automatisieren
 process:
   - number: "01"
     title: "Idee & Vision"

@@ -20,6 +20,20 @@ tags:
   - "Product Design & Prototyping"
   - "Design Systems"
   - "Evaluation & Optimierung"
+toolsSection:
+  eyebrow: "Anwendungsfälle"
+  heading: "Was wir gestalten."
+  intro: "Acht Aufgaben, bei denen Design entscheidet, ob Menschen einer KI vertrauen und sie nutzen. Jede Karte zeigt ein Beispiel."
+# Karten aus src/app/components/ToolCards.tsx (items und more), über ihre id
+toolCards:
+  - agent-interface
+  - human-in-the-loop
+  - assistent-im-produkt
+  - ki-quellen-rag
+  - gefuehrter-ablauf
+  - klickbarer-prototyp
+  - user-research-schnell
+  - design-systems-hebel
 process:
   - number: "01"
     title: "UX Research & Analyse"

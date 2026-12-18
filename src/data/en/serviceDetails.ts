@@ -170,7 +170,21 @@ export const serviceDetails: ServiceDetail[] = [
       "AI architecture & integrations",
       "Launch & continuous development"
     ],
-    "toolCards": [],
+    "toolCards": [
+      "kundenportal",
+      "excel-zur-web-app",
+      "ki-konfigurator",
+      "auswertungen-per-frage",
+      "digitale-maschinenakte-qr-code",
+      "ki-assistent-betriebsanleitung-quellenangabe",
+      "wartungswissen-sichern",
+      "altsystem-abloesen"
+    ],
+    "toolsSection": {
+      "eyebrow": "Use cases",
+      "heading": "What we build.",
+      "intro": "Eight products that often grow out of a concrete problem in the business. Each card shows an example."
+    },
     "process": [
       {
         "number": "01",
@@ -224,7 +238,21 @@ export const serviceDetails: ServiceDetail[] = [
       "Design systems",
       "Evaluation & optimization"
     ],
-    "toolCards": [],
+    "toolCards": [
+      "agent-interface",
+      "human-in-the-loop",
+      "assistent-im-produkt",
+      "ki-quellen-rag",
+      "gefuehrter-ablauf",
+      "klickbarer-prototyp",
+      "user-research-schnell",
+      "design-systems-hebel"
+    ],
+    "toolsSection": {
+      "eyebrow": "Use cases",
+      "heading": "What we design.",
+      "intro": "Eight jobs where design decides whether people trust an AI and use it. Each card shows an example."
+    },
     "process": [
       {
         "number": "01",
@@ -288,7 +316,21 @@ export const serviceDetails: ServiceDetail[] = [
       "AI-native products",
       "Launch & growth"
     ],
-    "toolCards": [],
+    "toolCards": [
+      "chancen-finden",
+      "geschaeftsmodell-rechnen",
+      "nachfrage-testen",
+      "warum-mvps-floppen",
+      "pitch-zu-produkt",
+      "neues-geschaeft-aus-dem-bestand",
+      "digitaler-service",
+      "lead-qualifizierung-automatisieren"
+    ],
+    "toolsSection": {
+      "eyebrow": "Use cases",
+      "heading": "How new business takes shape.",
+      "intro": "Eight steps and forms that turn an opportunity into a business of its own. Each card shows an example."
+    },
     "process": [
       {
         "number": "01",
